@@ -71,7 +71,10 @@ st.markdown(
         padding: 24px !important;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
     }}
-
+    </style>
+    """
+    + """
+    <style>
     div[data-testid="stMetric"]:hover {
         transform: translateY(-2px);
         border-color: rgba(96, 165, 250, 0.45) !important;
