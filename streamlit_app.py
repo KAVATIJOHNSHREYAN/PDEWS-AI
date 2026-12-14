@@ -61,23 +61,25 @@ if "user" not in st.session_state:
 
 # Login Screen
 if st.session_state.user is None:
-    st.title("⚡ PDEWS Industrial AI")
-    st.caption("AI-Enabled Production Disruption Early Warning System · Andhra Pradesh Operations")
-    with st.form("login_form"):
-        username = st.text_input("Username", value="admin")
-        password = st.text_input("Password", value="admin123", type="password")
-        submitted = st.form_submit_button("Sign In to Plant Console", type="primary")
-        if submitted:
-            creds = DEMO_USERS.get(username.strip())
-            if creds and creds[0] == password:
-                st.session_state.user = {
-                    "username": username.strip(),
-                    "role": creds[1],
-                    "full_name": creds[2],
-                }
-                st.rerun()
-            else:
-                st.error("Invalid credentials. Use admin/admin123, manager/manager123, engineer/engineer123, or supervisor/supervisor123.")
+    _, center, _ = st.columns([1, 1.5, 1])
+    with center:
+        st.title("⚡ PDEWS Industrial AI")
+        st.caption("AI-Enabled Production Disruption Early Warning System · Andhra Pradesh")
+        with st.form("login_form"):
+            username = st.text_input("Username", value="admin")
+            password = st.text_input("Password", value="admin123", type="password")
+            submitted = st.form_submit_button("Sign In to Plant Console", type="primary", use_container_width=True)
+            if submitted:
+                creds = DEMO_USERS.get(username.strip())
+                if creds and creds[0] == password:
+                    st.session_state.user = {
+                        "username": username.strip(),
+                        "role": creds[1],
+                        "full_name": creds[2],
+                    }
+                    st.rerun()
+                else:
+                    st.error("Invalid credentials. Use admin/admin123, manager/manager123, engineer/engineer123, or supervisor/supervisor123.")
     st.stop()
 
 user = st.session_state.user
