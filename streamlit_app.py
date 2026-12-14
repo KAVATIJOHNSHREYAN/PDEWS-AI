@@ -10,50 +10,67 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+if "theme_mode" not in st.session_state:
+    st.session_state.theme_mode = "dark"
+
+is_dark = st.session_state.theme_mode == "dark"
+
+if is_dark:
+    bg_css = "radial-gradient(circle at 85% 10%, rgba(37, 99, 235, 0.16), transparent 40%), #07111F"
+    sidebar_bg = "#081321"
+    card_bg = "linear-gradient(145deg, #111C31 0%, #0E1729 100%)"
+    text_col = "#FFFFFF"
+    accent_col = "#2563EB"
+    border_col = "rgba(255, 255, 255, 0.08)"
+else:
+    bg_css = "radial-gradient(circle at 85% 10%, rgba(14, 165, 233, 0.14), transparent 45%), radial-gradient(circle at 10% 90%, rgba(251, 113, 133, 0.10), transparent 45%), #F8FAFC"
+    sidebar_bg = "#FFFFFF"
+    card_bg = "linear-gradient(145deg, #FFFFFF 0%, #F0F9FF 100%)"
+    text_col = "#0F172A"
+    accent_col = "#0EA5E9"
+    border_col = "rgba(14, 165, 233, 0.22)"
+
 st.markdown(
-    """
+    f"""
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-    html, body, [class*="css"] {
+    html, body, [class*="css"] {{
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
-    }
+    }}
 
-    .stApp {
-        background: radial-gradient(circle at 85% 10%, rgba(37, 99, 235, 0.14), transparent 40%),
-                    radial-gradient(circle at 10% 90%, rgba(56, 189, 248, 0.08), transparent 40%),
-                    #07111F !important;
-        color: #FFFFFF !important;
-    }
+    .stApp {{
+        background: {bg_css} !important;
+        color: {text_col} !important;
+    }}
 
-    section[data-testid="stSidebar"] {
-        background-color: #081321 !important;
-        border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+    section[data-testid="stSidebar"] {{
+        background-color: {sidebar_bg} !important;
+        border-right: 1px solid {border_col} !important;
         width: 280px !important;
-    }
+    }}
 
-    h1 {
+    h1 {{
         font-size: 34px !important;
         font-weight: 700 !important;
         letter-spacing: -0.02em !important;
-        color: #FFFFFF !important;
-    }
+        color: {text_col} !important;
+    }}
 
-    h2, h3 {
+    h2, h3 {{
         font-size: 22px !important;
         font-weight: 600 !important;
-        color: #CBD5E1 !important;
-    }
+        color: {text_col} !important;
+    }}
 
-    div[data-testid="stMetric"] {
-        background: linear-gradient(145deg, #111C31 0%, #0E1729 100%) !important;
-        border: 1px solid rgba(255, 255, 255, 0.08) !important;
-        border-top: 2px solid #2563EB !important;
+    div[data-testid="stMetric"] {{
+        background: {card_bg} !important;
+        border: 1px solid {border_col} !important;
+        border-top: 2px solid {accent_col} !important;
         border-radius: 16px !important;
         padding: 24px !important;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
-        transition: transform 0.2s ease, border-color 0.2s ease !important;
-    }
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+    }}
 
     div[data-testid="stMetric"]:hover {
         transform: translateY(-2px);
@@ -195,14 +212,24 @@ if st.session_state.user is None:
     st.stop()
 
 user = st.session_state.user
+
+# Top Sun / Moon Theme Toggle
+_, t_sun, t_moon = st.columns([8, 0.6, 0.6])
+if t_sun.button("☀️", help="Light Theme (White, Sky Blue & Light Red)"):
+    st.session_state.theme_mode = "light"
+    st.rerun()
+if t_moon.button("🌙", help="Dark Theme (Full Blue)"):
+    st.session_state.theme_mode = "dark"
+    st.rerun()
+
+header_bg = "linear-gradient(135deg, #2563EB, #1D4ED8)" if is_dark else "linear-gradient(135deg, #0EA5E9, #FB7185)"
 st.sidebar.markdown(
     f"""
-    <div style="display:flex;align-items:center;gap:10px;padding:6px 0 14px 0;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:14px;">
-      <div style="width:36px;height:36px;border-radius:9px;background:#2563EB;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;">⚡</div>
-      <div>
-        <div style="font-size:15px;font-weight:700;color:#fff;line-height:1.2;">PDEWS AI</div>
-        <div style="font-size:11px;color:#94a3b8;">Early Warning System</div>
-      </div>
+    <div style="background:{header_bg};border-radius:0 0 28px 28px;padding:18px 14px;margin:-16px -16px 16px -16px;text-align:center;color:#fff;">
+      <div style="font-size:15px;font-weight:800;letter-spacing:0.04em;">⚡ pdews-ai</div>
+      <div style="width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,0.2);margin:10px auto 6px auto;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;">{user['full_name'][0]}</div>
+      <div style="font-size:14px;font-weight:700;">{user['full_name']}</div>
+      <div style="font-size:11px;opacity:0.9;">{user['role']} · Plant Control</div>
     </div>
     """,
     unsafe_allow_html=True,
