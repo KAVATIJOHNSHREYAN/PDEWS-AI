@@ -4,17 +4,17 @@ import { Activity, AlertTriangle, Lock, User as UserIcon, ShieldCheck } from "lu
 import { useAuth } from "../context/AuthContext";
 
 const DEMO_ACCOUNTS = [
-  { label: "Admin", username: "admin", pass: "Admin@123", role: "Admin" },
-  { label: "Manager", username: "manager", pass: "Manager@123", role: "Manager" },
-  { label: "Engineer", username: "engineer", pass: "Engineer@123", role: "Engineer" },
-  { label: "Supervisor", username: "supervisor", pass: "Supervisor@123", role: "Supervisor" },
+  { label: "Admin", username: "admin", pass: "admin123", role: "Admin" },
+  { label: "Manager", username: "manager", pass: "manager123", role: "Manager" },
+  { label: "Engineer", username: "engineer", pass: "engineer123", role: "Engineer" },
+  { label: "Supervisor", username: "supervisor", pass: "supervisor123", role: "Supervisor" },
 ];
 
 export function LoginPage() {
   const { login } = useAuth();
   const navigate = useNavigate();
   const [username, setUsername] = useState("admin");
-  const [password, setPassword] = useState("Admin@123");
+  const [password, setPassword] = useState("admin123");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 

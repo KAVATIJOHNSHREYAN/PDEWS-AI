@@ -7,7 +7,7 @@ client = TestClient(app)
 def get_auth_headers():
     res = client.post(
         "/api/v1/auth/login",
-        json={"username": "admin", "password": "Admin@123"},
+        json={"username": "admin", "password": "admin123"},
     )
     assert res.status_code == 200
     token = res.json()["access_token"]

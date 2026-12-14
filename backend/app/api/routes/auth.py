@@ -19,6 +19,9 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 
 @router.post("/login", response_model=TokenResponse)
 def login(payload: LoginRequest, db: Session = Depends(get_db)):
+    if db.query(User).count() == 0:
+        from app.services.dataset_generator import seed_database
+        seed_database(db, limit_per_table=100)
     user = db.query(User).filter(User.username == payload.username).first()
     if not user or not verify_password(payload.password, user.hashed_password):
         raise HTTPException(
