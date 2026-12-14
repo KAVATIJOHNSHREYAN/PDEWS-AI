@@ -24,7 +24,7 @@ from app.models.models import (
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 
-BASE_DIR = Path(__file__).resolve().parents[3]
+BASE_DIR = Path(__file__).resolve().parents[2]
 DATASETS_DIR = BASE_DIR / "datasets"
 
 
