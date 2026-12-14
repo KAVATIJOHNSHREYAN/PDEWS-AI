@@ -61,11 +61,8 @@ export function Layout() {
   const [liveAlertCount, setLiveAlertCount] = useState(0);
 
   useEffect(() => {
-    const wsUrl =
-      window.location.hostname.endsWith("onrender.com") ||
-      window.location.hostname.endsWith("vercel.app")
-        ? "wss://pdews-ai.onrender.com/ws/alerts"
-        : "ws://127.0.0.1:8000/ws/alerts";
+    const proto = window.location.protocol === "https:" ? "wss:" : "ws:";
+    const wsUrl = `${proto}//${window.location.host}/ws/alerts`;
     const ws = new WebSocket(wsUrl);
     ws.onmessage = (event) => {
       try {
