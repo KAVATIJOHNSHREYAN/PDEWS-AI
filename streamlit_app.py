@@ -89,6 +89,25 @@ st.markdown(
         border-radius: 16px !important;
         overflow: hidden !important;
     }
+
+    /* Hide radio circles and style as enterprise nav pills */
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
+        display: none !important;
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label {
+        padding: 10px 14px !important;
+        border-radius: 10px !important;
+        margin-bottom: 4px !important;
+        transition: background 0.15s ease !important;
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover {
+        background: rgba(37, 99, 235, 0.15) !important;
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label[data-checked="true"] {
+        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+        color: #FFFFFF !important;
+        font-weight: 600 !important;
+    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -194,9 +213,18 @@ if page == "Dashboard":
     c3.metric("Active Critical Alerts", int(((df_alerts['severity']=='Critical') & (df_alerts['status']=='Active')).sum()))
     c4.metric("AI Model Accuracy", f"{predictor.accuracy*100:.1f}%")
 
-    st.subheader("Production Output by Shift")
-    shift_df = df_prod.groupby("shift")[["target_units", "actual_units"]].sum()
-    st.bar_chart(shift_df)
+    col_left, col_right = st.columns([2, 1])
+    with col_left:
+        st.subheader("Production Output by Shift")
+        shift_df = df_prod.groupby("shift")[["target_units", "actual_units"]].sum()
+        st.bar_chart(shift_df)
+    with col_right:
+        st.subheader("Machine Status Breakdown")
+        status_df = df_machines["status"].value_counts()
+        st.bar_chart(status_df)
+
+    st.subheader("Recent Active Alerts")
+    st.dataframe(df_alerts[df_alerts["status"] == "Active"].head(8), use_container_width=True)
 
 elif page == "Machines":
     st.title("Machine Health Monitoring")
