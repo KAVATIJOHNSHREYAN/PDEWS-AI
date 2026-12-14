@@ -110,6 +110,22 @@ st.markdown(
         overflow: hidden !important;
     }
 
+    section[data-testid="stSidebar"] .stButton > button {
+        background: transparent !important;
+        border: 1px solid transparent !important;
+        box-shadow: none !important;
+        justify-content: flex-start !important;
+        padding-left: 14px !important;
+        height: 40px !important;
+        border-radius: 12px !important;
+    }
+
+    section[data-testid="stSidebar"] .stButton > button:hover {
+        background: rgba(37, 99, 235, 0.14) !important;
+        border: 1px solid rgba(96, 165, 250, 0.25) !important;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+    }
+
     /* Hide radio circles and style as enterprise nav pills */
     section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
         display: none !important;
