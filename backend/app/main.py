@@ -5,7 +5,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import settings
 from app.core.database import Base, SessionLocal, engine
-from app.models.models import Alert
+from app.models.models import Alert, User
+from app.services.dataset_generator import seed_database
 from app.api.routes import (
     alerts,
     auth,
@@ -24,6 +25,12 @@ from app.api.routes import (
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     Base.metadata.create_all(bind=engine)
+    db = SessionLocal()
+    try:
+        if db.query(User).count() == 0:
+            seed_database(db, limit_per_table=100)
+    finally:
+        db.close()
     yield
 
 
@@ -37,6 +44,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.CORS_ORIGINS,
+    allow_origin_regex=r"https://.*\.onrender\.com",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
