@@ -13,28 +13,81 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    html, body, [class*="css"] {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    }
+
     .stApp {
-        background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.14), transparent 45%),
-                    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.08), transparent 45%),
-                    #070b14;
-        color: #f1f5f9;
+        background: radial-gradient(circle at 85% 10%, rgba(37, 99, 235, 0.14), transparent 40%),
+                    radial-gradient(circle at 10% 90%, rgba(56, 189, 248, 0.08), transparent 40%),
+                    #07111F !important;
+        color: #FFFFFF !important;
     }
+
     section[data-testid="stSidebar"] {
-        background-color: #0b1220 !important;
-        border-right: 1px solid #1e293b;
+        background-color: #081321 !important;
+        border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+        width: 280px !important;
     }
+
+    h1 {
+        font-size: 34px !important;
+        font-weight: 700 !important;
+        letter-spacing: -0.02em !important;
+        color: #FFFFFF !important;
+    }
+
+    h2, h3 {
+        font-size: 22px !important;
+        font-weight: 600 !important;
+        color: #CBD5E1 !important;
+    }
+
     div[data-testid="stMetric"] {
-        background: rgba(15, 23, 42, 0.85);
-        border: 1px solid rgba(59, 130, 246, 0.25);
-        border-radius: 12px;
-        padding: 16px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+        background: linear-gradient(145deg, #111C31 0%, #0E1729 100%) !important;
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-top: 2px solid #2563EB !important;
+        border-radius: 16px !important;
+        padding: 24px !important;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+        transition: transform 0.2s ease, border-color 0.2s ease !important;
     }
-    .stButton > button[kind="primary"] {
-        background: linear-gradient(135deg, #2563eb, #1d4ed8);
-        border: none;
-        border-radius: 8px;
-        font-weight: 600;
+
+    div[data-testid="stMetric"]:hover {
+        transform: translateY(-2px);
+        border-color: rgba(96, 165, 250, 0.45) !important;
+    }
+
+    div[data-testid="stForm"] {
+        background: linear-gradient(145deg, #111C31 0%, #0E1729 100%) !important;
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-radius: 16px !important;
+        padding: 24px !important;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55) !important;
+    }
+
+    .stButton > button, div[data-testid="stFormSubmitButton"] > button {
+        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+        color: #FFFFFF !important;
+        border: 1px solid rgba(96, 165, 250, 0.3) !important;
+        border-radius: 12px !important;
+        height: 46px !important;
+        font-weight: 600 !important;
+        box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35) !important;
+        transition: all 0.2s ease !important;
+    }
+
+    .stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 8px 24px rgba(37, 99, 235, 0.5) !important;
+    }
+
+    div[data-testid="stDataFrame"] {
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-radius: 16px !important;
+        overflow: hidden !important;
     }
     </style>
     """,
