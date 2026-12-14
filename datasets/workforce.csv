@@ -1,0 +1,1001 @@
+id,employee_id,full_name,role,shift,department,skill_level,availability_status,attendance_rate,created_at
+1,EMP-0001,Operator 0001,Quality Inspector,Night,Maintenance,Junior,Available,98.08,2025-06-01T12:00:00
+2,EMP-0002,Operator 0002,Machine Operator,Morning,Machining,Mid-Level,Available,95.87,2026-08-05T12:00:00
+3,EMP-0003,Operator 0003,Reliability Engineer,Morning,Maintenance,Mid-Level,Available,100.0,2026-03-08T12:00:00
+4,EMP-0004,Operator 0004,Quality Inspector,Afternoon,Machining,Junior,On Shift,95.68,2025-12-18T12:00:00
+5,EMP-0005,Operator 0005,Quality Inspector,Morning,Maintenance,Senior,Available,92.76,2026-10-12T12:00:00
+6,EMP-0006,Operator 0006,Maintenance Technician,Night,Assembly,Mid-Level,On Shift,93.99,2026-02-08T12:00:00
+7,EMP-0007,Operator 0007,Quality Inspector,Night,Packaging,Junior,Available,91.86,2026-07-12T12:00:00
+8,EMP-0008,Operator 0008,Maintenance Technician,Morning,Quality Assurance,Junior,Available,95.79,2026-10-01T12:00:00
+9,EMP-0009,Operator 0009,Line Supervisor,Afternoon,Packaging,Junior,On Shift,91.93,2025-03-31T12:00:00
+10,EMP-0010,Operator 0010,Quality Inspector,Night,Assembly,Senior,On Shift,89.56,2026-01-10T12:00:00
+11,EMP-0011,Operator 0011,Maintenance Technician,Morning,Quality Assurance,Lead,On Shift,96.56,2025-04-13T12:00:00
+12,EMP-0012,Operator 0012,Maintenance Technician,Afternoon,Quality Assurance,Junior,Available,95.93,2025-02-01T12:00:00
+13,EMP-0013,Operator 0013,Machine Operator,Night,Machining,Junior,On Shift,98.86,2026-05-05T12:00:00
+14,EMP-0014,Operator 0014,Reliability Engineer,Night,Maintenance,Senior,Available,96.57,2025-05-29T12:00:00
+15,EMP-0015,Operator 0015,Reliability Engineer,Night,Packaging,Lead,Available,96.22,2025-11-18T12:00:00
+16,EMP-0016,Operator 0016,Line Supervisor,Morning,Assembly,Mid-Level,On Shift,92.88,2025-08-24T12:00:00
+17,EMP-0017,Operator 0017,Quality Inspector,Afternoon,Packaging,Lead,Available,100.0,2025-06-16T12:00:00
+18,EMP-0018,Operator 0018,Maintenance Technician,Afternoon,Quality Assurance,Senior,Available,92.34,2026-09-18T12:00:00
+19,EMP-0019,Operator 0019,Machine Operator,Morning,Quality Assurance,Junior,On Shift,96.74,2025-10-27T12:00:00
+20,EMP-0020,Operator 0020,Maintenance Technician,Morning,Quality Assurance,Junior,Available,89.38,2026-07-11T12:00:00
+21,EMP-0021,Operator 0021,Machine Operator,Morning,Maintenance,Junior,On Shift,99.49,2026-06-12T12:00:00
+22,EMP-0022,Operator 0022,Reliability Engineer,Night,Packaging,Junior,On Shift,90.56,2026-10-05T12:00:00
+23,EMP-0023,Operator 0023,Line Supervisor,Night,Assembly,Senior,Available,99.76,2025-11-11T12:00:00
+24,EMP-0024,Operator 0024,Machine Operator,Morning,Maintenance,Mid-Level,On Shift,89.94,2026-03-16T12:00:00
+25,EMP-0025,Operator 0025,Line Supervisor,Morning,Assembly,Senior,Available,100.0,2026-04-06T12:00:00
+26,EMP-0026,Operator 0026,Machine Operator,Morning,Packaging,Mid-Level,On Shift,94.96,2025-12-06T12:00:00
+27,EMP-0027,Operator 0027,Reliability Engineer,Night,Maintenance,Junior,On Shift,100.0,2025-01-03T12:00:00
+28,EMP-0028,Operator 0028,Machine Operator,Morning,Machining,Senior,On Shift,94.89,2026-04-23T12:00:00
+29,EMP-0029,Operator 0029,Machine Operator,Afternoon,Packaging,Junior,On Shift,92.36,2025-10-19T12:00:00
+30,EMP-0030,Operator 0030,Quality Inspector,Night,Quality Assurance,Junior,Available,96.91,2026-01-09T12:00:00
+31,EMP-0031,Operator 0031,Maintenance Technician,Morning,Maintenance,Mid-Level,Available,95.06,2025-01-02T12:00:00
+32,EMP-0032,Operator 0032,Line Supervisor,Afternoon,Machining,Senior,Available,95.52,2025-01-13T12:00:00
+33,EMP-0033,Operator 0033,Machine Operator,Night,Maintenance,Junior,Available,94.72,2025-06-23T12:00:00
+34,EMP-0034,Operator 0034,Quality Inspector,Morning,Maintenance,Junior,On Shift,89.11,2025-03-27T12:00:00
+35,EMP-0035,Operator 0035,Machine Operator,Afternoon,Quality Assurance,Lead,On Shift,97.26,2026-01-16T12:00:00
+36,EMP-0036,Operator 0036,Line Supervisor,Afternoon,Machining,Junior,On Shift,95.82,2025-03-30T12:00:00
+37,EMP-0037,Operator 0037,Maintenance Technician,Afternoon,Maintenance,Lead,Available,93.09,2025-02-21T12:00:00
+38,EMP-0038,Operator 0038,Machine Operator,Morning,Machining,Lead,On Shift,93.03,2025-01-09T12:00:00
+39,EMP-0039,Operator 0039,Maintenance Technician,Morning,Machining,Senior,On Leave,97.64,2026-06-06T12:00:00
+40,EMP-0040,Operator 0040,Quality Inspector,Afternoon,Packaging,Senior,On Leave,95.45,2026-09-25T12:00:00
+41,EMP-0041,Operator 0041,Line Supervisor,Night,Quality Assurance,Mid-Level,Available,97.95,2025-07-01T12:00:00
+42,EMP-0042,Operator 0042,Reliability Engineer,Night,Machining,Senior,Available,98.99,2025-07-24T12:00:00
+43,EMP-0043,Operator 0043,Maintenance Technician,Afternoon,Assembly,Lead,Available,91.03,2026-02-12T12:00:00
+44,EMP-0044,Operator 0044,Machine Operator,Night,Quality Assurance,Lead,On Leave,98.69,2026-04-25T12:00:00
+45,EMP-0045,Operator 0045,Line Supervisor,Afternoon,Assembly,Lead,On Shift,97.64,2026-03-29T12:00:00
+46,EMP-0046,Operator 0046,Machine Operator,Morning,Maintenance,Lead,Available,91.95,2025-06-29T12:00:00
+47,EMP-0047,Operator 0047,Machine Operator,Morning,Quality Assurance,Junior,On Shift,89.48,2026-08-10T12:00:00
+48,EMP-0048,Operator 0048,Reliability Engineer,Afternoon,Maintenance,Junior,Available,97.64,2025-04-01T12:00:00
+49,EMP-0049,Operator 0049,Machine Operator,Night,Packaging,Mid-Level,Available,96.99,2026-09-18T12:00:00
+50,EMP-0050,Operator 0050,Quality Inspector,Morning,Maintenance,Junior,Available,90.51,2025-02-28T12:00:00
+51,EMP-0051,Operator 0051,Quality Inspector,Afternoon,Packaging,Mid-Level,On Shift,98.07,2025-10-08T12:00:00
+52,EMP-0052,Operator 0052,Quality Inspector,Afternoon,Machining,Mid-Level,Available,99.64,2025-11-23T12:00:00
+53,EMP-0053,Operator 0053,Maintenance Technician,Morning,Quality Assurance,Lead,On Shift,100.0,2025-07-25T12:00:00
+54,EMP-0054,Operator 0054,Reliability Engineer,Afternoon,Maintenance,Senior,On Shift,95.22,2025-06-09T12:00:00
+55,EMP-0055,Operator 0055,Machine Operator,Morning,Quality Assurance,Junior,On Shift,97.33,2025-02-24T12:00:00
+56,EMP-0056,Operator 0056,Machine Operator,Afternoon,Maintenance,Junior,On Shift,87.76,2025-02-04T12:00:00
+57,EMP-0057,Operator 0057,Maintenance Technician,Afternoon,Quality Assurance,Lead,Available,92.59,2026-01-14T12:00:00
+58,EMP-0058,Operator 0058,Machine Operator,Afternoon,Assembly,Junior,Available,89.21,2025-07-02T12:00:00
+59,EMP-0059,Operator 0059,Reliability Engineer,Afternoon,Quality Assurance,Junior,On Shift,100.0,2025-11-02T12:00:00
+60,EMP-0060,Operator 0060,Reliability Engineer,Night,Machining,Senior,Available,96.52,2026-06-30T12:00:00
+61,EMP-0061,Operator 0061,Reliability Engineer,Morning,Assembly,Lead,On Shift,93.76,2025-05-17T12:00:00
+62,EMP-0062,Operator 0062,Machine Operator,Night,Assembly,Mid-Level,Available,98.86,2026-06-20T12:00:00
+63,EMP-0063,Operator 0063,Line Supervisor,Afternoon,Maintenance,Mid-Level,Available,94.87,2026-08-28T12:00:00
+64,EMP-0064,Operator 0064,Machine Operator,Afternoon,Quality Assurance,Senior,Available,94.22,2025-02-10T12:00:00
+65,EMP-0065,Operator 0065,Maintenance Technician,Night,Packaging,Junior,On Shift,93.63,2025-01-30T12:00:00
+66,EMP-0066,Operator 0066,Reliability Engineer,Night,Quality Assurance,Senior,Available,87.09,2026-08-05T12:00:00
+67,EMP-0067,Operator 0067,Reliability Engineer,Morning,Packaging,Junior,Available,93.95,2025-04-19T12:00:00
+68,EMP-0068,Operator 0068,Quality Inspector,Afternoon,Packaging,Lead,On Shift,92.71,2026-09-24T12:00:00
+69,EMP-0069,Operator 0069,Maintenance Technician,Afternoon,Maintenance,Lead,Available,89.86,2025-02-20T12:00:00
+70,EMP-0070,Operator 0070,Machine Operator,Morning,Maintenance,Junior,On Shift,95.22,2026-02-08T12:00:00
+71,EMP-0071,Operator 0071,Line Supervisor,Night,Packaging,Junior,On Shift,86.38,2026-03-04T12:00:00
+72,EMP-0072,Operator 0072,Quality Inspector,Morning,Packaging,Lead,Available,96.63,2026-03-13T12:00:00
+73,EMP-0073,Operator 0073,Quality Inspector,Morning,Assembly,Senior,Available,96.55,2026-05-19T12:00:00
+74,EMP-0074,Operator 0074,Maintenance Technician,Night,Maintenance,Junior,On Shift,95.63,2026-06-04T12:00:00
+75,EMP-0075,Operator 0075,Reliability Engineer,Morning,Maintenance,Lead,On Shift,99.09,2026-02-26T12:00:00
+76,EMP-0076,Operator 0076,Quality Inspector,Night,Maintenance,Mid-Level,Available,94.62,2025-02-10T12:00:00
+77,EMP-0077,Operator 0077,Maintenance Technician,Afternoon,Packaging,Mid-Level,On Shift,93.13,2025-02-07T12:00:00
+78,EMP-0078,Operator 0078,Reliability Engineer,Afternoon,Quality Assurance,Mid-Level,On Leave,96.87,2026-03-22T12:00:00
+79,EMP-0079,Operator 0079,Machine Operator,Afternoon,Machining,Senior,On Shift,95.78,2025-06-18T12:00:00
+80,EMP-0080,Operator 0080,Reliability Engineer,Afternoon,Quality Assurance,Senior,On Shift,95.53,2025-04-06T12:00:00
+81,EMP-0081,Operator 0081,Reliability Engineer,Night,Quality Assurance,Mid-Level,On Shift,98.28,2026-07-27T12:00:00
+82,EMP-0082,Operator 0082,Reliability Engineer,Morning,Packaging,Junior,On Shift,98.14,2025-05-27T12:00:00
+83,EMP-0083,Operator 0083,Machine Operator,Night,Assembly,Junior,On Shift,98.48,2026-09-01T12:00:00
+84,EMP-0084,Operator 0084,Quality Inspector,Afternoon,Quality Assurance,Mid-Level,Available,87.77,2025-02-09T12:00:00
+85,EMP-0085,Operator 0085,Maintenance Technician,Morning,Quality Assurance,Senior,On Shift,100.0,2025-12-25T12:00:00
+86,EMP-0086,Operator 0086,Line Supervisor,Morning,Quality Assurance,Senior,On Leave,88.14,2025-05-25T12:00:00
+87,EMP-0087,Operator 0087,Maintenance Technician,Afternoon,Machining,Junior,Available,92.14,2026-07-19T12:00:00
+88,EMP-0088,Operator 0088,Maintenance Technician,Night,Packaging,Mid-Level,Available,93.88,2026-09-23T12:00:00
+89,EMP-0089,Operator 0089,Machine Operator,Afternoon,Machining,Lead,Available,92.95,2025-05-04T12:00:00
+90,EMP-0090,Operator 0090,Maintenance Technician,Morning,Assembly,Senior,Available,90.81,2025-09-13T12:00:00
+91,EMP-0091,Operator 0091,Quality Inspector,Night,Maintenance,Lead,Available,91.81,2025-06-06T12:00:00
+92,EMP-0092,Operator 0092,Machine Operator,Morning,Packaging,Junior,Available,96.56,2026-04-16T12:00:00
+93,EMP-0093,Operator 0093,Line Supervisor,Night,Maintenance,Lead,Available,96.99,2025-08-06T12:00:00
+94,EMP-0094,Operator 0094,Line Supervisor,Night,Maintenance,Junior,Available,95.79,2025-12-24T12:00:00
+95,EMP-0095,Operator 0095,Reliability Engineer,Morning,Machining,Senior,On Shift,96.96,2025-04-02T12:00:00
+96,EMP-0096,Operator 0096,Reliability Engineer,Afternoon,Machining,Lead,Available,95.25,2026-01-08T12:00:00
+97,EMP-0097,Operator 0097,Maintenance Technician,Night,Packaging,Junior,Available,95.43,2025-03-26T12:00:00
+98,EMP-0098,Operator 0098,Reliability Engineer,Night,Maintenance,Junior,On Leave,98.09,2025-03-05T12:00:00
+99,EMP-0099,Operator 0099,Line Supervisor,Morning,Quality Assurance,Senior,Available,97.22,2025-06-14T12:00:00
+100,EMP-0100,Operator 0100,Maintenance Technician,Afternoon,Assembly,Senior,Available,91.76,2025-11-18T12:00:00
+101,EMP-0101,Operator 0101,Maintenance Technician,Night,Packaging,Mid-Level,Available,95.27,2026-02-10T12:00:00
+102,EMP-0102,Operator 0102,Reliability Engineer,Afternoon,Machining,Lead,Available,95.77,2025-11-18T12:00:00
+103,EMP-0103,Operator 0103,Line Supervisor,Night,Machining,Mid-Level,On Leave,100.0,2025-09-09T12:00:00
+104,EMP-0104,Operator 0104,Line Supervisor,Morning,Packaging,Mid-Level,Available,96.69,2025-10-07T12:00:00
+105,EMP-0105,Operator 0105,Quality Inspector,Morning,Packaging,Senior,Available,99.27,2025-01-17T12:00:00
+106,EMP-0106,Operator 0106,Reliability Engineer,Afternoon,Packaging,Junior,On Shift,100.0,2026-04-29T12:00:00
+107,EMP-0107,Operator 0107,Quality Inspector,Afternoon,Packaging,Junior,On Shift,93.49,2025-11-22T12:00:00
+108,EMP-0108,Operator 0108,Machine Operator,Afternoon,Assembly,Senior,On Shift,91.8,2025-01-15T12:00:00
+109,EMP-0109,Operator 0109,Line Supervisor,Night,Quality Assurance,Lead,Available,93.59,2025-02-11T12:00:00
+110,EMP-0110,Operator 0110,Quality Inspector,Afternoon,Quality Assurance,Senior,Available,98.39,2025-11-02T12:00:00
+111,EMP-0111,Operator 0111,Reliability Engineer,Afternoon,Assembly,Lead,On Leave,96.28,2026-03-29T12:00:00
+112,EMP-0112,Operator 0112,Reliability Engineer,Morning,Maintenance,Senior,Available,94.62,2025-09-25T12:00:00
+113,EMP-0113,Operator 0113,Maintenance Technician,Afternoon,Packaging,Senior,Available,93.67,2025-02-02T12:00:00
+114,EMP-0114,Operator 0114,Line Supervisor,Morning,Quality Assurance,Senior,Available,96.58,2026-07-31T12:00:00
+115,EMP-0115,Operator 0115,Machine Operator,Night,Quality Assurance,Senior,Available,92.12,2026-04-27T12:00:00
+116,EMP-0116,Operator 0116,Maintenance Technician,Morning,Quality Assurance,Senior,On Shift,91.23,2026-09-07T12:00:00
+117,EMP-0117,Operator 0117,Quality Inspector,Morning,Machining,Lead,On Shift,98.75,2026-10-07T12:00:00
+118,EMP-0118,Operator 0118,Maintenance Technician,Morning,Packaging,Senior,Available,95.51,2026-09-01T12:00:00
+119,EMP-0119,Operator 0119,Reliability Engineer,Morning,Maintenance,Mid-Level,Available,94.75,2026-08-30T12:00:00
+120,EMP-0120,Operator 0120,Machine Operator,Afternoon,Quality Assurance,Junior,On Shift,91.61,2025-08-04T12:00:00
+121,EMP-0121,Operator 0121,Reliability Engineer,Afternoon,Quality Assurance,Senior,On Shift,90.7,2026-04-26T12:00:00
+122,EMP-0122,Operator 0122,Quality Inspector,Morning,Assembly,Mid-Level,On Shift,97.4,2025-03-04T12:00:00
+123,EMP-0123,Operator 0123,Line Supervisor,Night,Assembly,Senior,On Shift,96.33,2026-07-28T12:00:00
+124,EMP-0124,Operator 0124,Line Supervisor,Morning,Maintenance,Senior,On Shift,97.71,2025-09-23T12:00:00
+125,EMP-0125,Operator 0125,Line Supervisor,Morning,Assembly,Mid-Level,On Shift,92.02,2025-12-09T12:00:00
+126,EMP-0126,Operator 0126,Line Supervisor,Morning,Quality Assurance,Junior,On Shift,91.22,2026-07-04T12:00:00
+127,EMP-0127,Operator 0127,Machine Operator,Night,Packaging,Junior,On Shift,100.0,2026-04-29T12:00:00
+128,EMP-0128,Operator 0128,Machine Operator,Afternoon,Machining,Mid-Level,On Shift,97.42,2025-12-01T12:00:00
+129,EMP-0129,Operator 0129,Reliability Engineer,Morning,Assembly,Mid-Level,On Shift,99.99,2025-03-02T12:00:00
+130,EMP-0130,Operator 0130,Quality Inspector,Afternoon,Assembly,Senior,On Shift,88.16,2026-08-01T12:00:00
+131,EMP-0131,Operator 0131,Machine Operator,Afternoon,Maintenance,Mid-Level,On Shift,92.05,2026-03-02T12:00:00
+132,EMP-0132,Operator 0132,Maintenance Technician,Morning,Packaging,Lead,On Shift,91.6,2026-03-22T12:00:00
+133,EMP-0133,Operator 0133,Line Supervisor,Night,Quality Assurance,Lead,On Leave,90.69,2025-06-16T12:00:00
+134,EMP-0134,Operator 0134,Maintenance Technician,Morning,Packaging,Junior,On Shift,90.13,2026-01-14T12:00:00
+135,EMP-0135,Operator 0135,Reliability Engineer,Afternoon,Machining,Mid-Level,Available,96.34,2025-03-28T12:00:00
+136,EMP-0136,Operator 0136,Quality Inspector,Afternoon,Maintenance,Junior,On Shift,96.92,2026-05-01T12:00:00
+137,EMP-0137,Operator 0137,Reliability Engineer,Morning,Packaging,Mid-Level,On Shift,97.03,2025-09-20T12:00:00
+138,EMP-0138,Operator 0138,Quality Inspector,Afternoon,Maintenance,Senior,Available,93.51,2026-09-20T12:00:00
+139,EMP-0139,Operator 0139,Machine Operator,Morning,Maintenance,Senior,On Shift,100.0,2025-09-22T12:00:00
+140,EMP-0140,Operator 0140,Machine Operator,Night,Maintenance,Junior,Available,87.55,2025-08-09T12:00:00
+141,EMP-0141,Operator 0141,Quality Inspector,Night,Maintenance,Mid-Level,On Shift,90.99,2025-03-08T12:00:00
+142,EMP-0142,Operator 0142,Reliability Engineer,Night,Maintenance,Senior,Available,95.07,2025-06-08T12:00:00
+143,EMP-0143,Operator 0143,Reliability Engineer,Morning,Assembly,Junior,On Shift,94.51,2025-04-02T12:00:00
+144,EMP-0144,Operator 0144,Reliability Engineer,Afternoon,Machining,Lead,Available,100.0,2026-03-18T12:00:00
+145,EMP-0145,Operator 0145,Maintenance Technician,Afternoon,Maintenance,Senior,On Shift,97.2,2025-12-11T12:00:00
+146,EMP-0146,Operator 0146,Machine Operator,Afternoon,Machining,Lead,On Shift,91.28,2026-04-03T12:00:00
+147,EMP-0147,Operator 0147,Maintenance Technician,Night,Assembly,Mid-Level,Available,91.0,2025-10-22T12:00:00
+148,EMP-0148,Operator 0148,Line Supervisor,Afternoon,Machining,Senior,Available,95.69,2026-04-30T12:00:00
+149,EMP-0149,Operator 0149,Machine Operator,Night,Packaging,Senior,On Shift,87.57,2025-07-13T12:00:00
+150,EMP-0150,Operator 0150,Quality Inspector,Afternoon,Maintenance,Junior,On Leave,95.06,2026-04-26T12:00:00
+151,EMP-0151,Operator 0151,Line Supervisor,Morning,Packaging,Lead,Available,94.14,2026-05-07T12:00:00
+152,EMP-0152,Operator 0152,Maintenance Technician,Morning,Packaging,Lead,Available,92.84,2026-03-02T12:00:00
+153,EMP-0153,Operator 0153,Line Supervisor,Morning,Machining,Senior,On Shift,94.29,2026-10-04T12:00:00
+154,EMP-0154,Operator 0154,Machine Operator,Morning,Machining,Lead,On Leave,97.42,2026-02-07T12:00:00
+155,EMP-0155,Operator 0155,Line Supervisor,Afternoon,Packaging,Lead,On Leave,99.32,2026-04-01T12:00:00
+156,EMP-0156,Operator 0156,Line Supervisor,Night,Quality Assurance,Mid-Level,Available,93.18,2025-11-05T12:00:00
+157,EMP-0157,Operator 0157,Machine Operator,Morning,Assembly,Senior,Available,96.75,2026-02-25T12:00:00
+158,EMP-0158,Operator 0158,Line Supervisor,Afternoon,Maintenance,Junior,On Shift,93.26,2026-09-07T12:00:00
+159,EMP-0159,Operator 0159,Line Supervisor,Morning,Packaging,Senior,On Shift,98.16,2025-10-25T12:00:00
+160,EMP-0160,Operator 0160,Machine Operator,Morning,Quality Assurance,Junior,On Shift,100.0,2025-01-02T12:00:00
+161,EMP-0161,Operator 0161,Quality Inspector,Afternoon,Maintenance,Senior,On Shift,100.0,2025-12-27T12:00:00
+162,EMP-0162,Operator 0162,Reliability Engineer,Afternoon,Maintenance,Senior,Available,95.06,2025-10-10T12:00:00
+163,EMP-0163,Operator 0163,Reliability Engineer,Night,Maintenance,Junior,On Shift,95.05,2026-09-26T12:00:00
+164,EMP-0164,Operator 0164,Maintenance Technician,Afternoon,Packaging,Senior,Available,92.4,2025-11-14T12:00:00
+165,EMP-0165,Operator 0165,Machine Operator,Morning,Machining,Lead,On Shift,89.06,2025-09-16T12:00:00
+166,EMP-0166,Operator 0166,Maintenance Technician,Morning,Machining,Senior,On Shift,91.93,2025-08-26T12:00:00
+167,EMP-0167,Operator 0167,Reliability Engineer,Afternoon,Machining,Mid-Level,On Shift,95.34,2025-09-21T12:00:00
+168,EMP-0168,Operator 0168,Reliability Engineer,Afternoon,Machining,Lead,Available,90.6,2025-04-07T12:00:00
+169,EMP-0169,Operator 0169,Machine Operator,Night,Packaging,Lead,On Leave,95.94,2026-08-11T12:00:00
+170,EMP-0170,Operator 0170,Machine Operator,Afternoon,Assembly,Senior,On Shift,97.32,2025-10-13T12:00:00
+171,EMP-0171,Operator 0171,Maintenance Technician,Afternoon,Maintenance,Senior,Available,100.0,2025-06-07T12:00:00
+172,EMP-0172,Operator 0172,Maintenance Technician,Night,Quality Assurance,Senior,On Shift,96.94,2025-08-14T12:00:00
+173,EMP-0173,Operator 0173,Reliability Engineer,Night,Machining,Junior,On Leave,90.69,2025-03-02T12:00:00
+174,EMP-0174,Operator 0174,Quality Inspector,Night,Maintenance,Lead,On Shift,100.0,2026-03-06T12:00:00
+175,EMP-0175,Operator 0175,Quality Inspector,Morning,Maintenance,Junior,Available,91.31,2025-07-16T12:00:00
+176,EMP-0176,Operator 0176,Line Supervisor,Afternoon,Quality Assurance,Mid-Level,Available,94.84,2026-08-15T12:00:00
+177,EMP-0177,Operator 0177,Quality Inspector,Afternoon,Maintenance,Lead,Available,94.64,2026-08-22T12:00:00
+178,EMP-0178,Operator 0178,Maintenance Technician,Night,Machining,Mid-Level,On Shift,93.78,2026-06-06T12:00:00
+179,EMP-0179,Operator 0179,Line Supervisor,Night,Quality Assurance,Senior,On Shift,99.92,2026-06-29T12:00:00
+180,EMP-0180,Operator 0180,Line Supervisor,Night,Packaging,Senior,On Leave,89.43,2025-07-05T12:00:00
+181,EMP-0181,Operator 0181,Machine Operator,Night,Quality Assurance,Mid-Level,On Shift,98.77,2025-09-10T12:00:00
+182,EMP-0182,Operator 0182,Machine Operator,Night,Packaging,Mid-Level,On Leave,92.52,2026-04-01T12:00:00
+183,EMP-0183,Operator 0183,Machine Operator,Afternoon,Machining,Lead,On Leave,88.67,2025-09-03T12:00:00
+184,EMP-0184,Operator 0184,Machine Operator,Night,Packaging,Senior,Available,94.78,2026-09-17T12:00:00
+185,EMP-0185,Operator 0185,Reliability Engineer,Afternoon,Quality Assurance,Senior,Available,99.66,2025-01-01T12:00:00
+186,EMP-0186,Operator 0186,Quality Inspector,Afternoon,Assembly,Senior,On Leave,94.66,2025-01-27T12:00:00
+187,EMP-0187,Operator 0187,Maintenance Technician,Afternoon,Quality Assurance,Senior,On Leave,97.7,2026-05-10T12:00:00
+188,EMP-0188,Operator 0188,Quality Inspector,Morning,Maintenance,Senior,On Shift,99.14,2025-11-29T12:00:00
+189,EMP-0189,Operator 0189,Machine Operator,Morning,Assembly,Mid-Level,On Leave,90.27,2025-05-14T12:00:00
+190,EMP-0190,Operator 0190,Reliability Engineer,Morning,Machining,Junior,Available,95.99,2025-11-05T12:00:00
+191,EMP-0191,Operator 0191,Machine Operator,Night,Quality Assurance,Junior,Available,99.34,2025-08-24T12:00:00
+192,EMP-0192,Operator 0192,Quality Inspector,Morning,Maintenance,Mid-Level,On Shift,85.49,2025-03-02T12:00:00
+193,EMP-0193,Operator 0193,Line Supervisor,Afternoon,Machining,Senior,Available,91.86,2026-01-30T12:00:00
+194,EMP-0194,Operator 0194,Maintenance Technician,Morning,Maintenance,Mid-Level,Available,94.22,2026-02-04T12:00:00
+195,EMP-0195,Operator 0195,Maintenance Technician,Morning,Quality Assurance,Mid-Level,On Shift,96.91,2026-07-10T12:00:00
+196,EMP-0196,Operator 0196,Maintenance Technician,Afternoon,Quality Assurance,Mid-Level,On Leave,97.43,2026-04-09T12:00:00
+197,EMP-0197,Operator 0197,Machine Operator,Morning,Assembly,Senior,On Leave,94.14,2025-04-19T12:00:00
+198,EMP-0198,Operator 0198,Maintenance Technician,Afternoon,Packaging,Lead,On Shift,93.18,2025-11-22T12:00:00
+199,EMP-0199,Operator 0199,Reliability Engineer,Night,Quality Assurance,Mid-Level,On Leave,96.67,2025-01-25T12:00:00
+200,EMP-0200,Operator 0200,Line Supervisor,Afternoon,Machining,Junior,On Shift,97.53,2026-09-01T12:00:00
+201,EMP-0201,Operator 0201,Line Supervisor,Night,Packaging,Mid-Level,Available,98.63,2026-04-05T12:00:00
+202,EMP-0202,Operator 0202,Machine Operator,Afternoon,Maintenance,Mid-Level,Available,82.74,2026-04-25T12:00:00
+203,EMP-0203,Operator 0203,Line Supervisor,Afternoon,Maintenance,Senior,Available,89.89,2026-07-27T12:00:00
+204,EMP-0204,Operator 0204,Maintenance Technician,Morning,Machining,Lead,Available,92.81,2026-06-07T12:00:00
+205,EMP-0205,Operator 0205,Quality Inspector,Morning,Packaging,Lead,Available,87.06,2025-04-14T12:00:00
+206,EMP-0206,Operator 0206,Machine Operator,Afternoon,Packaging,Junior,Available,95.05,2025-09-27T12:00:00
+207,EMP-0207,Operator 0207,Machine Operator,Night,Machining,Junior,Available,99.42,2026-03-27T12:00:00
+208,EMP-0208,Operator 0208,Line Supervisor,Afternoon,Machining,Lead,On Shift,96.83,2026-07-16T12:00:00
+209,EMP-0209,Operator 0209,Machine Operator,Night,Assembly,Senior,On Shift,96.45,2026-05-30T12:00:00
+210,EMP-0210,Operator 0210,Quality Inspector,Morning,Machining,Lead,Available,100.0,2025-03-21T12:00:00
+211,EMP-0211,Operator 0211,Reliability Engineer,Afternoon,Quality Assurance,Lead,Available,98.88,2025-08-10T12:00:00
+212,EMP-0212,Operator 0212,Quality Inspector,Morning,Maintenance,Junior,On Shift,96.79,2026-08-31T12:00:00
+213,EMP-0213,Operator 0213,Reliability Engineer,Night,Packaging,Junior,On Shift,99.57,2025-11-08T12:00:00
+214,EMP-0214,Operator 0214,Maintenance Technician,Morning,Maintenance,Mid-Level,On Leave,93.29,2025-06-22T12:00:00
+215,EMP-0215,Operator 0215,Quality Inspector,Morning,Packaging,Lead,On Shift,99.66,2026-10-14T12:00:00
+216,EMP-0216,Operator 0216,Quality Inspector,Night,Maintenance,Lead,Available,100.0,2026-09-02T12:00:00
+217,EMP-0217,Operator 0217,Reliability Engineer,Afternoon,Assembly,Lead,Available,92.0,2026-08-27T12:00:00
+218,EMP-0218,Operator 0218,Line Supervisor,Afternoon,Maintenance,Junior,Available,93.78,2026-08-18T12:00:00
+219,EMP-0219,Operator 0219,Machine Operator,Night,Assembly,Lead,On Shift,93.04,2025-10-21T12:00:00
+220,EMP-0220,Operator 0220,Maintenance Technician,Night,Machining,Junior,Available,83.95,2025-03-31T12:00:00
+221,EMP-0221,Operator 0221,Machine Operator,Night,Assembly,Junior,Available,93.26,2025-05-27T12:00:00
+222,EMP-0222,Operator 0222,Maintenance Technician,Afternoon,Assembly,Senior,On Leave,93.03,2026-01-07T12:00:00
+223,EMP-0223,Operator 0223,Quality Inspector,Night,Quality Assurance,Senior,Available,100.0,2026-09-27T12:00:00
+224,EMP-0224,Operator 0224,Line Supervisor,Afternoon,Quality Assurance,Lead,On Leave,100.0,2025-11-19T12:00:00
+225,EMP-0225,Operator 0225,Reliability Engineer,Morning,Packaging,Junior,Available,96.05,2025-10-03T12:00:00
+226,EMP-0226,Operator 0226,Reliability Engineer,Afternoon,Maintenance,Mid-Level,Available,96.12,2025-04-15T12:00:00
+227,EMP-0227,Operator 0227,Quality Inspector,Morning,Assembly,Senior,On Shift,100.0,2026-08-12T12:00:00
+228,EMP-0228,Operator 0228,Reliability Engineer,Afternoon,Maintenance,Lead,On Shift,96.98,2025-03-10T12:00:00
+229,EMP-0229,Operator 0229,Quality Inspector,Afternoon,Packaging,Mid-Level,On Shift,96.47,2025-05-30T12:00:00
+230,EMP-0230,Operator 0230,Maintenance Technician,Morning,Quality Assurance,Junior,Available,96.62,2026-04-25T12:00:00
+231,EMP-0231,Operator 0231,Maintenance Technician,Morning,Maintenance,Junior,Available,100.0,2026-02-27T12:00:00
+232,EMP-0232,Operator 0232,Maintenance Technician,Morning,Assembly,Lead,Available,96.68,2025-11-05T12:00:00
+233,EMP-0233,Operator 0233,Reliability Engineer,Morning,Assembly,Mid-Level,Available,100.0,2025-07-13T12:00:00
+234,EMP-0234,Operator 0234,Machine Operator,Morning,Maintenance,Senior,On Shift,95.05,2026-03-28T12:00:00
+235,EMP-0235,Operator 0235,Machine Operator,Morning,Packaging,Mid-Level,On Shift,85.47,2026-09-19T12:00:00
+236,EMP-0236,Operator 0236,Reliability Engineer,Morning,Quality Assurance,Senior,On Leave,86.12,2026-07-09T12:00:00
+237,EMP-0237,Operator 0237,Reliability Engineer,Night,Machining,Lead,Available,100.0,2025-10-01T12:00:00
+238,EMP-0238,Operator 0238,Maintenance Technician,Afternoon,Quality Assurance,Senior,On Shift,99.0,2026-07-19T12:00:00
+239,EMP-0239,Operator 0239,Line Supervisor,Morning,Packaging,Lead,On Shift,91.39,2026-08-12T12:00:00
+240,EMP-0240,Operator 0240,Reliability Engineer,Afternoon,Machining,Mid-Level,Available,96.04,2026-05-12T12:00:00
+241,EMP-0241,Operator 0241,Quality Inspector,Afternoon,Assembly,Lead,Available,94.87,2026-08-02T12:00:00
+242,EMP-0242,Operator 0242,Reliability Engineer,Night,Machining,Lead,On Leave,95.34,2026-09-14T12:00:00
+243,EMP-0243,Operator 0243,Quality Inspector,Afternoon,Assembly,Lead,Available,100.0,2026-04-21T12:00:00
+244,EMP-0244,Operator 0244,Maintenance Technician,Night,Machining,Junior,On Shift,99.2,2026-09-16T12:00:00
+245,EMP-0245,Operator 0245,Reliability Engineer,Night,Assembly,Junior,Available,98.38,2025-04-03T12:00:00
+246,EMP-0246,Operator 0246,Reliability Engineer,Night,Maintenance,Mid-Level,Available,94.24,2025-09-20T12:00:00
+247,EMP-0247,Operator 0247,Machine Operator,Afternoon,Assembly,Mid-Level,On Shift,86.78,2025-10-10T12:00:00
+248,EMP-0248,Operator 0248,Maintenance Technician,Night,Quality Assurance,Mid-Level,On Leave,98.25,2026-10-08T12:00:00
+249,EMP-0249,Operator 0249,Quality Inspector,Afternoon,Machining,Senior,On Shift,91.12,2025-01-13T12:00:00
+250,EMP-0250,Operator 0250,Line Supervisor,Afternoon,Maintenance,Senior,On Shift,92.23,2026-04-28T12:00:00
+251,EMP-0251,Operator 0251,Machine Operator,Night,Quality Assurance,Lead,Available,100.0,2026-01-30T12:00:00
+252,EMP-0252,Operator 0252,Line Supervisor,Afternoon,Machining,Senior,Available,97.61,2025-10-14T12:00:00
+253,EMP-0253,Operator 0253,Maintenance Technician,Night,Machining,Mid-Level,Available,97.49,2025-07-16T12:00:00
+254,EMP-0254,Operator 0254,Reliability Engineer,Night,Maintenance,Lead,Available,95.79,2025-06-05T12:00:00
+255,EMP-0255,Operator 0255,Quality Inspector,Afternoon,Machining,Lead,Available,90.26,2026-06-03T12:00:00
+256,EMP-0256,Operator 0256,Quality Inspector,Afternoon,Maintenance,Senior,On Shift,95.6,2026-05-05T12:00:00
+257,EMP-0257,Operator 0257,Line Supervisor,Night,Quality Assurance,Lead,Available,96.3,2025-03-19T12:00:00
+258,EMP-0258,Operator 0258,Machine Operator,Morning,Machining,Lead,Available,100.0,2026-03-12T12:00:00
+259,EMP-0259,Operator 0259,Reliability Engineer,Night,Assembly,Junior,Available,100.0,2025-02-23T12:00:00
+260,EMP-0260,Operator 0260,Maintenance Technician,Night,Assembly,Junior,On Shift,93.59,2025-01-10T12:00:00
+261,EMP-0261,Operator 0261,Quality Inspector,Morning,Machining,Junior,Available,96.92,2025-02-16T12:00:00
+262,EMP-0262,Operator 0262,Line Supervisor,Afternoon,Assembly,Lead,Available,100.0,2025-11-28T12:00:00
+263,EMP-0263,Operator 0263,Maintenance Technician,Morning,Maintenance,Lead,On Shift,99.48,2025-01-09T12:00:00
+264,EMP-0264,Operator 0264,Reliability Engineer,Night,Packaging,Senior,Available,91.47,2025-11-01T12:00:00
+265,EMP-0265,Operator 0265,Line Supervisor,Morning,Assembly,Junior,Available,98.16,2025-05-30T12:00:00
+266,EMP-0266,Operator 0266,Quality Inspector,Morning,Maintenance,Senior,On Shift,94.05,2026-07-26T12:00:00
+267,EMP-0267,Operator 0267,Machine Operator,Afternoon,Assembly,Senior,On Shift,94.54,2025-04-11T12:00:00
+268,EMP-0268,Operator 0268,Line Supervisor,Night,Machining,Mid-Level,On Leave,93.58,2026-08-13T12:00:00
+269,EMP-0269,Operator 0269,Maintenance Technician,Night,Assembly,Junior,Available,85.24,2026-08-07T12:00:00
+270,EMP-0270,Operator 0270,Line Supervisor,Night,Quality Assurance,Junior,Available,92.2,2026-08-31T12:00:00
+271,EMP-0271,Operator 0271,Quality Inspector,Morning,Quality Assurance,Lead,On Shift,95.17,2026-04-26T12:00:00
+272,EMP-0272,Operator 0272,Machine Operator,Night,Assembly,Junior,On Shift,93.91,2025-06-03T12:00:00
+273,EMP-0273,Operator 0273,Reliability Engineer,Afternoon,Packaging,Junior,Available,98.16,2025-03-14T12:00:00
+274,EMP-0274,Operator 0274,Machine Operator,Night,Maintenance,Junior,On Leave,92.93,2025-09-24T12:00:00
+275,EMP-0275,Operator 0275,Machine Operator,Morning,Machining,Mid-Level,Available,97.74,2026-06-12T12:00:00
+276,EMP-0276,Operator 0276,Line Supervisor,Morning,Packaging,Mid-Level,On Shift,88.56,2025-01-22T12:00:00
+277,EMP-0277,Operator 0277,Reliability Engineer,Afternoon,Maintenance,Senior,On Shift,97.67,2026-01-16T12:00:00
+278,EMP-0278,Operator 0278,Quality Inspector,Night,Assembly,Senior,Available,94.82,2025-12-31T12:00:00
+279,EMP-0279,Operator 0279,Line Supervisor,Morning,Assembly,Senior,Available,87.16,2025-11-21T12:00:00
+280,EMP-0280,Operator 0280,Reliability Engineer,Night,Quality Assurance,Senior,On Shift,88.36,2026-07-02T12:00:00
+281,EMP-0281,Operator 0281,Machine Operator,Afternoon,Quality Assurance,Mid-Level,Available,96.24,2026-03-07T12:00:00
+282,EMP-0282,Operator 0282,Line Supervisor,Afternoon,Machining,Lead,Available,90.36,2025-12-02T12:00:00
+283,EMP-0283,Operator 0283,Reliability Engineer,Afternoon,Machining,Junior,Available,93.23,2025-12-01T12:00:00
+284,EMP-0284,Operator 0284,Quality Inspector,Afternoon,Machining,Lead,Available,92.42,2026-01-22T12:00:00
+285,EMP-0285,Operator 0285,Maintenance Technician,Morning,Assembly,Senior,Available,97.35,2026-03-02T12:00:00
+286,EMP-0286,Operator 0286,Machine Operator,Morning,Machining,Junior,Available,98.92,2025-08-08T12:00:00
+287,EMP-0287,Operator 0287,Line Supervisor,Night,Maintenance,Lead,Available,96.12,2026-04-10T12:00:00
+288,EMP-0288,Operator 0288,Maintenance Technician,Afternoon,Maintenance,Junior,Available,91.54,2025-05-12T12:00:00
+289,EMP-0289,Operator 0289,Machine Operator,Afternoon,Assembly,Senior,On Shift,88.41,2026-08-07T12:00:00
+290,EMP-0290,Operator 0290,Maintenance Technician,Night,Maintenance,Mid-Level,Available,93.58,2026-04-18T12:00:00
+291,EMP-0291,Operator 0291,Quality Inspector,Night,Quality Assurance,Mid-Level,On Shift,85.51,2025-10-14T12:00:00
+292,EMP-0292,Operator 0292,Machine Operator,Afternoon,Quality Assurance,Mid-Level,Available,91.4,2025-07-24T12:00:00
+293,EMP-0293,Operator 0293,Line Supervisor,Afternoon,Quality Assurance,Senior,Available,100.0,2026-06-17T12:00:00
+294,EMP-0294,Operator 0294,Maintenance Technician,Afternoon,Packaging,Mid-Level,On Shift,89.23,2026-05-22T12:00:00
+295,EMP-0295,Operator 0295,Line Supervisor,Night,Maintenance,Mid-Level,On Shift,99.44,2026-02-07T12:00:00
+296,EMP-0296,Operator 0296,Quality Inspector,Afternoon,Assembly,Lead,On Shift,92.02,2025-09-19T12:00:00
+297,EMP-0297,Operator 0297,Reliability Engineer,Afternoon,Packaging,Lead,Available,92.47,2025-06-23T12:00:00
+298,EMP-0298,Operator 0298,Reliability Engineer,Morning,Packaging,Senior,Available,85.69,2025-12-25T12:00:00
+299,EMP-0299,Operator 0299,Quality Inspector,Afternoon,Packaging,Mid-Level,On Shift,87.56,2026-02-13T12:00:00
+300,EMP-0300,Operator 0300,Machine Operator,Afternoon,Quality Assurance,Mid-Level,On Leave,100.0,2025-11-06T12:00:00
+301,EMP-0301,Operator 0301,Machine Operator,Afternoon,Packaging,Junior,Available,93.26,2025-05-17T12:00:00
+302,EMP-0302,Operator 0302,Quality Inspector,Night,Maintenance,Mid-Level,On Leave,99.54,2026-07-13T12:00:00
+303,EMP-0303,Operator 0303,Reliability Engineer,Morning,Quality Assurance,Mid-Level,On Shift,100.0,2025-02-16T12:00:00
+304,EMP-0304,Operator 0304,Machine Operator,Night,Assembly,Lead,Available,94.93,2025-01-30T12:00:00
+305,EMP-0305,Operator 0305,Quality Inspector,Night,Packaging,Mid-Level,On Shift,100.0,2025-01-30T12:00:00
+306,EMP-0306,Operator 0306,Quality Inspector,Night,Quality Assurance,Lead,Available,99.11,2026-08-07T12:00:00
+307,EMP-0307,Operator 0307,Reliability Engineer,Afternoon,Maintenance,Lead,Available,90.93,2025-03-30T12:00:00
+308,EMP-0308,Operator 0308,Line Supervisor,Night,Assembly,Senior,On Shift,94.03,2026-02-04T12:00:00
+309,EMP-0309,Operator 0309,Reliability Engineer,Night,Assembly,Junior,On Shift,91.17,2025-10-02T12:00:00
+310,EMP-0310,Operator 0310,Machine Operator,Morning,Maintenance,Junior,On Shift,88.3,2026-08-03T12:00:00
+311,EMP-0311,Operator 0311,Line Supervisor,Afternoon,Quality Assurance,Junior,On Shift,91.07,2026-06-14T12:00:00
+312,EMP-0312,Operator 0312,Machine Operator,Morning,Maintenance,Mid-Level,Available,98.98,2026-01-23T12:00:00
+313,EMP-0313,Operator 0313,Line Supervisor,Afternoon,Maintenance,Mid-Level,Available,94.48,2025-02-08T12:00:00
+314,EMP-0314,Operator 0314,Maintenance Technician,Afternoon,Assembly,Senior,Available,97.28,2025-03-11T12:00:00
+315,EMP-0315,Operator 0315,Maintenance Technician,Morning,Machining,Senior,Available,91.11,2025-08-17T12:00:00
+316,EMP-0316,Operator 0316,Line Supervisor,Morning,Maintenance,Lead,Available,98.28,2026-05-29T12:00:00
+317,EMP-0317,Operator 0317,Maintenance Technician,Afternoon,Quality Assurance,Senior,Available,100.0,2026-06-07T12:00:00
+318,EMP-0318,Operator 0318,Maintenance Technician,Night,Assembly,Junior,Available,93.17,2026-09-23T12:00:00
+319,EMP-0319,Operator 0319,Maintenance Technician,Night,Machining,Mid-Level,On Shift,98.08,2025-11-21T12:00:00
+320,EMP-0320,Operator 0320,Reliability Engineer,Morning,Packaging,Lead,On Shift,92.86,2025-04-16T12:00:00
+321,EMP-0321,Operator 0321,Quality Inspector,Afternoon,Machining,Mid-Level,On Leave,93.39,2025-09-15T12:00:00
+322,EMP-0322,Operator 0322,Line Supervisor,Afternoon,Assembly,Mid-Level,On Shift,91.69,2025-02-02T12:00:00
+323,EMP-0323,Operator 0323,Line Supervisor,Afternoon,Assembly,Mid-Level,Available,93.36,2025-05-18T12:00:00
+324,EMP-0324,Operator 0324,Maintenance Technician,Night,Assembly,Mid-Level,Available,98.98,2025-08-18T12:00:00
+325,EMP-0325,Operator 0325,Quality Inspector,Afternoon,Assembly,Senior,Available,92.58,2025-03-19T12:00:00
+326,EMP-0326,Operator 0326,Line Supervisor,Night,Packaging,Lead,On Shift,87.33,2026-07-29T12:00:00
+327,EMP-0327,Operator 0327,Reliability Engineer,Morning,Packaging,Senior,On Shift,89.96,2026-03-20T12:00:00
+328,EMP-0328,Operator 0328,Reliability Engineer,Morning,Packaging,Junior,On Shift,94.38,2025-04-11T12:00:00
+329,EMP-0329,Operator 0329,Machine Operator,Morning,Machining,Senior,On Shift,90.24,2025-02-19T12:00:00
+330,EMP-0330,Operator 0330,Machine Operator,Night,Machining,Lead,Available,91.9,2025-10-18T12:00:00
+331,EMP-0331,Operator 0331,Quality Inspector,Night,Quality Assurance,Lead,Available,93.24,2026-01-26T12:00:00
+332,EMP-0332,Operator 0332,Reliability Engineer,Night,Machining,Mid-Level,Available,97.65,2025-10-09T12:00:00
+333,EMP-0333,Operator 0333,Quality Inspector,Morning,Packaging,Lead,On Shift,95.06,2026-04-06T12:00:00
+334,EMP-0334,Operator 0334,Machine Operator,Morning,Quality Assurance,Mid-Level,On Shift,93.27,2025-02-20T12:00:00
+335,EMP-0335,Operator 0335,Line Supervisor,Night,Maintenance,Lead,Available,96.31,2026-09-13T12:00:00
+336,EMP-0336,Operator 0336,Line Supervisor,Afternoon,Quality Assurance,Lead,Available,91.37,2025-02-27T12:00:00
+337,EMP-0337,Operator 0337,Reliability Engineer,Morning,Machining,Senior,Available,95.15,2025-10-25T12:00:00
+338,EMP-0338,Operator 0338,Quality Inspector,Night,Packaging,Mid-Level,Available,95.85,2025-09-01T12:00:00
+339,EMP-0339,Operator 0339,Reliability Engineer,Night,Quality Assurance,Junior,On Shift,98.05,2025-11-02T12:00:00
+340,EMP-0340,Operator 0340,Machine Operator,Night,Packaging,Junior,On Shift,100.0,2026-10-05T12:00:00
+341,EMP-0341,Operator 0341,Line Supervisor,Night,Machining,Lead,On Shift,91.48,2026-06-22T12:00:00
+342,EMP-0342,Operator 0342,Quality Inspector,Afternoon,Assembly,Lead,Available,94.86,2025-05-18T12:00:00
+343,EMP-0343,Operator 0343,Maintenance Technician,Afternoon,Assembly,Mid-Level,Available,94.6,2025-05-01T12:00:00
+344,EMP-0344,Operator 0344,Reliability Engineer,Night,Packaging,Lead,Available,95.43,2025-11-13T12:00:00
+345,EMP-0345,Operator 0345,Quality Inspector,Morning,Machining,Junior,Available,98.39,2025-11-07T12:00:00
+346,EMP-0346,Operator 0346,Reliability Engineer,Afternoon,Maintenance,Mid-Level,On Shift,94.99,2026-03-05T12:00:00
+347,EMP-0347,Operator 0347,Machine Operator,Afternoon,Maintenance,Senior,Available,98.26,2025-12-26T12:00:00
+348,EMP-0348,Operator 0348,Reliability Engineer,Night,Assembly,Mid-Level,On Leave,98.06,2026-06-23T12:00:00
+349,EMP-0349,Operator 0349,Line Supervisor,Morning,Packaging,Mid-Level,On Leave,91.95,2025-10-17T12:00:00
+350,EMP-0350,Operator 0350,Quality Inspector,Morning,Machining,Senior,On Shift,100.0,2025-10-22T12:00:00
+351,EMP-0351,Operator 0351,Line Supervisor,Afternoon,Machining,Senior,On Shift,94.51,2025-06-02T12:00:00
+352,EMP-0352,Operator 0352,Line Supervisor,Afternoon,Assembly,Junior,On Shift,92.81,2025-01-26T12:00:00
+353,EMP-0353,Operator 0353,Machine Operator,Night,Packaging,Lead,Available,99.93,2024-12-29T12:00:00
+354,EMP-0354,Operator 0354,Machine Operator,Night,Assembly,Junior,On Leave,96.0,2026-09-29T12:00:00
+355,EMP-0355,Operator 0355,Line Supervisor,Night,Packaging,Junior,On Shift,99.03,2025-03-18T12:00:00
+356,EMP-0356,Operator 0356,Line Supervisor,Morning,Quality Assurance,Mid-Level,On Shift,99.87,2026-09-25T12:00:00
+357,EMP-0357,Operator 0357,Machine Operator,Afternoon,Packaging,Mid-Level,On Shift,98.68,2026-07-31T12:00:00
+358,EMP-0358,Operator 0358,Line Supervisor,Afternoon,Assembly,Junior,On Shift,96.44,2025-06-10T12:00:00
+359,EMP-0359,Operator 0359,Line Supervisor,Morning,Assembly,Mid-Level,Available,98.62,2026-03-16T12:00:00
+360,EMP-0360,Operator 0360,Maintenance Technician,Afternoon,Machining,Mid-Level,Available,92.59,2026-01-27T12:00:00
+361,EMP-0361,Operator 0361,Machine Operator,Morning,Packaging,Junior,On Shift,100.0,2025-12-17T12:00:00
+362,EMP-0362,Operator 0362,Machine Operator,Morning,Packaging,Mid-Level,On Shift,98.22,2025-08-09T12:00:00
+363,EMP-0363,Operator 0363,Machine Operator,Night,Machining,Lead,Available,95.49,2025-08-07T12:00:00
+364,EMP-0364,Operator 0364,Maintenance Technician,Morning,Machining,Lead,On Shift,95.04,2025-10-12T12:00:00
+365,EMP-0365,Operator 0365,Reliability Engineer,Morning,Maintenance,Lead,Available,100.0,2026-02-13T12:00:00
+366,EMP-0366,Operator 0366,Machine Operator,Morning,Quality Assurance,Mid-Level,Available,88.15,2025-10-21T12:00:00
+367,EMP-0367,Operator 0367,Quality Inspector,Afternoon,Assembly,Junior,On Shift,94.14,2025-05-05T12:00:00
+368,EMP-0368,Operator 0368,Machine Operator,Afternoon,Machining,Lead,Available,94.14,2025-03-28T12:00:00
+369,EMP-0369,Operator 0369,Quality Inspector,Night,Machining,Junior,On Shift,87.8,2026-02-23T12:00:00
+370,EMP-0370,Operator 0370,Maintenance Technician,Night,Machining,Lead,On Shift,97.73,2026-08-26T12:00:00
+371,EMP-0371,Operator 0371,Quality Inspector,Night,Machining,Lead,Available,94.72,2025-09-13T12:00:00
+372,EMP-0372,Operator 0372,Line Supervisor,Morning,Assembly,Junior,On Shift,99.33,2025-12-26T12:00:00
+373,EMP-0373,Operator 0373,Maintenance Technician,Night,Quality Assurance,Senior,Available,92.83,2026-06-05T12:00:00
+374,EMP-0374,Operator 0374,Machine Operator,Morning,Machining,Senior,On Leave,97.17,2025-12-22T12:00:00
+375,EMP-0375,Operator 0375,Quality Inspector,Night,Maintenance,Senior,On Shift,95.98,2025-08-21T12:00:00
+376,EMP-0376,Operator 0376,Maintenance Technician,Night,Packaging,Mid-Level,On Shift,94.3,2025-03-05T12:00:00
+377,EMP-0377,Operator 0377,Reliability Engineer,Morning,Quality Assurance,Senior,On Shift,99.18,2025-06-19T12:00:00
+378,EMP-0378,Operator 0378,Quality Inspector,Afternoon,Quality Assurance,Junior,On Shift,88.51,2025-02-20T12:00:00
+379,EMP-0379,Operator 0379,Reliability Engineer,Morning,Maintenance,Junior,Available,97.46,2025-02-04T12:00:00
+380,EMP-0380,Operator 0380,Machine Operator,Morning,Quality Assurance,Lead,On Leave,96.92,2025-01-31T12:00:00
+381,EMP-0381,Operator 0381,Quality Inspector,Afternoon,Assembly,Junior,Available,96.63,2025-04-11T12:00:00
+382,EMP-0382,Operator 0382,Maintenance Technician,Afternoon,Machining,Junior,On Shift,98.15,2025-08-01T12:00:00
+383,EMP-0383,Operator 0383,Line Supervisor,Night,Packaging,Lead,On Leave,94.82,2025-11-26T12:00:00
+384,EMP-0384,Operator 0384,Line Supervisor,Morning,Maintenance,Mid-Level,Available,93.75,2026-09-25T12:00:00
+385,EMP-0385,Operator 0385,Machine Operator,Morning,Maintenance,Mid-Level,Available,100.0,2025-05-03T12:00:00
+386,EMP-0386,Operator 0386,Quality Inspector,Night,Packaging,Lead,On Leave,97.0,2026-05-15T12:00:00
+387,EMP-0387,Operator 0387,Maintenance Technician,Afternoon,Quality Assurance,Mid-Level,On Shift,88.28,2026-03-30T12:00:00
+388,EMP-0388,Operator 0388,Maintenance Technician,Afternoon,Assembly,Lead,Available,93.27,2025-03-09T12:00:00
+389,EMP-0389,Operator 0389,Maintenance Technician,Afternoon,Machining,Junior,On Shift,86.66,2026-03-24T12:00:00
+390,EMP-0390,Operator 0390,Quality Inspector,Night,Assembly,Mid-Level,Available,93.48,2025-05-23T12:00:00
+391,EMP-0391,Operator 0391,Machine Operator,Night,Maintenance,Senior,On Shift,86.6,2026-04-01T12:00:00
+392,EMP-0392,Operator 0392,Quality Inspector,Night,Packaging,Junior,Available,100.0,2026-06-07T12:00:00
+393,EMP-0393,Operator 0393,Maintenance Technician,Afternoon,Quality Assurance,Senior,On Shift,100.0,2025-02-19T12:00:00
+394,EMP-0394,Operator 0394,Machine Operator,Night,Maintenance,Junior,On Shift,95.18,2025-02-27T12:00:00
+395,EMP-0395,Operator 0395,Reliability Engineer,Afternoon,Assembly,Lead,On Shift,100.0,2026-02-26T12:00:00
+396,EMP-0396,Operator 0396,Quality Inspector,Afternoon,Machining,Senior,On Shift,99.53,2026-05-18T12:00:00
+397,EMP-0397,Operator 0397,Reliability Engineer,Night,Assembly,Mid-Level,On Shift,91.23,2026-07-09T12:00:00
+398,EMP-0398,Operator 0398,Maintenance Technician,Morning,Assembly,Mid-Level,On Shift,96.76,2026-01-10T12:00:00
+399,EMP-0399,Operator 0399,Machine Operator,Afternoon,Machining,Mid-Level,Available,87.76,2026-09-06T12:00:00
+400,EMP-0400,Operator 0400,Maintenance Technician,Night,Quality Assurance,Mid-Level,On Leave,100.0,2026-04-08T12:00:00
+401,EMP-0401,Operator 0401,Line Supervisor,Night,Packaging,Senior,Available,97.56,2025-09-22T12:00:00
+402,EMP-0402,Operator 0402,Reliability Engineer,Afternoon,Assembly,Junior,On Shift,95.73,2025-11-22T12:00:00
+403,EMP-0403,Operator 0403,Reliability Engineer,Morning,Quality Assurance,Junior,Available,94.71,2025-07-11T12:00:00
+404,EMP-0404,Operator 0404,Machine Operator,Afternoon,Packaging,Junior,On Shift,91.74,2025-11-06T12:00:00
+405,EMP-0405,Operator 0405,Maintenance Technician,Afternoon,Machining,Senior,On Shift,91.14,2025-09-04T12:00:00
+406,EMP-0406,Operator 0406,Machine Operator,Night,Maintenance,Mid-Level,On Shift,100.0,2026-05-30T12:00:00
+407,EMP-0407,Operator 0407,Reliability Engineer,Afternoon,Machining,Mid-Level,On Shift,91.04,2025-07-02T12:00:00
+408,EMP-0408,Operator 0408,Line Supervisor,Morning,Machining,Senior,Available,94.65,2025-06-30T12:00:00
+409,EMP-0409,Operator 0409,Maintenance Technician,Afternoon,Assembly,Lead,On Shift,96.36,2026-04-09T12:00:00
+410,EMP-0410,Operator 0410,Machine Operator,Morning,Machining,Mid-Level,On Shift,98.98,2025-03-25T12:00:00
+411,EMP-0411,Operator 0411,Maintenance Technician,Morning,Packaging,Junior,Available,95.33,2026-03-06T12:00:00
+412,EMP-0412,Operator 0412,Quality Inspector,Night,Quality Assurance,Senior,Available,96.24,2025-06-21T12:00:00
+413,EMP-0413,Operator 0413,Maintenance Technician,Night,Assembly,Mid-Level,On Shift,97.5,2026-06-25T12:00:00
+414,EMP-0414,Operator 0414,Line Supervisor,Morning,Maintenance,Junior,On Shift,100.0,2025-04-05T12:00:00
+415,EMP-0415,Operator 0415,Quality Inspector,Morning,Packaging,Senior,Available,96.88,2026-05-14T12:00:00
+416,EMP-0416,Operator 0416,Line Supervisor,Night,Packaging,Senior,On Shift,88.57,2025-04-26T12:00:00
+417,EMP-0417,Operator 0417,Quality Inspector,Morning,Machining,Mid-Level,On Shift,91.71,2025-02-21T12:00:00
+418,EMP-0418,Operator 0418,Reliability Engineer,Morning,Machining,Junior,On Shift,96.15,2025-02-11T12:00:00
+419,EMP-0419,Operator 0419,Line Supervisor,Afternoon,Quality Assurance,Junior,Available,87.34,2025-10-26T12:00:00
+420,EMP-0420,Operator 0420,Quality Inspector,Afternoon,Packaging,Lead,On Shift,92.82,2026-08-07T12:00:00
+421,EMP-0421,Operator 0421,Maintenance Technician,Morning,Machining,Senior,Available,100.0,2025-07-17T12:00:00
+422,EMP-0422,Operator 0422,Reliability Engineer,Morning,Machining,Senior,On Shift,95.82,2026-01-27T12:00:00
+423,EMP-0423,Operator 0423,Quality Inspector,Afternoon,Quality Assurance,Junior,Available,99.72,2026-06-17T12:00:00
+424,EMP-0424,Operator 0424,Machine Operator,Morning,Assembly,Lead,On Shift,91.03,2025-11-25T12:00:00
+425,EMP-0425,Operator 0425,Reliability Engineer,Night,Maintenance,Mid-Level,On Shift,94.21,2025-09-10T12:00:00
+426,EMP-0426,Operator 0426,Maintenance Technician,Morning,Assembly,Junior,Available,89.68,2026-08-30T12:00:00
+427,EMP-0427,Operator 0427,Quality Inspector,Morning,Machining,Lead,Available,88.33,2026-03-30T12:00:00
+428,EMP-0428,Operator 0428,Maintenance Technician,Night,Maintenance,Senior,Available,92.59,2025-09-05T12:00:00
+429,EMP-0429,Operator 0429,Maintenance Technician,Morning,Assembly,Mid-Level,On Leave,93.43,2025-11-21T12:00:00
+430,EMP-0430,Operator 0430,Line Supervisor,Morning,Assembly,Senior,On Leave,92.28,2025-12-08T12:00:00
+431,EMP-0431,Operator 0431,Line Supervisor,Morning,Machining,Lead,Available,94.97,2026-07-27T12:00:00
+432,EMP-0432,Operator 0432,Line Supervisor,Afternoon,Assembly,Lead,On Shift,91.92,2025-12-08T12:00:00
+433,EMP-0433,Operator 0433,Quality Inspector,Afternoon,Machining,Mid-Level,On Shift,100.0,2026-09-02T12:00:00
+434,EMP-0434,Operator 0434,Line Supervisor,Morning,Assembly,Mid-Level,Available,92.27,2026-03-04T12:00:00
+435,EMP-0435,Operator 0435,Line Supervisor,Afternoon,Maintenance,Lead,On Shift,100.0,2026-04-18T12:00:00
+436,EMP-0436,Operator 0436,Machine Operator,Afternoon,Machining,Lead,Available,92.79,2026-07-06T12:00:00
+437,EMP-0437,Operator 0437,Reliability Engineer,Morning,Maintenance,Junior,Available,94.38,2025-05-16T12:00:00
+438,EMP-0438,Operator 0438,Machine Operator,Afternoon,Maintenance,Lead,On Leave,100.0,2025-06-15T12:00:00
+439,EMP-0439,Operator 0439,Reliability Engineer,Night,Packaging,Lead,Available,91.73,2026-06-25T12:00:00
+440,EMP-0440,Operator 0440,Maintenance Technician,Afternoon,Maintenance,Mid-Level,Available,95.36,2026-04-30T12:00:00
+441,EMP-0441,Operator 0441,Machine Operator,Morning,Quality Assurance,Senior,Available,91.06,2026-02-01T12:00:00
+442,EMP-0442,Operator 0442,Quality Inspector,Morning,Assembly,Mid-Level,On Shift,95.02,2026-02-06T12:00:00
+443,EMP-0443,Operator 0443,Machine Operator,Night,Assembly,Mid-Level,On Shift,99.56,2025-11-22T12:00:00
+444,EMP-0444,Operator 0444,Line Supervisor,Afternoon,Machining,Mid-Level,On Shift,97.75,2025-03-17T12:00:00
+445,EMP-0445,Operator 0445,Machine Operator,Night,Packaging,Junior,Available,99.83,2025-10-22T12:00:00
+446,EMP-0446,Operator 0446,Machine Operator,Night,Maintenance,Mid-Level,On Shift,94.14,2026-09-24T12:00:00
+447,EMP-0447,Operator 0447,Quality Inspector,Afternoon,Maintenance,Senior,On Shift,97.66,2025-04-02T12:00:00
+448,EMP-0448,Operator 0448,Maintenance Technician,Morning,Assembly,Mid-Level,Available,97.35,2025-07-18T12:00:00
+449,EMP-0449,Operator 0449,Maintenance Technician,Night,Quality Assurance,Junior,On Shift,94.65,2025-06-20T12:00:00
+450,EMP-0450,Operator 0450,Reliability Engineer,Morning,Machining,Senior,Available,91.17,2025-04-27T12:00:00
+451,EMP-0451,Operator 0451,Machine Operator,Morning,Assembly,Mid-Level,On Shift,100.0,2025-11-14T12:00:00
+452,EMP-0452,Operator 0452,Quality Inspector,Morning,Maintenance,Senior,On Shift,100.0,2025-03-05T12:00:00
+453,EMP-0453,Operator 0453,Machine Operator,Night,Quality Assurance,Junior,On Leave,92.95,2025-10-12T12:00:00
+454,EMP-0454,Operator 0454,Machine Operator,Morning,Machining,Lead,Available,100.0,2025-08-17T12:00:00
+455,EMP-0455,Operator 0455,Line Supervisor,Night,Packaging,Mid-Level,On Shift,90.77,2026-03-31T12:00:00
+456,EMP-0456,Operator 0456,Reliability Engineer,Night,Maintenance,Senior,On Shift,95.65,2026-05-04T12:00:00
+457,EMP-0457,Operator 0457,Reliability Engineer,Morning,Quality Assurance,Senior,Available,100.0,2025-01-19T12:00:00
+458,EMP-0458,Operator 0458,Machine Operator,Morning,Machining,Junior,On Shift,94.92,2026-05-19T12:00:00
+459,EMP-0459,Operator 0459,Reliability Engineer,Afternoon,Maintenance,Junior,On Leave,92.66,2026-01-22T12:00:00
+460,EMP-0460,Operator 0460,Machine Operator,Night,Machining,Junior,Available,91.2,2026-10-07T12:00:00
+461,EMP-0461,Operator 0461,Quality Inspector,Afternoon,Assembly,Mid-Level,On Leave,94.28,2025-02-14T12:00:00
+462,EMP-0462,Operator 0462,Machine Operator,Morning,Assembly,Senior,Available,90.97,2025-05-01T12:00:00
+463,EMP-0463,Operator 0463,Machine Operator,Morning,Machining,Junior,Available,92.2,2026-01-06T12:00:00
+464,EMP-0464,Operator 0464,Maintenance Technician,Night,Assembly,Junior,Available,89.28,2026-06-27T12:00:00
+465,EMP-0465,Operator 0465,Line Supervisor,Morning,Quality Assurance,Lead,Available,93.31,2026-03-26T12:00:00
+466,EMP-0466,Operator 0466,Machine Operator,Night,Quality Assurance,Junior,On Shift,93.4,2026-07-17T12:00:00
+467,EMP-0467,Operator 0467,Reliability Engineer,Night,Machining,Mid-Level,On Shift,93.91,2025-03-01T12:00:00
+468,EMP-0468,Operator 0468,Maintenance Technician,Afternoon,Assembly,Senior,On Shift,92.38,2026-10-14T12:00:00
+469,EMP-0469,Operator 0469,Maintenance Technician,Morning,Packaging,Mid-Level,Available,97.76,2026-09-23T12:00:00
+470,EMP-0470,Operator 0470,Quality Inspector,Night,Assembly,Junior,On Shift,93.14,2026-03-09T12:00:00
+471,EMP-0471,Operator 0471,Reliability Engineer,Afternoon,Assembly,Lead,Available,96.94,2025-05-06T12:00:00
+472,EMP-0472,Operator 0472,Quality Inspector,Night,Quality Assurance,Mid-Level,On Leave,96.46,2026-06-18T12:00:00
+473,EMP-0473,Operator 0473,Machine Operator,Morning,Machining,Lead,Available,100.0,2026-08-15T12:00:00
+474,EMP-0474,Operator 0474,Reliability Engineer,Afternoon,Packaging,Senior,On Shift,87.91,2025-10-01T12:00:00
+475,EMP-0475,Operator 0475,Maintenance Technician,Afternoon,Maintenance,Lead,Available,96.82,2025-10-28T12:00:00
+476,EMP-0476,Operator 0476,Machine Operator,Morning,Quality Assurance,Junior,Available,94.11,2026-06-22T12:00:00
+477,EMP-0477,Operator 0477,Reliability Engineer,Afternoon,Machining,Junior,Available,98.98,2025-12-07T12:00:00
+478,EMP-0478,Operator 0478,Quality Inspector,Night,Packaging,Junior,Available,89.06,2025-05-17T12:00:00
+479,EMP-0479,Operator 0479,Maintenance Technician,Afternoon,Quality Assurance,Lead,On Shift,95.56,2025-05-25T12:00:00
+480,EMP-0480,Operator 0480,Machine Operator,Morning,Maintenance,Lead,On Shift,94.04,2025-11-21T12:00:00
+481,EMP-0481,Operator 0481,Line Supervisor,Afternoon,Machining,Lead,Available,100.0,2026-09-22T12:00:00
+482,EMP-0482,Operator 0482,Line Supervisor,Afternoon,Packaging,Mid-Level,Available,89.88,2025-06-25T12:00:00
+483,EMP-0483,Operator 0483,Reliability Engineer,Morning,Machining,Junior,On Shift,90.87,2025-10-06T12:00:00
+484,EMP-0484,Operator 0484,Machine Operator,Night,Quality Assurance,Mid-Level,Available,93.54,2025-03-12T12:00:00
+485,EMP-0485,Operator 0485,Line Supervisor,Night,Quality Assurance,Lead,On Shift,100.0,2025-11-14T12:00:00
+486,EMP-0486,Operator 0486,Quality Inspector,Afternoon,Packaging,Junior,On Shift,96.98,2025-07-12T12:00:00
+487,EMP-0487,Operator 0487,Maintenance Technician,Night,Maintenance,Mid-Level,Available,95.58,2025-12-31T12:00:00
+488,EMP-0488,Operator 0488,Line Supervisor,Morning,Machining,Mid-Level,Available,91.55,2025-08-11T12:00:00
+489,EMP-0489,Operator 0489,Quality Inspector,Morning,Quality Assurance,Junior,On Shift,98.43,2025-09-23T12:00:00
+490,EMP-0490,Operator 0490,Line Supervisor,Morning,Machining,Senior,On Leave,98.34,2026-03-21T12:00:00
+491,EMP-0491,Operator 0491,Maintenance Technician,Morning,Quality Assurance,Lead,Available,99.74,2025-11-16T12:00:00
+492,EMP-0492,Operator 0492,Machine Operator,Night,Quality Assurance,Junior,On Shift,94.3,2025-12-26T12:00:00
+493,EMP-0493,Operator 0493,Reliability Engineer,Night,Maintenance,Lead,On Shift,96.6,2025-04-25T12:00:00
+494,EMP-0494,Operator 0494,Quality Inspector,Morning,Maintenance,Junior,Available,96.21,2024-12-30T12:00:00
+495,EMP-0495,Operator 0495,Reliability Engineer,Morning,Packaging,Senior,On Leave,94.55,2026-05-24T12:00:00
+496,EMP-0496,Operator 0496,Machine Operator,Afternoon,Quality Assurance,Lead,On Shift,97.83,2025-03-09T12:00:00
+497,EMP-0497,Operator 0497,Machine Operator,Afternoon,Machining,Lead,Available,94.7,2025-09-13T12:00:00
+498,EMP-0498,Operator 0498,Machine Operator,Night,Machining,Junior,Available,94.43,2026-02-23T12:00:00
+499,EMP-0499,Operator 0499,Machine Operator,Afternoon,Assembly,Senior,On Shift,95.27,2026-08-10T12:00:00
+500,EMP-0500,Operator 0500,Machine Operator,Afternoon,Packaging,Lead,On Shift,95.65,2026-04-27T12:00:00
+501,EMP-0501,Operator 0501,Maintenance Technician,Morning,Machining,Senior,On Shift,99.16,2025-05-14T12:00:00
+502,EMP-0502,Operator 0502,Line Supervisor,Afternoon,Packaging,Lead,On Leave,95.7,2026-08-08T12:00:00
+503,EMP-0503,Operator 0503,Maintenance Technician,Morning,Quality Assurance,Mid-Level,On Shift,100.0,2026-03-22T12:00:00
+504,EMP-0504,Operator 0504,Line Supervisor,Night,Quality Assurance,Senior,On Leave,95.72,2026-05-26T12:00:00
+505,EMP-0505,Operator 0505,Reliability Engineer,Morning,Assembly,Senior,On Shift,92.66,2025-07-02T12:00:00
+506,EMP-0506,Operator 0506,Line Supervisor,Morning,Maintenance,Junior,On Shift,91.38,2025-10-25T12:00:00
+507,EMP-0507,Operator 0507,Quality Inspector,Morning,Machining,Junior,Available,94.32,2025-10-25T12:00:00
+508,EMP-0508,Operator 0508,Machine Operator,Night,Machining,Senior,On Shift,89.94,2025-04-12T12:00:00
+509,EMP-0509,Operator 0509,Line Supervisor,Night,Quality Assurance,Junior,Available,90.32,2026-05-21T12:00:00
+510,EMP-0510,Operator 0510,Quality Inspector,Afternoon,Quality Assurance,Lead,On Shift,100.0,2025-01-01T12:00:00
+511,EMP-0511,Operator 0511,Line Supervisor,Night,Maintenance,Senior,Available,93.15,2025-11-01T12:00:00
+512,EMP-0512,Operator 0512,Machine Operator,Night,Assembly,Senior,Available,93.39,2025-08-28T12:00:00
+513,EMP-0513,Operator 0513,Maintenance Technician,Morning,Maintenance,Mid-Level,Available,91.22,2025-06-05T12:00:00
+514,EMP-0514,Operator 0514,Quality Inspector,Night,Machining,Senior,On Shift,100.0,2025-05-25T12:00:00
+515,EMP-0515,Operator 0515,Reliability Engineer,Morning,Assembly,Lead,On Shift,100.0,2025-09-09T12:00:00
+516,EMP-0516,Operator 0516,Quality Inspector,Night,Assembly,Mid-Level,On Leave,97.59,2026-09-05T12:00:00
+517,EMP-0517,Operator 0517,Machine Operator,Night,Packaging,Lead,Available,91.67,2026-04-15T12:00:00
+518,EMP-0518,Operator 0518,Machine Operator,Afternoon,Packaging,Mid-Level,On Shift,99.08,2026-05-07T12:00:00
+519,EMP-0519,Operator 0519,Reliability Engineer,Night,Quality Assurance,Junior,On Shift,99.64,2025-05-07T12:00:00
+520,EMP-0520,Operator 0520,Machine Operator,Night,Maintenance,Senior,Available,93.12,2026-06-16T12:00:00
+521,EMP-0521,Operator 0521,Maintenance Technician,Afternoon,Assembly,Senior,Available,94.33,2026-06-05T12:00:00
+522,EMP-0522,Operator 0522,Machine Operator,Afternoon,Packaging,Senior,On Leave,90.79,2025-03-18T12:00:00
+523,EMP-0523,Operator 0523,Reliability Engineer,Morning,Assembly,Lead,Available,96.57,2025-12-26T12:00:00
+524,EMP-0524,Operator 0524,Quality Inspector,Night,Assembly,Lead,On Shift,88.52,2026-09-27T12:00:00
+525,EMP-0525,Operator 0525,Machine Operator,Afternoon,Quality Assurance,Lead,On Leave,95.46,2025-05-28T12:00:00
+526,EMP-0526,Operator 0526,Reliability Engineer,Night,Maintenance,Mid-Level,On Shift,90.21,2025-09-17T12:00:00
+527,EMP-0527,Operator 0527,Quality Inspector,Night,Maintenance,Lead,Available,97.56,2025-06-05T12:00:00
+528,EMP-0528,Operator 0528,Machine Operator,Night,Packaging,Mid-Level,On Leave,98.0,2026-04-09T12:00:00
+529,EMP-0529,Operator 0529,Reliability Engineer,Morning,Packaging,Junior,On Shift,98.49,2025-03-15T12:00:00
+530,EMP-0530,Operator 0530,Machine Operator,Night,Maintenance,Mid-Level,On Shift,88.53,2025-01-23T12:00:00
+531,EMP-0531,Operator 0531,Machine Operator,Night,Assembly,Mid-Level,On Leave,92.87,2026-09-08T12:00:00
+532,EMP-0532,Operator 0532,Machine Operator,Afternoon,Packaging,Senior,Available,92.83,2025-12-12T12:00:00
+533,EMP-0533,Operator 0533,Machine Operator,Afternoon,Assembly,Lead,Available,92.22,2025-11-05T12:00:00
+534,EMP-0534,Operator 0534,Reliability Engineer,Night,Maintenance,Junior,Available,100.0,2025-06-17T12:00:00
+535,EMP-0535,Operator 0535,Quality Inspector,Night,Assembly,Lead,On Shift,98.3,2025-10-20T12:00:00
+536,EMP-0536,Operator 0536,Line Supervisor,Morning,Machining,Mid-Level,On Shift,98.87,2025-12-14T12:00:00
+537,EMP-0537,Operator 0537,Machine Operator,Afternoon,Maintenance,Lead,On Leave,97.31,2026-02-24T12:00:00
+538,EMP-0538,Operator 0538,Quality Inspector,Morning,Quality Assurance,Senior,Available,94.34,2025-08-17T12:00:00
+539,EMP-0539,Operator 0539,Quality Inspector,Afternoon,Assembly,Junior,On Shift,93.29,2025-11-04T12:00:00
+540,EMP-0540,Operator 0540,Quality Inspector,Morning,Maintenance,Mid-Level,On Shift,97.22,2026-02-12T12:00:00
+541,EMP-0541,Operator 0541,Maintenance Technician,Morning,Maintenance,Lead,On Shift,93.14,2026-02-06T12:00:00
+542,EMP-0542,Operator 0542,Line Supervisor,Afternoon,Quality Assurance,Lead,On Shift,90.96,2026-01-03T12:00:00
+543,EMP-0543,Operator 0543,Reliability Engineer,Morning,Packaging,Junior,Available,100.0,2025-06-02T12:00:00
+544,EMP-0544,Operator 0544,Reliability Engineer,Morning,Assembly,Junior,On Shift,97.0,2026-05-30T12:00:00
+545,EMP-0545,Operator 0545,Quality Inspector,Morning,Packaging,Senior,On Shift,99.26,2025-09-23T12:00:00
+546,EMP-0546,Operator 0546,Line Supervisor,Night,Maintenance,Senior,Available,95.38,2026-09-03T12:00:00
+547,EMP-0547,Operator 0547,Maintenance Technician,Afternoon,Packaging,Lead,Available,95.04,2025-08-30T12:00:00
+548,EMP-0548,Operator 0548,Reliability Engineer,Night,Packaging,Lead,On Shift,92.69,2026-02-07T12:00:00
+549,EMP-0549,Operator 0549,Quality Inspector,Afternoon,Quality Assurance,Senior,On Shift,93.2,2026-01-17T12:00:00
+550,EMP-0550,Operator 0550,Quality Inspector,Afternoon,Assembly,Mid-Level,On Shift,94.57,2026-03-18T12:00:00
+551,EMP-0551,Operator 0551,Quality Inspector,Morning,Assembly,Mid-Level,Available,91.86,2025-12-14T12:00:00
+552,EMP-0552,Operator 0552,Maintenance Technician,Afternoon,Packaging,Junior,Available,99.4,2025-08-05T12:00:00
+553,EMP-0553,Operator 0553,Maintenance Technician,Night,Assembly,Junior,On Shift,97.7,2025-01-07T12:00:00
+554,EMP-0554,Operator 0554,Maintenance Technician,Afternoon,Quality Assurance,Lead,Available,93.97,2026-01-15T12:00:00
+555,EMP-0555,Operator 0555,Machine Operator,Afternoon,Machining,Mid-Level,Available,97.29,2025-11-04T12:00:00
+556,EMP-0556,Operator 0556,Maintenance Technician,Afternoon,Quality Assurance,Junior,On Shift,93.96,2026-08-08T12:00:00
+557,EMP-0557,Operator 0557,Machine Operator,Night,Maintenance,Mid-Level,On Shift,98.88,2025-04-07T12:00:00
+558,EMP-0558,Operator 0558,Maintenance Technician,Night,Maintenance,Junior,Available,91.07,2026-01-18T12:00:00
+559,EMP-0559,Operator 0559,Maintenance Technician,Afternoon,Machining,Mid-Level,Available,91.58,2026-05-20T12:00:00
+560,EMP-0560,Operator 0560,Reliability Engineer,Morning,Packaging,Lead,On Shift,100.0,2026-09-22T12:00:00
+561,EMP-0561,Operator 0561,Maintenance Technician,Night,Quality Assurance,Mid-Level,Available,87.34,2026-10-04T12:00:00
+562,EMP-0562,Operator 0562,Line Supervisor,Afternoon,Machining,Junior,On Shift,89.5,2026-10-02T12:00:00
+563,EMP-0563,Operator 0563,Maintenance Technician,Morning,Maintenance,Lead,Available,92.46,2026-07-29T12:00:00
+564,EMP-0564,Operator 0564,Maintenance Technician,Night,Assembly,Junior,Available,93.32,2026-04-17T12:00:00
+565,EMP-0565,Operator 0565,Quality Inspector,Afternoon,Packaging,Senior,On Leave,92.86,2025-10-26T12:00:00
+566,EMP-0566,Operator 0566,Maintenance Technician,Morning,Assembly,Senior,On Shift,92.86,2026-10-15T12:00:00
+567,EMP-0567,Operator 0567,Machine Operator,Afternoon,Assembly,Junior,Available,89.15,2026-03-22T12:00:00
+568,EMP-0568,Operator 0568,Maintenance Technician,Morning,Machining,Mid-Level,On Shift,98.01,2025-10-18T12:00:00
+569,EMP-0569,Operator 0569,Line Supervisor,Night,Packaging,Junior,Available,98.37,2026-03-11T12:00:00
+570,EMP-0570,Operator 0570,Machine Operator,Morning,Assembly,Lead,Available,96.2,2026-05-22T12:00:00
+571,EMP-0571,Operator 0571,Line Supervisor,Afternoon,Quality Assurance,Lead,Available,97.7,2026-01-26T12:00:00
+572,EMP-0572,Operator 0572,Quality Inspector,Morning,Machining,Junior,On Shift,95.04,2026-08-05T12:00:00
+573,EMP-0573,Operator 0573,Quality Inspector,Morning,Quality Assurance,Lead,On Leave,94.53,2025-03-11T12:00:00
+574,EMP-0574,Operator 0574,Line Supervisor,Morning,Maintenance,Lead,On Shift,100.0,2025-01-06T12:00:00
+575,EMP-0575,Operator 0575,Reliability Engineer,Morning,Machining,Lead,On Shift,88.34,2025-10-21T12:00:00
+576,EMP-0576,Operator 0576,Maintenance Technician,Afternoon,Quality Assurance,Junior,On Leave,91.34,2025-01-02T12:00:00
+577,EMP-0577,Operator 0577,Machine Operator,Morning,Maintenance,Mid-Level,Available,98.92,2026-01-22T12:00:00
+578,EMP-0578,Operator 0578,Machine Operator,Night,Maintenance,Junior,On Leave,91.02,2026-06-03T12:00:00
+579,EMP-0579,Operator 0579,Quality Inspector,Afternoon,Packaging,Lead,Available,96.97,2026-07-25T12:00:00
+580,EMP-0580,Operator 0580,Reliability Engineer,Night,Assembly,Junior,Available,97.22,2026-02-04T12:00:00
+581,EMP-0581,Operator 0581,Quality Inspector,Night,Quality Assurance,Lead,On Shift,95.92,2026-01-06T12:00:00
+582,EMP-0582,Operator 0582,Maintenance Technician,Afternoon,Packaging,Mid-Level,On Shift,95.3,2024-12-26T12:00:00
+583,EMP-0583,Operator 0583,Machine Operator,Morning,Maintenance,Mid-Level,Available,94.33,2026-04-01T12:00:00
+584,EMP-0584,Operator 0584,Line Supervisor,Afternoon,Machining,Junior,On Shift,97.32,2025-01-15T12:00:00
+585,EMP-0585,Operator 0585,Reliability Engineer,Afternoon,Assembly,Lead,On Shift,97.93,2026-01-29T12:00:00
+586,EMP-0586,Operator 0586,Maintenance Technician,Afternoon,Assembly,Junior,Available,90.82,2025-10-06T12:00:00
+587,EMP-0587,Operator 0587,Maintenance Technician,Night,Maintenance,Junior,Available,92.73,2025-11-08T12:00:00
+588,EMP-0588,Operator 0588,Reliability Engineer,Night,Packaging,Mid-Level,On Shift,98.14,2025-10-28T12:00:00
+589,EMP-0589,Operator 0589,Line Supervisor,Afternoon,Packaging,Junior,On Shift,98.9,2026-03-12T12:00:00
+590,EMP-0590,Operator 0590,Line Supervisor,Afternoon,Maintenance,Lead,On Shift,100.0,2026-07-05T12:00:00
+591,EMP-0591,Operator 0591,Machine Operator,Night,Quality Assurance,Junior,On Shift,100.0,2025-03-15T12:00:00
+592,EMP-0592,Operator 0592,Quality Inspector,Morning,Packaging,Senior,Available,91.71,2026-09-23T12:00:00
+593,EMP-0593,Operator 0593,Machine Operator,Night,Maintenance,Senior,On Shift,100.0,2025-10-14T12:00:00
+594,EMP-0594,Operator 0594,Maintenance Technician,Morning,Quality Assurance,Mid-Level,On Shift,95.5,2026-10-11T12:00:00
+595,EMP-0595,Operator 0595,Line Supervisor,Morning,Packaging,Mid-Level,On Shift,93.64,2025-09-12T12:00:00
+596,EMP-0596,Operator 0596,Line Supervisor,Morning,Quality Assurance,Mid-Level,Available,89.13,2026-09-06T12:00:00
+597,EMP-0597,Operator 0597,Maintenance Technician,Afternoon,Assembly,Junior,On Shift,97.53,2026-01-17T12:00:00
+598,EMP-0598,Operator 0598,Line Supervisor,Afternoon,Maintenance,Mid-Level,On Shift,100.0,2025-09-22T12:00:00
+599,EMP-0599,Operator 0599,Maintenance Technician,Night,Assembly,Lead,On Leave,90.66,2025-11-10T12:00:00
+600,EMP-0600,Operator 0600,Line Supervisor,Night,Machining,Mid-Level,On Shift,97.04,2025-09-18T12:00:00
+601,EMP-0601,Operator 0601,Quality Inspector,Morning,Quality Assurance,Senior,On Shift,100.0,2025-06-29T12:00:00
+602,EMP-0602,Operator 0602,Line Supervisor,Afternoon,Maintenance,Mid-Level,On Shift,97.29,2025-03-12T12:00:00
+603,EMP-0603,Operator 0603,Machine Operator,Afternoon,Quality Assurance,Mid-Level,Available,87.63,2025-06-16T12:00:00
+604,EMP-0604,Operator 0604,Reliability Engineer,Night,Maintenance,Senior,Available,90.71,2026-03-17T12:00:00
+605,EMP-0605,Operator 0605,Reliability Engineer,Afternoon,Maintenance,Mid-Level,On Shift,87.42,2025-08-08T12:00:00
+606,EMP-0606,Operator 0606,Reliability Engineer,Night,Packaging,Senior,Available,86.03,2026-10-08T12:00:00
+607,EMP-0607,Operator 0607,Quality Inspector,Night,Machining,Senior,On Leave,89.71,2026-07-21T12:00:00
+608,EMP-0608,Operator 0608,Machine Operator,Night,Quality Assurance,Lead,On Shift,91.67,2025-04-26T12:00:00
+609,EMP-0609,Operator 0609,Reliability Engineer,Afternoon,Quality Assurance,Junior,On Shift,96.59,2025-06-11T12:00:00
+610,EMP-0610,Operator 0610,Maintenance Technician,Afternoon,Machining,Junior,On Shift,98.58,2026-01-12T12:00:00
+611,EMP-0611,Operator 0611,Quality Inspector,Afternoon,Machining,Senior,On Shift,98.01,2026-10-02T12:00:00
+612,EMP-0612,Operator 0612,Quality Inspector,Morning,Packaging,Mid-Level,On Shift,94.99,2025-01-21T12:00:00
+613,EMP-0613,Operator 0613,Maintenance Technician,Afternoon,Quality Assurance,Junior,On Shift,96.21,2026-08-15T12:00:00
+614,EMP-0614,Operator 0614,Reliability Engineer,Morning,Maintenance,Lead,On Shift,95.57,2025-05-21T12:00:00
+615,EMP-0615,Operator 0615,Machine Operator,Night,Assembly,Lead,Available,93.41,2025-05-08T12:00:00
+616,EMP-0616,Operator 0616,Machine Operator,Night,Assembly,Junior,Available,91.73,2025-11-08T12:00:00
+617,EMP-0617,Operator 0617,Quality Inspector,Night,Quality Assurance,Mid-Level,On Shift,96.69,2025-11-03T12:00:00
+618,EMP-0618,Operator 0618,Machine Operator,Night,Maintenance,Mid-Level,On Leave,92.35,2026-10-08T12:00:00
+619,EMP-0619,Operator 0619,Quality Inspector,Afternoon,Quality Assurance,Mid-Level,On Shift,92.35,2025-02-21T12:00:00
+620,EMP-0620,Operator 0620,Maintenance Technician,Morning,Machining,Junior,On Leave,98.92,2026-08-10T12:00:00
+621,EMP-0621,Operator 0621,Line Supervisor,Afternoon,Maintenance,Senior,Available,95.31,2025-02-11T12:00:00
+622,EMP-0622,Operator 0622,Reliability Engineer,Afternoon,Assembly,Senior,Available,98.23,2025-10-22T12:00:00
+623,EMP-0623,Operator 0623,Quality Inspector,Morning,Machining,Senior,On Shift,92.76,2026-07-03T12:00:00
+624,EMP-0624,Operator 0624,Reliability Engineer,Night,Packaging,Lead,On Shift,99.08,2025-10-02T12:00:00
+625,EMP-0625,Operator 0625,Reliability Engineer,Afternoon,Assembly,Senior,On Shift,92.85,2026-06-06T12:00:00
+626,EMP-0626,Operator 0626,Quality Inspector,Night,Assembly,Mid-Level,On Shift,95.16,2025-08-12T12:00:00
+627,EMP-0627,Operator 0627,Reliability Engineer,Afternoon,Assembly,Senior,Available,99.57,2025-02-05T12:00:00
+628,EMP-0628,Operator 0628,Quality Inspector,Night,Packaging,Senior,Available,90.2,2025-11-16T12:00:00
+629,EMP-0629,Operator 0629,Quality Inspector,Night,Maintenance,Lead,Available,97.18,2025-07-24T12:00:00
+630,EMP-0630,Operator 0630,Maintenance Technician,Morning,Packaging,Lead,On Leave,100.0,2025-07-04T12:00:00
+631,EMP-0631,Operator 0631,Reliability Engineer,Night,Machining,Junior,Available,95.0,2026-06-22T12:00:00
+632,EMP-0632,Operator 0632,Machine Operator,Afternoon,Assembly,Lead,On Shift,96.43,2025-09-06T12:00:00
+633,EMP-0633,Operator 0633,Machine Operator,Morning,Maintenance,Senior,Available,100.0,2025-06-29T12:00:00
+634,EMP-0634,Operator 0634,Reliability Engineer,Afternoon,Quality Assurance,Junior,On Shift,100.0,2025-09-10T12:00:00
+635,EMP-0635,Operator 0635,Quality Inspector,Afternoon,Maintenance,Junior,Available,90.92,2025-11-21T12:00:00
+636,EMP-0636,Operator 0636,Quality Inspector,Night,Maintenance,Junior,On Leave,92.11,2026-09-05T12:00:00
+637,EMP-0637,Operator 0637,Quality Inspector,Night,Machining,Lead,On Shift,95.9,2026-06-02T12:00:00
+638,EMP-0638,Operator 0638,Quality Inspector,Night,Quality Assurance,Junior,On Shift,92.42,2025-09-08T12:00:00
+639,EMP-0639,Operator 0639,Quality Inspector,Morning,Quality Assurance,Senior,On Shift,92.3,2026-07-15T12:00:00
+640,EMP-0640,Operator 0640,Maintenance Technician,Morning,Machining,Senior,Available,98.2,2026-03-25T12:00:00
+641,EMP-0641,Operator 0641,Reliability Engineer,Morning,Packaging,Lead,On Shift,96.11,2026-09-13T12:00:00
+642,EMP-0642,Operator 0642,Line Supervisor,Afternoon,Packaging,Junior,Available,93.75,2025-12-07T12:00:00
+643,EMP-0643,Operator 0643,Maintenance Technician,Night,Assembly,Junior,Available,92.02,2025-03-31T12:00:00
+644,EMP-0644,Operator 0644,Reliability Engineer,Morning,Assembly,Senior,On Shift,99.71,2025-01-07T12:00:00
+645,EMP-0645,Operator 0645,Maintenance Technician,Afternoon,Packaging,Junior,On Leave,99.23,2025-08-19T12:00:00
+646,EMP-0646,Operator 0646,Line Supervisor,Afternoon,Quality Assurance,Junior,Available,84.04,2025-09-18T12:00:00
+647,EMP-0647,Operator 0647,Reliability Engineer,Morning,Machining,Lead,On Shift,87.93,2026-08-30T12:00:00
+648,EMP-0648,Operator 0648,Reliability Engineer,Afternoon,Machining,Senior,On Shift,93.39,2026-08-21T12:00:00
+649,EMP-0649,Operator 0649,Machine Operator,Morning,Maintenance,Mid-Level,On Shift,92.0,2025-10-28T12:00:00
+650,EMP-0650,Operator 0650,Maintenance Technician,Night,Maintenance,Lead,Available,100.0,2026-08-03T12:00:00
+651,EMP-0651,Operator 0651,Maintenance Technician,Afternoon,Machining,Senior,On Shift,95.1,2026-04-28T12:00:00
+652,EMP-0652,Operator 0652,Reliability Engineer,Morning,Machining,Mid-Level,Available,94.47,2026-04-05T12:00:00
+653,EMP-0653,Operator 0653,Machine Operator,Morning,Assembly,Mid-Level,Available,95.91,2025-12-23T12:00:00
+654,EMP-0654,Operator 0654,Reliability Engineer,Morning,Maintenance,Lead,On Shift,96.69,2025-07-12T12:00:00
+655,EMP-0655,Operator 0655,Maintenance Technician,Afternoon,Assembly,Senior,On Shift,97.9,2025-05-26T12:00:00
+656,EMP-0656,Operator 0656,Reliability Engineer,Afternoon,Packaging,Senior,Available,90.32,2025-01-28T12:00:00
+657,EMP-0657,Operator 0657,Quality Inspector,Morning,Packaging,Junior,Available,98.02,2026-01-01T12:00:00
+658,EMP-0658,Operator 0658,Machine Operator,Afternoon,Quality Assurance,Senior,On Leave,93.69,2026-05-14T12:00:00
+659,EMP-0659,Operator 0659,Machine Operator,Night,Maintenance,Mid-Level,On Shift,84.94,2025-09-19T12:00:00
+660,EMP-0660,Operator 0660,Machine Operator,Afternoon,Quality Assurance,Mid-Level,On Shift,90.93,2025-12-06T12:00:00
+661,EMP-0661,Operator 0661,Quality Inspector,Morning,Quality Assurance,Senior,Available,97.12,2026-01-15T12:00:00
+662,EMP-0662,Operator 0662,Quality Inspector,Night,Packaging,Lead,On Shift,95.74,2026-07-14T12:00:00
+663,EMP-0663,Operator 0663,Machine Operator,Afternoon,Quality Assurance,Junior,On Shift,100.0,2026-10-12T12:00:00
+664,EMP-0664,Operator 0664,Reliability Engineer,Morning,Packaging,Mid-Level,Available,94.89,2025-09-13T12:00:00
+665,EMP-0665,Operator 0665,Quality Inspector,Afternoon,Assembly,Junior,On Shift,96.22,2026-02-08T12:00:00
+666,EMP-0666,Operator 0666,Reliability Engineer,Night,Assembly,Lead,On Shift,95.11,2026-09-03T12:00:00
+667,EMP-0667,Operator 0667,Quality Inspector,Morning,Maintenance,Senior,On Shift,88.6,2026-07-09T12:00:00
+668,EMP-0668,Operator 0668,Reliability Engineer,Afternoon,Machining,Senior,On Shift,92.27,2025-01-03T12:00:00
+669,EMP-0669,Operator 0669,Reliability Engineer,Night,Packaging,Mid-Level,Available,100.0,2025-02-21T12:00:00
+670,EMP-0670,Operator 0670,Reliability Engineer,Morning,Quality Assurance,Senior,On Shift,99.11,2026-10-12T12:00:00
+671,EMP-0671,Operator 0671,Quality Inspector,Night,Machining,Mid-Level,On Shift,94.79,2025-03-02T12:00:00
+672,EMP-0672,Operator 0672,Quality Inspector,Night,Maintenance,Mid-Level,Available,92.66,2026-02-07T12:00:00
+673,EMP-0673,Operator 0673,Line Supervisor,Afternoon,Assembly,Mid-Level,On Shift,95.48,2025-12-26T12:00:00
+674,EMP-0674,Operator 0674,Quality Inspector,Morning,Packaging,Senior,On Shift,91.86,2025-12-24T12:00:00
+675,EMP-0675,Operator 0675,Quality Inspector,Night,Packaging,Lead,Available,94.5,2025-07-23T12:00:00
+676,EMP-0676,Operator 0676,Line Supervisor,Morning,Assembly,Senior,On Shift,100.0,2025-02-16T12:00:00
+677,EMP-0677,Operator 0677,Reliability Engineer,Night,Packaging,Senior,Available,94.64,2025-11-28T12:00:00
+678,EMP-0678,Operator 0678,Reliability Engineer,Morning,Quality Assurance,Lead,On Shift,94.22,2026-08-12T12:00:00
+679,EMP-0679,Operator 0679,Maintenance Technician,Night,Packaging,Lead,Available,96.04,2025-09-10T12:00:00
+680,EMP-0680,Operator 0680,Quality Inspector,Night,Quality Assurance,Senior,On Leave,93.21,2025-09-05T12:00:00
+681,EMP-0681,Operator 0681,Machine Operator,Afternoon,Quality Assurance,Junior,On Shift,95.84,2025-04-07T12:00:00
+682,EMP-0682,Operator 0682,Quality Inspector,Afternoon,Machining,Mid-Level,On Shift,95.89,2026-05-26T12:00:00
+683,EMP-0683,Operator 0683,Machine Operator,Morning,Machining,Mid-Level,Available,100.0,2025-05-04T12:00:00
+684,EMP-0684,Operator 0684,Reliability Engineer,Night,Assembly,Mid-Level,Available,100.0,2025-12-28T12:00:00
+685,EMP-0685,Operator 0685,Machine Operator,Night,Assembly,Lead,Available,94.76,2026-03-19T12:00:00
+686,EMP-0686,Operator 0686,Line Supervisor,Morning,Maintenance,Mid-Level,On Shift,93.06,2026-02-11T12:00:00
+687,EMP-0687,Operator 0687,Line Supervisor,Morning,Machining,Junior,On Shift,91.93,2025-08-12T12:00:00
+688,EMP-0688,Operator 0688,Reliability Engineer,Morning,Machining,Junior,Available,100.0,2026-06-17T12:00:00
+689,EMP-0689,Operator 0689,Quality Inspector,Morning,Machining,Senior,On Shift,98.28,2026-03-20T12:00:00
+690,EMP-0690,Operator 0690,Reliability Engineer,Afternoon,Maintenance,Junior,On Leave,100.0,2026-10-05T12:00:00
+691,EMP-0691,Operator 0691,Machine Operator,Morning,Machining,Lead,On Shift,97.75,2025-10-25T12:00:00
+692,EMP-0692,Operator 0692,Line Supervisor,Afternoon,Machining,Mid-Level,On Shift,88.81,2025-06-25T12:00:00
+693,EMP-0693,Operator 0693,Reliability Engineer,Morning,Maintenance,Mid-Level,On Shift,93.94,2025-08-07T12:00:00
+694,EMP-0694,Operator 0694,Reliability Engineer,Afternoon,Machining,Senior,On Shift,87.11,2026-03-07T12:00:00
+695,EMP-0695,Operator 0695,Reliability Engineer,Night,Assembly,Mid-Level,On Leave,99.24,2025-05-23T12:00:00
+696,EMP-0696,Operator 0696,Quality Inspector,Morning,Assembly,Mid-Level,Available,97.96,2026-04-22T12:00:00
+697,EMP-0697,Operator 0697,Reliability Engineer,Night,Quality Assurance,Mid-Level,On Shift,100.0,2026-05-04T12:00:00
+698,EMP-0698,Operator 0698,Quality Inspector,Afternoon,Maintenance,Junior,On Shift,93.32,2025-08-06T12:00:00
+699,EMP-0699,Operator 0699,Reliability Engineer,Night,Assembly,Junior,On Shift,95.47,2025-10-24T12:00:00
+700,EMP-0700,Operator 0700,Quality Inspector,Night,Maintenance,Junior,On Shift,92.73,2026-03-21T12:00:00
+701,EMP-0701,Operator 0701,Line Supervisor,Night,Quality Assurance,Senior,On Shift,92.48,2025-06-10T12:00:00
+702,EMP-0702,Operator 0702,Reliability Engineer,Afternoon,Machining,Lead,On Shift,96.51,2025-10-20T12:00:00
+703,EMP-0703,Operator 0703,Line Supervisor,Afternoon,Maintenance,Junior,On Shift,86.82,2026-01-31T12:00:00
+704,EMP-0704,Operator 0704,Machine Operator,Afternoon,Machining,Junior,Available,100.0,2025-01-17T12:00:00
+705,EMP-0705,Operator 0705,Reliability Engineer,Afternoon,Packaging,Mid-Level,Available,96.61,2026-04-24T12:00:00
+706,EMP-0706,Operator 0706,Maintenance Technician,Night,Maintenance,Junior,Available,94.32,2026-08-21T12:00:00
+707,EMP-0707,Operator 0707,Line Supervisor,Night,Machining,Senior,On Shift,95.05,2025-02-03T12:00:00
+708,EMP-0708,Operator 0708,Maintenance Technician,Morning,Quality Assurance,Senior,Available,89.57,2025-01-24T12:00:00
+709,EMP-0709,Operator 0709,Reliability Engineer,Afternoon,Maintenance,Senior,Available,91.64,2025-07-06T12:00:00
+710,EMP-0710,Operator 0710,Line Supervisor,Morning,Quality Assurance,Lead,On Shift,94.6,2025-05-31T12:00:00
+711,EMP-0711,Operator 0711,Reliability Engineer,Night,Quality Assurance,Senior,Available,97.29,2025-09-28T12:00:00
+712,EMP-0712,Operator 0712,Reliability Engineer,Afternoon,Quality Assurance,Mid-Level,On Leave,96.43,2026-03-11T12:00:00
+713,EMP-0713,Operator 0713,Maintenance Technician,Night,Machining,Lead,On Shift,99.37,2026-09-30T12:00:00
+714,EMP-0714,Operator 0714,Quality Inspector,Morning,Machining,Lead,On Shift,95.56,2025-02-04T12:00:00
+715,EMP-0715,Operator 0715,Reliability Engineer,Night,Assembly,Mid-Level,On Shift,94.62,2026-02-10T12:00:00
+716,EMP-0716,Operator 0716,Maintenance Technician,Morning,Machining,Lead,Available,94.71,2025-07-03T12:00:00
+717,EMP-0717,Operator 0717,Line Supervisor,Morning,Assembly,Senior,On Leave,100.0,2025-12-06T12:00:00
+718,EMP-0718,Operator 0718,Maintenance Technician,Night,Assembly,Lead,Available,91.44,2025-08-24T12:00:00
+719,EMP-0719,Operator 0719,Line Supervisor,Night,Maintenance,Senior,On Leave,93.03,2025-04-28T12:00:00
+720,EMP-0720,Operator 0720,Reliability Engineer,Morning,Machining,Lead,On Shift,93.51,2026-04-20T12:00:00
+721,EMP-0721,Operator 0721,Quality Inspector,Night,Maintenance,Senior,Available,96.94,2025-02-16T12:00:00
+722,EMP-0722,Operator 0722,Reliability Engineer,Night,Maintenance,Mid-Level,Available,98.56,2026-03-10T12:00:00
+723,EMP-0723,Operator 0723,Maintenance Technician,Afternoon,Machining,Junior,On Shift,100.0,2026-09-04T12:00:00
+724,EMP-0724,Operator 0724,Maintenance Technician,Afternoon,Quality Assurance,Senior,On Leave,91.26,2026-06-12T12:00:00
+725,EMP-0725,Operator 0725,Line Supervisor,Night,Machining,Junior,On Shift,91.39,2026-05-01T12:00:00
+726,EMP-0726,Operator 0726,Maintenance Technician,Morning,Maintenance,Senior,On Shift,93.2,2026-07-22T12:00:00
+727,EMP-0727,Operator 0727,Reliability Engineer,Night,Packaging,Senior,On Shift,90.45,2026-07-25T12:00:00
+728,EMP-0728,Operator 0728,Machine Operator,Morning,Maintenance,Mid-Level,On Leave,93.1,2026-01-07T12:00:00
+729,EMP-0729,Operator 0729,Line Supervisor,Night,Assembly,Senior,On Shift,92.31,2025-07-16T12:00:00
+730,EMP-0730,Operator 0730,Reliability Engineer,Morning,Maintenance,Junior,Available,99.71,2026-09-17T12:00:00
+731,EMP-0731,Operator 0731,Machine Operator,Morning,Maintenance,Senior,On Shift,95.8,2025-10-04T12:00:00
+732,EMP-0732,Operator 0732,Reliability Engineer,Afternoon,Quality Assurance,Lead,On Shift,95.68,2025-04-07T12:00:00
+733,EMP-0733,Operator 0733,Quality Inspector,Afternoon,Quality Assurance,Lead,On Shift,93.84,2026-09-20T12:00:00
+734,EMP-0734,Operator 0734,Maintenance Technician,Afternoon,Assembly,Senior,On Shift,96.03,2026-02-09T12:00:00
+735,EMP-0735,Operator 0735,Quality Inspector,Night,Machining,Senior,Available,96.74,2025-12-12T12:00:00
+736,EMP-0736,Operator 0736,Machine Operator,Night,Maintenance,Junior,Available,91.62,2024-12-27T12:00:00
+737,EMP-0737,Operator 0737,Machine Operator,Morning,Packaging,Junior,On Shift,98.44,2026-01-21T12:00:00
+738,EMP-0738,Operator 0738,Machine Operator,Morning,Maintenance,Mid-Level,Available,88.72,2025-08-19T12:00:00
+739,EMP-0739,Operator 0739,Machine Operator,Morning,Maintenance,Senior,On Shift,98.08,2026-07-10T12:00:00
+740,EMP-0740,Operator 0740,Quality Inspector,Afternoon,Machining,Mid-Level,Available,91.57,2025-03-28T12:00:00
+741,EMP-0741,Operator 0741,Machine Operator,Morning,Machining,Mid-Level,On Shift,94.96,2026-06-29T12:00:00
+742,EMP-0742,Operator 0742,Reliability Engineer,Afternoon,Machining,Junior,On Shift,89.96,2025-09-15T12:00:00
+743,EMP-0743,Operator 0743,Maintenance Technician,Night,Quality Assurance,Junior,Available,99.19,2026-01-27T12:00:00
+744,EMP-0744,Operator 0744,Reliability Engineer,Morning,Quality Assurance,Senior,On Shift,90.56,2026-06-15T12:00:00
+745,EMP-0745,Operator 0745,Line Supervisor,Night,Packaging,Lead,On Shift,95.92,2025-04-01T12:00:00
+746,EMP-0746,Operator 0746,Reliability Engineer,Afternoon,Quality Assurance,Mid-Level,Available,93.12,2026-09-08T12:00:00
+747,EMP-0747,Operator 0747,Quality Inspector,Morning,Maintenance,Lead,On Shift,97.96,2025-05-21T12:00:00
+748,EMP-0748,Operator 0748,Reliability Engineer,Morning,Maintenance,Senior,On Shift,91.38,2025-01-05T12:00:00
+749,EMP-0749,Operator 0749,Quality Inspector,Afternoon,Assembly,Lead,Available,95.62,2026-09-09T12:00:00
+750,EMP-0750,Operator 0750,Maintenance Technician,Morning,Machining,Lead,Available,99.95,2025-07-01T12:00:00
+751,EMP-0751,Operator 0751,Machine Operator,Afternoon,Maintenance,Senior,On Shift,92.34,2026-05-16T12:00:00
+752,EMP-0752,Operator 0752,Machine Operator,Morning,Packaging,Lead,Available,91.86,2026-08-13T12:00:00
+753,EMP-0753,Operator 0753,Machine Operator,Afternoon,Machining,Lead,On Leave,100.0,2025-05-04T12:00:00
+754,EMP-0754,Operator 0754,Line Supervisor,Night,Packaging,Senior,Available,100.0,2025-09-12T12:00:00
+755,EMP-0755,Operator 0755,Machine Operator,Afternoon,Machining,Mid-Level,On Shift,92.37,2026-06-23T12:00:00
+756,EMP-0756,Operator 0756,Quality Inspector,Morning,Packaging,Mid-Level,On Leave,97.37,2025-07-03T12:00:00
+757,EMP-0757,Operator 0757,Line Supervisor,Morning,Machining,Mid-Level,On Shift,90.94,2026-03-04T12:00:00
+758,EMP-0758,Operator 0758,Maintenance Technician,Morning,Quality Assurance,Lead,On Shift,98.12,2026-09-19T12:00:00
+759,EMP-0759,Operator 0759,Reliability Engineer,Night,Packaging,Lead,Available,99.21,2025-07-12T12:00:00
+760,EMP-0760,Operator 0760,Reliability Engineer,Night,Assembly,Lead,Available,95.18,2026-10-13T12:00:00
+761,EMP-0761,Operator 0761,Quality Inspector,Morning,Machining,Senior,Available,98.03,2025-06-01T12:00:00
+762,EMP-0762,Operator 0762,Maintenance Technician,Afternoon,Packaging,Senior,On Shift,89.83,2026-04-29T12:00:00
+763,EMP-0763,Operator 0763,Reliability Engineer,Night,Packaging,Senior,Available,91.75,2026-09-28T12:00:00
+764,EMP-0764,Operator 0764,Maintenance Technician,Afternoon,Maintenance,Mid-Level,Available,99.86,2026-09-07T12:00:00
+765,EMP-0765,Operator 0765,Reliability Engineer,Morning,Packaging,Senior,On Shift,100.0,2026-07-11T12:00:00
+766,EMP-0766,Operator 0766,Reliability Engineer,Afternoon,Quality Assurance,Junior,Available,96.15,2025-03-24T12:00:00
+767,EMP-0767,Operator 0767,Machine Operator,Afternoon,Machining,Mid-Level,Available,98.0,2026-04-07T12:00:00
+768,EMP-0768,Operator 0768,Machine Operator,Afternoon,Maintenance,Lead,On Shift,94.39,2026-06-09T12:00:00
+769,EMP-0769,Operator 0769,Maintenance Technician,Morning,Machining,Senior,On Shift,91.7,2025-11-28T12:00:00
+770,EMP-0770,Operator 0770,Machine Operator,Night,Packaging,Senior,Available,96.33,2025-07-11T12:00:00
+771,EMP-0771,Operator 0771,Line Supervisor,Afternoon,Quality Assurance,Senior,On Shift,95.74,2026-04-29T12:00:00
+772,EMP-0772,Operator 0772,Reliability Engineer,Afternoon,Quality Assurance,Mid-Level,On Shift,97.18,2025-10-14T12:00:00
+773,EMP-0773,Operator 0773,Maintenance Technician,Morning,Machining,Senior,Available,95.97,2025-10-05T12:00:00
+774,EMP-0774,Operator 0774,Maintenance Technician,Morning,Machining,Lead,On Leave,94.83,2025-02-08T12:00:00
+775,EMP-0775,Operator 0775,Maintenance Technician,Afternoon,Maintenance,Junior,Available,96.65,2025-04-27T12:00:00
+776,EMP-0776,Operator 0776,Line Supervisor,Night,Assembly,Junior,Available,96.48,2025-02-17T12:00:00
+777,EMP-0777,Operator 0777,Quality Inspector,Morning,Quality Assurance,Senior,Available,97.67,2025-04-04T12:00:00
+778,EMP-0778,Operator 0778,Machine Operator,Afternoon,Machining,Mid-Level,Available,95.21,2026-01-13T12:00:00
+779,EMP-0779,Operator 0779,Quality Inspector,Morning,Assembly,Senior,On Shift,92.51,2026-05-29T12:00:00
+780,EMP-0780,Operator 0780,Machine Operator,Afternoon,Quality Assurance,Senior,On Shift,90.5,2026-08-04T12:00:00
+781,EMP-0781,Operator 0781,Quality Inspector,Night,Maintenance,Mid-Level,On Shift,100.0,2026-06-23T12:00:00
+782,EMP-0782,Operator 0782,Line Supervisor,Night,Maintenance,Lead,On Shift,97.15,2025-07-10T12:00:00
+783,EMP-0783,Operator 0783,Reliability Engineer,Afternoon,Packaging,Lead,On Shift,100.0,2025-07-28T12:00:00
+784,EMP-0784,Operator 0784,Maintenance Technician,Afternoon,Packaging,Senior,On Shift,100.0,2026-07-11T12:00:00
+785,EMP-0785,Operator 0785,Quality Inspector,Afternoon,Assembly,Junior,Available,94.09,2025-04-24T12:00:00
+786,EMP-0786,Operator 0786,Quality Inspector,Afternoon,Packaging,Lead,On Shift,93.41,2026-04-13T12:00:00
+787,EMP-0787,Operator 0787,Line Supervisor,Afternoon,Packaging,Junior,On Shift,96.49,2025-10-25T12:00:00
+788,EMP-0788,Operator 0788,Machine Operator,Night,Machining,Junior,On Shift,94.54,2025-04-28T12:00:00
+789,EMP-0789,Operator 0789,Quality Inspector,Afternoon,Maintenance,Lead,On Shift,100.0,2026-06-13T12:00:00
+790,EMP-0790,Operator 0790,Quality Inspector,Night,Quality Assurance,Lead,Available,96.08,2026-07-16T12:00:00
+791,EMP-0791,Operator 0791,Maintenance Technician,Afternoon,Machining,Senior,Available,91.36,2025-12-12T12:00:00
+792,EMP-0792,Operator 0792,Reliability Engineer,Afternoon,Quality Assurance,Mid-Level,Available,94.46,2026-06-09T12:00:00
+793,EMP-0793,Operator 0793,Quality Inspector,Morning,Packaging,Junior,On Shift,92.57,2026-06-27T12:00:00
+794,EMP-0794,Operator 0794,Reliability Engineer,Afternoon,Packaging,Lead,On Shift,100.0,2025-12-30T12:00:00
+795,EMP-0795,Operator 0795,Maintenance Technician,Morning,Assembly,Junior,Available,93.95,2026-02-16T12:00:00
+796,EMP-0796,Operator 0796,Maintenance Technician,Afternoon,Packaging,Mid-Level,Available,92.21,2026-08-11T12:00:00
+797,EMP-0797,Operator 0797,Maintenance Technician,Morning,Assembly,Mid-Level,On Shift,94.79,2025-12-23T12:00:00
+798,EMP-0798,Operator 0798,Quality Inspector,Afternoon,Quality Assurance,Senior,Available,97.22,2025-01-24T12:00:00
+799,EMP-0799,Operator 0799,Line Supervisor,Afternoon,Quality Assurance,Junior,On Shift,97.71,2025-06-29T12:00:00
+800,EMP-0800,Operator 0800,Quality Inspector,Morning,Packaging,Lead,Available,96.36,2026-03-17T12:00:00
+801,EMP-0801,Operator 0801,Line Supervisor,Morning,Machining,Senior,Available,91.5,2025-07-02T12:00:00
+802,EMP-0802,Operator 0802,Maintenance Technician,Morning,Machining,Lead,On Shift,91.33,2025-02-16T12:00:00
+803,EMP-0803,Operator 0803,Line Supervisor,Morning,Assembly,Mid-Level,On Shift,90.25,2025-03-12T12:00:00
+804,EMP-0804,Operator 0804,Maintenance Technician,Night,Machining,Lead,On Shift,97.75,2025-10-13T12:00:00
+805,EMP-0805,Operator 0805,Machine Operator,Afternoon,Machining,Junior,Available,98.91,2025-09-06T12:00:00
+806,EMP-0806,Operator 0806,Reliability Engineer,Night,Assembly,Senior,On Shift,98.11,2025-03-14T12:00:00
+807,EMP-0807,Operator 0807,Machine Operator,Morning,Packaging,Junior,On Shift,87.95,2025-11-12T12:00:00
+808,EMP-0808,Operator 0808,Quality Inspector,Morning,Machining,Lead,On Shift,95.71,2025-10-16T12:00:00
+809,EMP-0809,Operator 0809,Quality Inspector,Afternoon,Maintenance,Junior,Available,97.51,2025-07-27T12:00:00
+810,EMP-0810,Operator 0810,Quality Inspector,Morning,Assembly,Lead,Available,91.05,2026-09-21T12:00:00
+811,EMP-0811,Operator 0811,Quality Inspector,Afternoon,Assembly,Mid-Level,On Shift,89.01,2025-04-29T12:00:00
+812,EMP-0812,Operator 0812,Maintenance Technician,Night,Maintenance,Senior,Available,97.26,2026-03-26T12:00:00
+813,EMP-0813,Operator 0813,Maintenance Technician,Morning,Packaging,Mid-Level,On Leave,97.76,2026-10-13T12:00:00
+814,EMP-0814,Operator 0814,Maintenance Technician,Morning,Quality Assurance,Mid-Level,On Shift,91.08,2026-08-24T12:00:00
+815,EMP-0815,Operator 0815,Reliability Engineer,Night,Packaging,Lead,Available,92.11,2026-10-06T12:00:00
+816,EMP-0816,Operator 0816,Maintenance Technician,Night,Quality Assurance,Senior,On Shift,89.55,2025-12-05T12:00:00
+817,EMP-0817,Operator 0817,Machine Operator,Morning,Quality Assurance,Lead,On Shift,89.31,2025-11-20T12:00:00
+818,EMP-0818,Operator 0818,Reliability Engineer,Night,Quality Assurance,Mid-Level,On Shift,95.35,2026-06-13T12:00:00
+819,EMP-0819,Operator 0819,Reliability Engineer,Afternoon,Packaging,Lead,On Shift,90.28,2026-03-15T12:00:00
+820,EMP-0820,Operator 0820,Reliability Engineer,Night,Machining,Junior,Available,99.23,2026-07-15T12:00:00
+821,EMP-0821,Operator 0821,Line Supervisor,Afternoon,Packaging,Senior,On Shift,89.79,2026-06-23T12:00:00
+822,EMP-0822,Operator 0822,Reliability Engineer,Afternoon,Machining,Junior,On Shift,99.1,2025-08-18T12:00:00
+823,EMP-0823,Operator 0823,Machine Operator,Night,Machining,Senior,On Shift,93.33,2025-10-14T12:00:00
+824,EMP-0824,Operator 0824,Reliability Engineer,Afternoon,Machining,Lead,On Shift,99.65,2025-04-22T12:00:00
+825,EMP-0825,Operator 0825,Quality Inspector,Night,Packaging,Senior,On Shift,93.78,2026-07-14T12:00:00
+826,EMP-0826,Operator 0826,Machine Operator,Morning,Assembly,Junior,Available,96.72,2026-03-16T12:00:00
+827,EMP-0827,Operator 0827,Quality Inspector,Morning,Assembly,Mid-Level,Available,93.63,2025-12-06T12:00:00
+828,EMP-0828,Operator 0828,Quality Inspector,Morning,Assembly,Lead,Available,96.28,2026-09-23T12:00:00
+829,EMP-0829,Operator 0829,Reliability Engineer,Night,Maintenance,Senior,On Shift,99.08,2026-07-02T12:00:00
+830,EMP-0830,Operator 0830,Quality Inspector,Night,Assembly,Junior,Available,95.16,2026-06-12T12:00:00
+831,EMP-0831,Operator 0831,Quality Inspector,Night,Quality Assurance,Junior,On Leave,94.75,2026-07-17T12:00:00
+832,EMP-0832,Operator 0832,Maintenance Technician,Afternoon,Maintenance,Lead,On Shift,90.9,2026-01-11T12:00:00
+833,EMP-0833,Operator 0833,Maintenance Technician,Night,Packaging,Junior,On Shift,99.07,2025-12-14T12:00:00
+834,EMP-0834,Operator 0834,Machine Operator,Morning,Machining,Junior,On Shift,89.73,2026-02-25T12:00:00
+835,EMP-0835,Operator 0835,Quality Inspector,Night,Quality Assurance,Mid-Level,Available,99.83,2025-10-20T12:00:00
+836,EMP-0836,Operator 0836,Quality Inspector,Night,Machining,Lead,Available,99.01,2025-11-25T12:00:00
+837,EMP-0837,Operator 0837,Reliability Engineer,Afternoon,Quality Assurance,Lead,On Shift,100.0,2026-02-13T12:00:00
+838,EMP-0838,Operator 0838,Quality Inspector,Morning,Maintenance,Lead,On Shift,88.35,2025-06-03T12:00:00
+839,EMP-0839,Operator 0839,Quality Inspector,Night,Maintenance,Lead,On Shift,87.62,2026-07-20T12:00:00
+840,EMP-0840,Operator 0840,Machine Operator,Night,Packaging,Senior,On Leave,92.63,2026-09-28T12:00:00
+841,EMP-0841,Operator 0841,Line Supervisor,Night,Packaging,Mid-Level,Available,91.34,2025-12-25T12:00:00
+842,EMP-0842,Operator 0842,Quality Inspector,Afternoon,Maintenance,Senior,On Shift,97.46,2026-04-30T12:00:00
+843,EMP-0843,Operator 0843,Line Supervisor,Afternoon,Quality Assurance,Junior,Available,89.19,2026-06-02T12:00:00
+844,EMP-0844,Operator 0844,Machine Operator,Night,Assembly,Mid-Level,On Shift,100.0,2026-09-29T12:00:00
+845,EMP-0845,Operator 0845,Machine Operator,Morning,Packaging,Mid-Level,On Leave,90.7,2026-07-31T12:00:00
+846,EMP-0846,Operator 0846,Machine Operator,Morning,Packaging,Mid-Level,Available,93.06,2025-02-06T12:00:00
+847,EMP-0847,Operator 0847,Line Supervisor,Afternoon,Machining,Mid-Level,Available,97.18,2025-05-15T12:00:00
+848,EMP-0848,Operator 0848,Reliability Engineer,Morning,Machining,Senior,Available,97.97,2025-09-04T12:00:00
+849,EMP-0849,Operator 0849,Maintenance Technician,Night,Quality Assurance,Mid-Level,On Shift,98.64,2026-06-10T12:00:00
+850,EMP-0850,Operator 0850,Machine Operator,Afternoon,Machining,Lead,On Shift,99.45,2025-06-16T12:00:00
+851,EMP-0851,Operator 0851,Reliability Engineer,Morning,Maintenance,Senior,On Shift,91.59,2025-05-11T12:00:00
+852,EMP-0852,Operator 0852,Reliability Engineer,Afternoon,Assembly,Junior,Available,96.03,2026-03-24T12:00:00
+853,EMP-0853,Operator 0853,Machine Operator,Afternoon,Quality Assurance,Lead,On Leave,96.94,2025-05-07T12:00:00
+854,EMP-0854,Operator 0854,Maintenance Technician,Morning,Maintenance,Junior,On Leave,91.62,2025-07-05T12:00:00
+855,EMP-0855,Operator 0855,Line Supervisor,Morning,Packaging,Junior,On Shift,89.6,2026-06-05T12:00:00
+856,EMP-0856,Operator 0856,Reliability Engineer,Morning,Packaging,Mid-Level,Available,95.74,2025-04-05T12:00:00
+857,EMP-0857,Operator 0857,Line Supervisor,Afternoon,Maintenance,Junior,Available,99.6,2025-03-09T12:00:00
+858,EMP-0858,Operator 0858,Machine Operator,Afternoon,Machining,Mid-Level,Available,89.38,2025-11-15T12:00:00
+859,EMP-0859,Operator 0859,Line Supervisor,Night,Assembly,Lead,Available,98.86,2025-12-01T12:00:00
+860,EMP-0860,Operator 0860,Line Supervisor,Night,Quality Assurance,Mid-Level,Available,96.37,2026-04-17T12:00:00
+861,EMP-0861,Operator 0861,Line Supervisor,Night,Machining,Lead,On Shift,92.41,2025-12-22T12:00:00
+862,EMP-0862,Operator 0862,Reliability Engineer,Morning,Maintenance,Mid-Level,Available,91.49,2026-02-15T12:00:00
+863,EMP-0863,Operator 0863,Machine Operator,Afternoon,Packaging,Junior,Available,93.65,2025-10-09T12:00:00
+864,EMP-0864,Operator 0864,Line Supervisor,Afternoon,Packaging,Senior,Available,90.63,2025-03-12T12:00:00
+865,EMP-0865,Operator 0865,Machine Operator,Night,Assembly,Senior,Available,96.32,2026-06-14T12:00:00
+866,EMP-0866,Operator 0866,Machine Operator,Night,Quality Assurance,Mid-Level,Available,93.04,2026-03-05T12:00:00
+867,EMP-0867,Operator 0867,Quality Inspector,Morning,Packaging,Mid-Level,Available,96.58,2026-06-11T12:00:00
+868,EMP-0868,Operator 0868,Maintenance Technician,Morning,Assembly,Mid-Level,On Shift,94.84,2026-08-08T12:00:00
+869,EMP-0869,Operator 0869,Quality Inspector,Afternoon,Assembly,Senior,On Leave,93.75,2025-04-17T12:00:00
+870,EMP-0870,Operator 0870,Maintenance Technician,Afternoon,Quality Assurance,Lead,On Shift,99.33,2025-05-08T12:00:00
+871,EMP-0871,Operator 0871,Quality Inspector,Night,Maintenance,Mid-Level,Available,93.7,2026-03-12T12:00:00
+872,EMP-0872,Operator 0872,Reliability Engineer,Afternoon,Maintenance,Lead,Available,93.49,2026-01-29T12:00:00
+873,EMP-0873,Operator 0873,Quality Inspector,Night,Assembly,Lead,On Shift,87.33,2025-03-04T12:00:00
+874,EMP-0874,Operator 0874,Reliability Engineer,Morning,Packaging,Mid-Level,On Shift,98.84,2026-09-20T12:00:00
+875,EMP-0875,Operator 0875,Quality Inspector,Night,Maintenance,Senior,Available,86.56,2026-04-01T12:00:00
+876,EMP-0876,Operator 0876,Maintenance Technician,Morning,Quality Assurance,Senior,Available,93.4,2026-02-22T12:00:00
+877,EMP-0877,Operator 0877,Machine Operator,Morning,Assembly,Senior,On Shift,100.0,2025-10-08T12:00:00
+878,EMP-0878,Operator 0878,Line Supervisor,Morning,Quality Assurance,Junior,On Shift,92.77,2025-07-25T12:00:00
+879,EMP-0879,Operator 0879,Line Supervisor,Night,Maintenance,Junior,On Leave,100.0,2026-06-20T12:00:00
+880,EMP-0880,Operator 0880,Reliability Engineer,Afternoon,Maintenance,Junior,Available,99.04,2026-03-01T12:00:00
+881,EMP-0881,Operator 0881,Reliability Engineer,Afternoon,Packaging,Lead,Available,89.56,2026-07-25T12:00:00
+882,EMP-0882,Operator 0882,Quality Inspector,Morning,Packaging,Senior,Available,93.38,2026-03-22T12:00:00
+883,EMP-0883,Operator 0883,Machine Operator,Morning,Maintenance,Senior,Available,90.89,2026-03-12T12:00:00
+884,EMP-0884,Operator 0884,Machine Operator,Afternoon,Assembly,Senior,On Shift,96.11,2025-08-14T12:00:00
+885,EMP-0885,Operator 0885,Machine Operator,Afternoon,Machining,Junior,Available,93.02,2026-10-14T12:00:00
+886,EMP-0886,Operator 0886,Reliability Engineer,Night,Maintenance,Mid-Level,On Shift,92.67,2025-03-05T12:00:00
+887,EMP-0887,Operator 0887,Reliability Engineer,Morning,Quality Assurance,Senior,Available,97.48,2026-10-08T12:00:00
+888,EMP-0888,Operator 0888,Machine Operator,Afternoon,Maintenance,Mid-Level,On Leave,94.76,2026-06-30T12:00:00
+889,EMP-0889,Operator 0889,Quality Inspector,Night,Maintenance,Mid-Level,Available,93.23,2025-09-07T12:00:00
+890,EMP-0890,Operator 0890,Machine Operator,Night,Maintenance,Mid-Level,On Shift,97.2,2026-10-09T12:00:00
+891,EMP-0891,Operator 0891,Quality Inspector,Night,Maintenance,Mid-Level,Available,100.0,2026-04-02T12:00:00
+892,EMP-0892,Operator 0892,Reliability Engineer,Night,Assembly,Mid-Level,Available,98.9,2025-01-24T12:00:00
+893,EMP-0893,Operator 0893,Quality Inspector,Night,Assembly,Senior,Available,100.0,2025-12-01T12:00:00
+894,EMP-0894,Operator 0894,Line Supervisor,Afternoon,Packaging,Lead,On Shift,96.94,2025-02-14T12:00:00
+895,EMP-0895,Operator 0895,Machine Operator,Morning,Machining,Junior,On Shift,97.82,2025-10-10T12:00:00
+896,EMP-0896,Operator 0896,Maintenance Technician,Night,Maintenance,Senior,Available,93.22,2025-07-20T12:00:00
+897,EMP-0897,Operator 0897,Reliability Engineer,Morning,Maintenance,Mid-Level,On Shift,92.98,2025-11-05T12:00:00
+898,EMP-0898,Operator 0898,Maintenance Technician,Afternoon,Assembly,Lead,Available,94.3,2025-12-30T12:00:00
+899,EMP-0899,Operator 0899,Reliability Engineer,Afternoon,Packaging,Mid-Level,Available,95.55,2026-01-26T12:00:00
+900,EMP-0900,Operator 0900,Line Supervisor,Afternoon,Machining,Mid-Level,On Shift,98.45,2025-07-11T12:00:00
+901,EMP-0901,Operator 0901,Maintenance Technician,Afternoon,Assembly,Senior,Available,94.35,2026-05-05T12:00:00
+902,EMP-0902,Operator 0902,Quality Inspector,Night,Machining,Mid-Level,On Leave,99.54,2025-06-14T12:00:00
+903,EMP-0903,Operator 0903,Line Supervisor,Night,Quality Assurance,Senior,Available,98.1,2025-06-21T12:00:00
+904,EMP-0904,Operator 0904,Quality Inspector,Afternoon,Quality Assurance,Junior,On Shift,93.75,2026-08-04T12:00:00
+905,EMP-0905,Operator 0905,Line Supervisor,Night,Packaging,Lead,On Shift,95.66,2025-04-02T12:00:00
+906,EMP-0906,Operator 0906,Reliability Engineer,Night,Maintenance,Junior,On Shift,98.64,2026-08-31T12:00:00
+907,EMP-0907,Operator 0907,Line Supervisor,Afternoon,Assembly,Mid-Level,On Shift,96.14,2025-11-21T12:00:00
+908,EMP-0908,Operator 0908,Line Supervisor,Night,Assembly,Lead,On Shift,95.26,2025-02-24T12:00:00
+909,EMP-0909,Operator 0909,Maintenance Technician,Morning,Packaging,Lead,On Shift,92.3,2026-01-16T12:00:00
+910,EMP-0910,Operator 0910,Machine Operator,Afternoon,Quality Assurance,Mid-Level,Available,95.08,2025-11-09T12:00:00
+911,EMP-0911,Operator 0911,Reliability Engineer,Morning,Maintenance,Mid-Level,Available,94.86,2025-06-25T12:00:00
+912,EMP-0912,Operator 0912,Line Supervisor,Morning,Maintenance,Junior,On Shift,93.41,2026-08-10T12:00:00
+913,EMP-0913,Operator 0913,Reliability Engineer,Night,Maintenance,Mid-Level,Available,95.22,2025-10-24T12:00:00
+914,EMP-0914,Operator 0914,Machine Operator,Afternoon,Assembly,Mid-Level,Available,94.01,2025-11-12T12:00:00
+915,EMP-0915,Operator 0915,Quality Inspector,Afternoon,Assembly,Senior,On Shift,96.95,2025-09-03T12:00:00
+916,EMP-0916,Operator 0916,Quality Inspector,Night,Assembly,Junior,Available,88.49,2026-05-15T12:00:00
+917,EMP-0917,Operator 0917,Line Supervisor,Night,Packaging,Junior,Available,93.61,2025-06-30T12:00:00
+918,EMP-0918,Operator 0918,Line Supervisor,Night,Maintenance,Mid-Level,On Shift,100.0,2026-09-08T12:00:00
+919,EMP-0919,Operator 0919,Line Supervisor,Morning,Machining,Senior,Available,98.13,2025-11-20T12:00:00
+920,EMP-0920,Operator 0920,Quality Inspector,Morning,Machining,Mid-Level,On Shift,94.07,2026-03-04T12:00:00
+921,EMP-0921,Operator 0921,Maintenance Technician,Afternoon,Packaging,Senior,On Shift,96.03,2026-03-01T12:00:00
+922,EMP-0922,Operator 0922,Line Supervisor,Afternoon,Machining,Junior,On Shift,97.16,2026-07-06T12:00:00
+923,EMP-0923,Operator 0923,Quality Inspector,Morning,Maintenance,Senior,On Shift,91.33,2025-03-19T12:00:00
+924,EMP-0924,Operator 0924,Line Supervisor,Afternoon,Maintenance,Junior,Available,96.68,2025-03-15T12:00:00
+925,EMP-0925,Operator 0925,Line Supervisor,Morning,Machining,Lead,On Shift,98.3,2025-06-23T12:00:00
+926,EMP-0926,Operator 0926,Line Supervisor,Morning,Maintenance,Junior,On Shift,93.62,2025-10-09T12:00:00
+927,EMP-0927,Operator 0927,Reliability Engineer,Afternoon,Maintenance,Mid-Level,Available,84.18,2025-12-24T12:00:00
+928,EMP-0928,Operator 0928,Quality Inspector,Morning,Packaging,Junior,Available,100.0,2026-05-05T12:00:00
+929,EMP-0929,Operator 0929,Maintenance Technician,Night,Maintenance,Senior,Available,92.9,2024-12-31T12:00:00
+930,EMP-0930,Operator 0930,Maintenance Technician,Morning,Assembly,Lead,Available,95.66,2026-03-13T12:00:00
+931,EMP-0931,Operator 0931,Quality Inspector,Night,Packaging,Mid-Level,On Leave,94.78,2025-09-18T12:00:00
+932,EMP-0932,Operator 0932,Reliability Engineer,Afternoon,Assembly,Junior,On Leave,95.86,2025-09-17T12:00:00
+933,EMP-0933,Operator 0933,Machine Operator,Afternoon,Quality Assurance,Junior,On Shift,91.29,2026-09-14T12:00:00
+934,EMP-0934,Operator 0934,Reliability Engineer,Morning,Packaging,Lead,On Shift,89.87,2026-09-19T12:00:00
+935,EMP-0935,Operator 0935,Machine Operator,Afternoon,Maintenance,Lead,Available,95.12,2026-07-09T12:00:00
+936,EMP-0936,Operator 0936,Quality Inspector,Night,Assembly,Junior,On Shift,96.21,2026-03-07T12:00:00
+937,EMP-0937,Operator 0937,Reliability Engineer,Morning,Quality Assurance,Senior,On Shift,95.5,2026-04-25T12:00:00
+938,EMP-0938,Operator 0938,Machine Operator,Afternoon,Maintenance,Senior,Available,88.85,2026-03-13T12:00:00
+939,EMP-0939,Operator 0939,Reliability Engineer,Night,Quality Assurance,Lead,On Leave,89.09,2025-04-27T12:00:00
+940,EMP-0940,Operator 0940,Quality Inspector,Night,Machining,Senior,On Shift,94.97,2025-10-11T12:00:00
+941,EMP-0941,Operator 0941,Maintenance Technician,Morning,Assembly,Lead,On Leave,92.57,2026-07-03T12:00:00
+942,EMP-0942,Operator 0942,Maintenance Technician,Night,Machining,Lead,On Shift,93.88,2024-12-31T12:00:00
+943,EMP-0943,Operator 0943,Machine Operator,Afternoon,Maintenance,Mid-Level,Available,91.14,2026-06-06T12:00:00
+944,EMP-0944,Operator 0944,Quality Inspector,Night,Packaging,Senior,Available,95.9,2025-02-27T12:00:00
+945,EMP-0945,Operator 0945,Machine Operator,Afternoon,Maintenance,Senior,On Shift,96.3,2026-04-29T12:00:00
+946,EMP-0946,Operator 0946,Maintenance Technician,Night,Packaging,Senior,On Shift,92.32,2025-12-22T12:00:00
+947,EMP-0947,Operator 0947,Reliability Engineer,Night,Assembly,Mid-Level,Available,94.71,2026-02-02T12:00:00
+948,EMP-0948,Operator 0948,Machine Operator,Night,Quality Assurance,Lead,Available,94.91,2026-04-08T12:00:00
+949,EMP-0949,Operator 0949,Quality Inspector,Afternoon,Machining,Lead,On Shift,93.0,2026-08-30T12:00:00
+950,EMP-0950,Operator 0950,Reliability Engineer,Afternoon,Quality Assurance,Lead,On Shift,92.96,2025-09-01T12:00:00
+951,EMP-0951,Operator 0951,Maintenance Technician,Night,Packaging,Senior,On Leave,90.71,2025-05-10T12:00:00
+952,EMP-0952,Operator 0952,Maintenance Technician,Morning,Maintenance,Senior,On Shift,91.82,2025-01-15T12:00:00
+953,EMP-0953,Operator 0953,Machine Operator,Morning,Machining,Senior,On Shift,90.81,2025-05-10T12:00:00
+954,EMP-0954,Operator 0954,Machine Operator,Afternoon,Maintenance,Mid-Level,On Shift,97.4,2025-10-16T12:00:00
+955,EMP-0955,Operator 0955,Line Supervisor,Morning,Maintenance,Junior,On Shift,91.38,2025-07-18T12:00:00
+956,EMP-0956,Operator 0956,Machine Operator,Night,Packaging,Junior,On Shift,87.57,2026-01-03T12:00:00
+957,EMP-0957,Operator 0957,Maintenance Technician,Afternoon,Machining,Senior,Available,93.02,2026-06-23T12:00:00
+958,EMP-0958,Operator 0958,Machine Operator,Morning,Maintenance,Senior,On Shift,98.3,2025-02-07T12:00:00
+959,EMP-0959,Operator 0959,Machine Operator,Morning,Machining,Junior,Available,92.15,2026-03-05T12:00:00
+960,EMP-0960,Operator 0960,Maintenance Technician,Afternoon,Maintenance,Mid-Level,Available,88.94,2025-07-07T12:00:00
+961,EMP-0961,Operator 0961,Line Supervisor,Night,Maintenance,Senior,Available,90.01,2025-10-19T12:00:00
+962,EMP-0962,Operator 0962,Quality Inspector,Morning,Maintenance,Mid-Level,On Shift,100.0,2025-07-11T12:00:00
+963,EMP-0963,Operator 0963,Maintenance Technician,Afternoon,Quality Assurance,Junior,Available,96.97,2025-09-03T12:00:00
+964,EMP-0964,Operator 0964,Maintenance Technician,Night,Maintenance,Junior,Available,88.82,2025-11-21T12:00:00
+965,EMP-0965,Operator 0965,Maintenance Technician,Morning,Maintenance,Senior,Available,94.84,2025-01-22T12:00:00
+966,EMP-0966,Operator 0966,Machine Operator,Night,Machining,Senior,Available,86.91,2025-03-30T12:00:00
+967,EMP-0967,Operator 0967,Machine Operator,Afternoon,Maintenance,Senior,Available,95.52,2025-10-03T12:00:00
+968,EMP-0968,Operator 0968,Maintenance Technician,Afternoon,Machining,Mid-Level,On Shift,90.58,2025-04-25T12:00:00
+969,EMP-0969,Operator 0969,Maintenance Technician,Night,Maintenance,Junior,Available,95.26,2026-03-05T12:00:00
+970,EMP-0970,Operator 0970,Machine Operator,Night,Packaging,Senior,Available,98.78,2026-01-30T12:00:00
+971,EMP-0971,Operator 0971,Machine Operator,Night,Machining,Mid-Level,Available,95.55,2025-01-13T12:00:00
+972,EMP-0972,Operator 0972,Reliability Engineer,Afternoon,Maintenance,Lead,Available,95.03,2025-10-04T12:00:00
+973,EMP-0973,Operator 0973,Maintenance Technician,Afternoon,Assembly,Junior,Available,94.54,2025-01-14T12:00:00
+974,EMP-0974,Operator 0974,Maintenance Technician,Afternoon,Quality Assurance,Mid-Level,Available,91.09,2025-06-29T12:00:00
+975,EMP-0975,Operator 0975,Reliability Engineer,Night,Quality Assurance,Senior,On Shift,100.0,2026-01-05T12:00:00
+976,EMP-0976,Operator 0976,Quality Inspector,Night,Maintenance,Junior,Available,96.52,2025-04-29T12:00:00
+977,EMP-0977,Operator 0977,Line Supervisor,Night,Machining,Junior,On Leave,97.1,2025-11-07T12:00:00
+978,EMP-0978,Operator 0978,Line Supervisor,Morning,Quality Assurance,Senior,On Shift,98.17,2025-01-21T12:00:00
+979,EMP-0979,Operator 0979,Line Supervisor,Afternoon,Machining,Mid-Level,On Shift,88.58,2026-05-07T12:00:00
+980,EMP-0980,Operator 0980,Reliability Engineer,Afternoon,Packaging,Lead,Available,93.64,2025-01-12T12:00:00
+981,EMP-0981,Operator 0981,Machine Operator,Afternoon,Quality Assurance,Lead,Available,95.43,2025-02-18T12:00:00
+982,EMP-0982,Operator 0982,Line Supervisor,Morning,Packaging,Lead,Available,97.1,2025-09-08T12:00:00
+983,EMP-0983,Operator 0983,Quality Inspector,Afternoon,Packaging,Mid-Level,On Shift,92.39,2025-04-29T12:00:00
+984,EMP-0984,Operator 0984,Line Supervisor,Night,Assembly,Senior,On Shift,93.86,2025-05-28T12:00:00
+985,EMP-0985,Operator 0985,Maintenance Technician,Afternoon,Maintenance,Lead,On Shift,100.0,2025-04-08T12:00:00
+986,EMP-0986,Operator 0986,Line Supervisor,Morning,Maintenance,Mid-Level,Available,95.19,2026-08-04T12:00:00
+987,EMP-0987,Operator 0987,Line Supervisor,Afternoon,Assembly,Senior,On Shift,95.26,2024-12-30T12:00:00
+988,EMP-0988,Operator 0988,Reliability Engineer,Afternoon,Quality Assurance,Senior,Available,99.42,2026-01-03T12:00:00
+989,EMP-0989,Operator 0989,Quality Inspector,Morning,Assembly,Lead,On Shift,93.68,2026-02-08T12:00:00
+990,EMP-0990,Operator 0990,Reliability Engineer,Afternoon,Packaging,Junior,Available,98.91,2025-04-11T12:00:00
+991,EMP-0991,Operator 0991,Quality Inspector,Afternoon,Quality Assurance,Junior,On Shift,92.85,2025-01-07T12:00:00
+992,EMP-0992,Operator 0992,Reliability Engineer,Afternoon,Packaging,Lead,On Shift,88.67,2026-10-05T12:00:00
+993,EMP-0993,Operator 0993,Maintenance Technician,Morning,Machining,Mid-Level,On Shift,97.82,2025-08-27T12:00:00
+994,EMP-0994,Operator 0994,Maintenance Technician,Morning,Machining,Lead,On Shift,97.88,2025-07-07T12:00:00
+995,EMP-0995,Operator 0995,Line Supervisor,Night,Maintenance,Lead,On Shift,100.0,2025-07-02T12:00:00
+996,EMP-0996,Operator 0996,Machine Operator,Afternoon,Maintenance,Senior,Available,95.95,2025-09-20T12:00:00
+997,EMP-0997,Operator 0997,Line Supervisor,Night,Packaging,Junior,On Leave,91.23,2026-03-04T12:00:00
+998,EMP-0998,Operator 0998,Reliability Engineer,Night,Quality Assurance,Mid-Level,On Shift,98.09,2025-03-08T12:00:00
+999,EMP-0999,Operator 0999,Maintenance Technician,Afternoon,Maintenance,Junior,On Shift,95.41,2025-12-25T12:00:00
+1000,EMP-1000,Operator 1000,Reliability Engineer,Afternoon,Assembly,Senior,Available,89.74,2026-05-20T12:00:00

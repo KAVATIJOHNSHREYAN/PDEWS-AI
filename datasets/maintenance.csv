@@ -1,0 +1,1001 @@
+id,ticket_code,machine_id,technician_id,maintenance_type,description,scheduled_date,completed_date,cost,status,priority,created_at
+1,MNT-0001,544,217,Corrective,"Routine bearing, thermal & calibration check for MCH-0544",2026-12-21T12:00:00,,1333.29,Scheduled,Critical,2026-11-28T12:00:00
+2,MNT-0002,906,573,Corrective,"Routine bearing, thermal & calibration check for MCH-0906",2026-12-03T12:00:00,,3057.53,In Progress,Low,2026-11-22T12:00:00
+3,MNT-0003,774,611,Corrective,"Routine bearing, thermal & calibration check for MCH-0774",2027-01-12T12:00:00,2027-01-12T20:00:00,1270.01,Completed,High,2026-12-11T12:00:00
+4,MNT-0004,768,933,Corrective,"Routine bearing, thermal & calibration check for MCH-0768",2026-12-23T12:00:00,,744.41,Scheduled,Critical,2026-11-06T12:00:00
+5,MNT-0005,201,623,Corrective,"Routine bearing, thermal & calibration check for MCH-0201",2026-12-02T12:00:00,2026-12-02T22:00:00,1589.83,Completed,Critical,2026-10-19T12:00:00
+6,MNT-0006,923,20,Predictive,"Routine bearing, thermal & calibration check for MCH-0923",2026-12-14T12:00:00,,318.98,Scheduled,Medium,2026-12-05T12:00:00
+7,MNT-0007,141,403,Preventive,"Routine bearing, thermal & calibration check for MCH-0141",2026-11-17T12:00:00,,2125.88,In Progress,Low,2026-10-27T12:00:00
+8,MNT-0008,473,839,Corrective,"Routine bearing, thermal & calibration check for MCH-0473",2027-01-03T12:00:00,,2209.2,Scheduled,Medium,2026-12-11T12:00:00
+9,MNT-0009,783,788,Corrective,"Routine bearing, thermal & calibration check for MCH-0783",2026-12-26T12:00:00,,3864.21,Scheduled,High,2026-11-04T12:00:00
+10,MNT-0010,701,274,Corrective,"Routine bearing, thermal & calibration check for MCH-0701",2026-11-27T12:00:00,,3104.12,Scheduled,High,2026-11-14T12:00:00
+11,MNT-0011,407,169,Preventive,"Routine bearing, thermal & calibration check for MCH-0407",2026-12-07T12:00:00,2026-12-07T22:00:00,1525.55,Completed,High,2026-10-28T12:00:00
+12,MNT-0012,94,985,Corrective,"Routine bearing, thermal & calibration check for MCH-0094",2026-12-29T12:00:00,,3225.68,Scheduled,Critical,2026-11-14T12:00:00
+13,MNT-0013,884,240,Predictive,"Routine bearing, thermal & calibration check for MCH-0884",2027-01-06T12:00:00,,1383.23,In Progress,High,2026-11-18T12:00:00
+14,MNT-0014,642,241,Preventive,"Routine bearing, thermal & calibration check for MCH-0642",2027-01-12T12:00:00,,1233.24,Scheduled,Low,2026-11-14T12:00:00
+15,MNT-0015,473,51,Corrective,"Routine bearing, thermal & calibration check for MCH-0473",2027-01-07T12:00:00,2027-01-07T16:00:00,4190.04,Completed,Critical,2026-12-07T12:00:00
+16,MNT-0016,3,489,Corrective,"Routine bearing, thermal & calibration check for MCH-0003",2027-01-07T12:00:00,,2864.32,In Progress,Low,2026-10-22T12:00:00
+17,MNT-0017,836,672,Preventive,"Routine bearing, thermal & calibration check for MCH-0836",2026-12-23T12:00:00,,470.03,Scheduled,Medium,2026-10-29T12:00:00
+18,MNT-0018,640,628,Preventive,"Routine bearing, thermal & calibration check for MCH-0640",2027-01-04T12:00:00,2027-01-04T23:00:00,4310.45,Completed,Medium,2026-12-13T12:00:00
+19,MNT-0019,969,138,Preventive,"Routine bearing, thermal & calibration check for MCH-0969",2026-12-22T12:00:00,,2915.8,Scheduled,Low,2026-10-16T12:00:00
+20,MNT-0020,553,132,Predictive,"Routine bearing, thermal & calibration check for MCH-0553",2026-12-20T12:00:00,,2824.35,In Progress,Low,2026-11-21T12:00:00
+21,MNT-0021,43,638,Predictive,"Routine bearing, thermal & calibration check for MCH-0043",2026-11-19T12:00:00,,2855.88,In Progress,High,2026-10-23T12:00:00
+22,MNT-0022,315,299,Preventive,"Routine bearing, thermal & calibration check for MCH-0315",2026-12-02T12:00:00,,1015.66,Overdue,Low,2026-11-12T12:00:00
+23,MNT-0023,802,81,Predictive,"Routine bearing, thermal & calibration check for MCH-0802",2027-01-10T12:00:00,,2891.91,In Progress,High,2026-11-07T12:00:00
+24,MNT-0024,946,665,Preventive,"Routine bearing, thermal & calibration check for MCH-0946",2027-01-06T12:00:00,2027-01-06T16:00:00,843.23,Completed,High,2026-12-01T12:00:00
+25,MNT-0025,112,212,Predictive,"Routine bearing, thermal & calibration check for MCH-0112",2026-11-30T12:00:00,2026-11-30T14:00:00,2698.04,Completed,Critical,2026-12-02T12:00:00
+26,MNT-0026,283,930,Predictive,"Routine bearing, thermal & calibration check for MCH-0283",2027-01-07T12:00:00,,2829.92,In Progress,Low,2026-11-24T12:00:00
+27,MNT-0027,360,600,Predictive,"Routine bearing, thermal & calibration check for MCH-0360",2027-01-12T12:00:00,,4297.8,Scheduled,Medium,2026-10-26T12:00:00
+28,MNT-0028,779,791,Preventive,"Routine bearing, thermal & calibration check for MCH-0779",2026-12-31T12:00:00,2026-12-31T16:00:00,2773.97,Completed,Medium,2026-10-17T12:00:00
+29,MNT-0029,712,881,Corrective,"Routine bearing, thermal & calibration check for MCH-0712",2026-11-23T12:00:00,,2573.55,In Progress,Medium,2026-12-10T12:00:00
+30,MNT-0030,723,503,Corrective,"Routine bearing, thermal & calibration check for MCH-0723",2026-12-15T12:00:00,2026-12-15T14:00:00,555.63,Completed,Medium,2026-11-18T12:00:00
+31,MNT-0031,22,803,Preventive,"Routine bearing, thermal & calibration check for MCH-0022",2026-12-01T12:00:00,2026-12-01T21:00:00,2008.05,Completed,High,2026-12-10T12:00:00
+32,MNT-0032,789,813,Corrective,"Routine bearing, thermal & calibration check for MCH-0789",2026-12-16T12:00:00,,3090.77,Scheduled,Low,2026-11-07T12:00:00
+33,MNT-0033,742,32,Predictive,"Routine bearing, thermal & calibration check for MCH-0742",2026-12-09T12:00:00,,811.54,In Progress,Low,2026-10-25T12:00:00
+34,MNT-0034,666,303,Corrective,"Routine bearing, thermal & calibration check for MCH-0666",2026-12-14T12:00:00,2026-12-14T19:00:00,4197.57,Completed,Low,2026-11-03T12:00:00
+35,MNT-0035,999,19,Preventive,"Routine bearing, thermal & calibration check for MCH-0999",2026-12-30T12:00:00,,3330.64,Scheduled,Medium,2026-12-08T12:00:00
+36,MNT-0036,528,30,Preventive,"Routine bearing, thermal & calibration check for MCH-0528",2026-12-23T12:00:00,2026-12-23T16:00:00,1342.93,Completed,High,2026-12-05T12:00:00
+37,MNT-0037,960,985,Preventive,"Routine bearing, thermal & calibration check for MCH-0960",2026-11-18T12:00:00,2026-11-18T23:00:00,1575.24,Completed,Medium,2026-10-19T12:00:00
+38,MNT-0038,242,182,Preventive,"Routine bearing, thermal & calibration check for MCH-0242",2026-11-27T12:00:00,2026-11-27T15:00:00,1146.67,Completed,High,2026-11-15T12:00:00
+39,MNT-0039,372,649,Predictive,"Routine bearing, thermal & calibration check for MCH-0372",2027-01-04T12:00:00,,627.89,In Progress,Medium,2026-12-09T12:00:00
+40,MNT-0040,991,277,Predictive,"Routine bearing, thermal & calibration check for MCH-0991",2027-01-04T12:00:00,,1576.61,In Progress,Medium,2026-10-29T12:00:00
+41,MNT-0041,318,471,Predictive,"Routine bearing, thermal & calibration check for MCH-0318",2026-12-10T12:00:00,2026-12-10T20:00:00,3586.49,Completed,Medium,2026-11-16T12:00:00
+42,MNT-0042,308,327,Corrective,"Routine bearing, thermal & calibration check for MCH-0308",2026-12-27T12:00:00,,1415.81,In Progress,High,2026-11-25T12:00:00
+43,MNT-0043,645,130,Preventive,"Routine bearing, thermal & calibration check for MCH-0645",2026-12-11T12:00:00,,4183.03,Scheduled,High,2026-11-18T12:00:00
+44,MNT-0044,983,608,Preventive,"Routine bearing, thermal & calibration check for MCH-0983",2026-12-30T12:00:00,,4134.81,In Progress,High,2026-11-28T12:00:00
+45,MNT-0045,137,80,Preventive,"Routine bearing, thermal & calibration check for MCH-0137",2026-12-23T12:00:00,2026-12-23T20:00:00,1376.5,Completed,High,2026-12-02T12:00:00
+46,MNT-0046,610,523,Corrective,"Routine bearing, thermal & calibration check for MCH-0610",2026-12-19T12:00:00,,3296.85,Scheduled,High,2026-10-31T12:00:00
+47,MNT-0047,908,870,Corrective,"Routine bearing, thermal & calibration check for MCH-0908",2026-12-05T12:00:00,,4181.8,Scheduled,High,2026-11-11T12:00:00
+48,MNT-0048,968,888,Predictive,"Routine bearing, thermal & calibration check for MCH-0968",2026-12-28T12:00:00,,1171.53,In Progress,Critical,2026-10-24T12:00:00
+49,MNT-0049,264,532,Predictive,"Routine bearing, thermal & calibration check for MCH-0264",2026-12-09T12:00:00,2026-12-09T21:00:00,4396.76,Completed,Medium,2026-10-28T12:00:00
+50,MNT-0050,12,341,Predictive,"Routine bearing, thermal & calibration check for MCH-0012",2026-12-03T12:00:00,,1658.95,Scheduled,Critical,2026-10-17T12:00:00
+51,MNT-0051,289,438,Predictive,"Routine bearing, thermal & calibration check for MCH-0289",2027-01-02T12:00:00,,374.71,Scheduled,Medium,2026-11-24T12:00:00
+52,MNT-0052,360,613,Corrective,"Routine bearing, thermal & calibration check for MCH-0360",2026-12-26T12:00:00,,1937.12,Overdue,High,2026-11-14T12:00:00
+53,MNT-0053,145,182,Predictive,"Routine bearing, thermal & calibration check for MCH-0145",2026-12-20T12:00:00,2026-12-20T22:00:00,4421.54,Completed,High,2026-11-13T12:00:00
+54,MNT-0054,325,749,Predictive,"Routine bearing, thermal & calibration check for MCH-0325",2027-01-06T12:00:00,,985.04,Scheduled,High,2026-10-16T12:00:00
+55,MNT-0055,646,762,Preventive,"Routine bearing, thermal & calibration check for MCH-0646",2027-01-03T12:00:00,,3258.04,Scheduled,High,2026-11-11T12:00:00
+56,MNT-0056,669,468,Corrective,"Routine bearing, thermal & calibration check for MCH-0669",2026-12-22T12:00:00,,377.58,Scheduled,Low,2026-12-01T12:00:00
+57,MNT-0057,839,839,Predictive,"Routine bearing, thermal & calibration check for MCH-0839",2026-12-25T12:00:00,,882.17,Overdue,Medium,2026-10-26T12:00:00
+58,MNT-0058,545,646,Corrective,"Routine bearing, thermal & calibration check for MCH-0545",2027-01-09T12:00:00,,2588.94,In Progress,High,2026-10-31T12:00:00
+59,MNT-0059,144,318,Corrective,"Routine bearing, thermal & calibration check for MCH-0144",2026-12-09T12:00:00,,2955.34,In Progress,Low,2026-10-23T12:00:00
+60,MNT-0060,106,721,Preventive,"Routine bearing, thermal & calibration check for MCH-0106",2026-12-11T12:00:00,,3295.97,In Progress,High,2026-11-05T12:00:00
+61,MNT-0061,218,146,Preventive,"Routine bearing, thermal & calibration check for MCH-0218",2026-11-27T12:00:00,2026-11-27T23:00:00,1414.7,Completed,Medium,2026-11-23T12:00:00
+62,MNT-0062,837,360,Corrective,"Routine bearing, thermal & calibration check for MCH-0837",2027-01-06T12:00:00,,2993.29,In Progress,High,2026-11-23T12:00:00
+63,MNT-0063,599,670,Preventive,"Routine bearing, thermal & calibration check for MCH-0599",2026-11-20T12:00:00,2026-11-20T22:00:00,2822.3,Completed,Medium,2026-11-18T12:00:00
+64,MNT-0064,861,82,Corrective,"Routine bearing, thermal & calibration check for MCH-0861",2026-11-16T12:00:00,,4471.84,Overdue,Medium,2026-12-07T12:00:00
+65,MNT-0065,999,333,Preventive,"Routine bearing, thermal & calibration check for MCH-0999",2026-11-29T12:00:00,,1266.61,In Progress,Low,2026-11-23T12:00:00
+66,MNT-0066,548,647,Predictive,"Routine bearing, thermal & calibration check for MCH-0548",2026-12-05T12:00:00,,3594.66,In Progress,Critical,2026-11-16T12:00:00
+67,MNT-0067,190,513,Predictive,"Routine bearing, thermal & calibration check for MCH-0190",2026-11-23T12:00:00,2026-11-23T14:00:00,2265.21,Completed,Critical,2026-11-28T12:00:00
+68,MNT-0068,56,946,Corrective,"Routine bearing, thermal & calibration check for MCH-0056",2027-01-02T12:00:00,2027-01-02T23:00:00,1117.24,Completed,Medium,2026-12-07T12:00:00
+69,MNT-0069,101,460,Corrective,"Routine bearing, thermal & calibration check for MCH-0101",2026-12-22T12:00:00,,2509.43,Scheduled,High,2026-12-02T12:00:00
+70,MNT-0070,318,461,Corrective,"Routine bearing, thermal & calibration check for MCH-0318",2026-12-19T12:00:00,,561.77,In Progress,High,2026-10-18T12:00:00
+71,MNT-0071,869,577,Preventive,"Routine bearing, thermal & calibration check for MCH-0869",2026-12-12T12:00:00,,731.35,Scheduled,Low,2026-11-01T12:00:00
+72,MNT-0072,861,637,Corrective,"Routine bearing, thermal & calibration check for MCH-0861",2026-12-19T12:00:00,,3582.24,In Progress,Critical,2026-10-24T12:00:00
+73,MNT-0073,571,936,Preventive,"Routine bearing, thermal & calibration check for MCH-0571",2026-12-12T12:00:00,2026-12-12T21:00:00,1882.02,Completed,Medium,2026-11-21T12:00:00
+74,MNT-0074,921,838,Predictive,"Routine bearing, thermal & calibration check for MCH-0921",2026-11-27T12:00:00,,2701.59,Overdue,Medium,2026-12-07T12:00:00
+75,MNT-0075,766,163,Predictive,"Routine bearing, thermal & calibration check for MCH-0766",2027-01-05T12:00:00,,4139.46,Overdue,Medium,2026-11-15T12:00:00
+76,MNT-0076,85,767,Corrective,"Routine bearing, thermal & calibration check for MCH-0085",2026-12-27T12:00:00,,1061.73,Scheduled,Low,2026-10-24T12:00:00
+77,MNT-0077,780,298,Corrective,"Routine bearing, thermal & calibration check for MCH-0780",2026-12-26T12:00:00,,963.44,Overdue,Medium,2026-11-04T12:00:00
+78,MNT-0078,833,919,Corrective,"Routine bearing, thermal & calibration check for MCH-0833",2026-12-11T12:00:00,2026-12-11T15:00:00,4376.46,Completed,Critical,2026-11-11T12:00:00
+79,MNT-0079,113,657,Preventive,"Routine bearing, thermal & calibration check for MCH-0113",2026-12-14T12:00:00,,252.42,Scheduled,Medium,2026-11-09T12:00:00
+80,MNT-0080,607,200,Preventive,"Routine bearing, thermal & calibration check for MCH-0607",2026-12-20T12:00:00,,1619.91,Scheduled,High,2026-12-12T12:00:00
+81,MNT-0081,452,345,Preventive,"Routine bearing, thermal & calibration check for MCH-0452",2026-12-09T12:00:00,,3159.8,In Progress,Medium,2026-11-12T12:00:00
+82,MNT-0082,991,180,Corrective,"Routine bearing, thermal & calibration check for MCH-0991",2027-01-05T12:00:00,2027-01-05T20:00:00,4141.34,Completed,Low,2026-11-02T12:00:00
+83,MNT-0083,186,175,Preventive,"Routine bearing, thermal & calibration check for MCH-0186",2026-12-23T12:00:00,2026-12-23T21:00:00,2474.56,Completed,High,2026-12-11T12:00:00
+84,MNT-0084,970,742,Preventive,"Routine bearing, thermal & calibration check for MCH-0970",2027-01-07T12:00:00,,1621.43,Scheduled,High,2026-12-11T12:00:00
+85,MNT-0085,554,878,Predictive,"Routine bearing, thermal & calibration check for MCH-0554",2027-01-05T12:00:00,,3302.82,Scheduled,Critical,2026-11-30T12:00:00
+86,MNT-0086,879,613,Corrective,"Routine bearing, thermal & calibration check for MCH-0879",2026-11-17T12:00:00,2026-11-17T15:00:00,3384.18,Completed,Critical,2026-10-22T12:00:00
+87,MNT-0087,533,428,Predictive,"Routine bearing, thermal & calibration check for MCH-0533",2026-11-20T12:00:00,2026-11-20T21:00:00,2305.28,Completed,Medium,2026-10-18T12:00:00
+88,MNT-0088,356,746,Preventive,"Routine bearing, thermal & calibration check for MCH-0356",2026-12-29T12:00:00,2026-12-29T16:00:00,772.63,Completed,Critical,2026-10-28T12:00:00
+89,MNT-0089,742,163,Preventive,"Routine bearing, thermal & calibration check for MCH-0742",2026-12-24T12:00:00,,1364.15,Scheduled,Critical,2026-12-08T12:00:00
+90,MNT-0090,747,808,Corrective,"Routine bearing, thermal & calibration check for MCH-0747",2026-12-14T12:00:00,2026-12-14T21:00:00,3579.37,Completed,Critical,2026-11-23T12:00:00
+91,MNT-0091,431,617,Predictive,"Routine bearing, thermal & calibration check for MCH-0431",2026-11-22T12:00:00,2026-11-22T19:00:00,3519.82,Completed,Low,2026-11-26T12:00:00
+92,MNT-0092,545,620,Predictive,"Routine bearing, thermal & calibration check for MCH-0545",2027-01-09T12:00:00,,3714.0,In Progress,Low,2026-10-30T12:00:00
+93,MNT-0093,359,378,Predictive,"Routine bearing, thermal & calibration check for MCH-0359",2026-12-11T12:00:00,,4315.68,Scheduled,Medium,2026-10-23T12:00:00
+94,MNT-0094,896,608,Corrective,"Routine bearing, thermal & calibration check for MCH-0896",2026-11-25T12:00:00,2026-11-25T15:00:00,1754.3,Completed,High,2026-11-27T12:00:00
+95,MNT-0095,656,880,Preventive,"Routine bearing, thermal & calibration check for MCH-0656",2026-12-04T12:00:00,,3646.11,In Progress,Critical,2026-10-20T12:00:00
+96,MNT-0096,60,276,Predictive,"Routine bearing, thermal & calibration check for MCH-0060",2027-01-08T12:00:00,,322.05,Overdue,Medium,2026-10-22T12:00:00
+97,MNT-0097,60,423,Preventive,"Routine bearing, thermal & calibration check for MCH-0060",2027-01-06T12:00:00,,2492.24,Scheduled,Low,2026-11-21T12:00:00
+98,MNT-0098,135,561,Corrective,"Routine bearing, thermal & calibration check for MCH-0135",2026-12-05T12:00:00,,1063.68,Scheduled,Low,2026-11-30T12:00:00
+99,MNT-0099,906,804,Predictive,"Routine bearing, thermal & calibration check for MCH-0906",2026-12-30T12:00:00,,2311.0,In Progress,Medium,2026-12-09T12:00:00
+100,MNT-0100,733,192,Corrective,"Routine bearing, thermal & calibration check for MCH-0733",2026-12-30T12:00:00,,1377.91,In Progress,High,2026-11-25T12:00:00
+101,MNT-0101,933,709,Corrective,"Routine bearing, thermal & calibration check for MCH-0933",2026-12-11T12:00:00,,1473.59,In Progress,Low,2026-11-17T12:00:00
+102,MNT-0102,790,832,Corrective,"Routine bearing, thermal & calibration check for MCH-0790",2027-01-12T12:00:00,,3490.68,Scheduled,Medium,2026-12-08T12:00:00
+103,MNT-0103,362,249,Predictive,"Routine bearing, thermal & calibration check for MCH-0362",2026-11-30T12:00:00,,204.02,Scheduled,Low,2026-10-20T12:00:00
+104,MNT-0104,841,557,Preventive,"Routine bearing, thermal & calibration check for MCH-0841",2027-01-03T12:00:00,,2673.94,In Progress,High,2026-11-07T12:00:00
+105,MNT-0105,735,816,Preventive,"Routine bearing, thermal & calibration check for MCH-0735",2026-12-14T12:00:00,2026-12-14T15:00:00,1975.2,Completed,Critical,2026-11-16T12:00:00
+106,MNT-0106,864,34,Preventive,"Routine bearing, thermal & calibration check for MCH-0864",2027-01-06T12:00:00,2027-01-06T14:00:00,2590.42,Completed,Medium,2026-11-14T12:00:00
+107,MNT-0107,43,764,Predictive,"Routine bearing, thermal & calibration check for MCH-0043",2026-11-22T12:00:00,,4016.51,In Progress,Critical,2026-10-29T12:00:00
+108,MNT-0108,979,844,Preventive,"Routine bearing, thermal & calibration check for MCH-0979",2026-12-11T12:00:00,2026-12-11T18:00:00,2986.93,Completed,Critical,2026-10-28T12:00:00
+109,MNT-0109,484,463,Predictive,"Routine bearing, thermal & calibration check for MCH-0484",2026-11-21T12:00:00,2026-11-21T15:00:00,2779.62,Completed,Critical,2026-10-26T12:00:00
+110,MNT-0110,345,59,Preventive,"Routine bearing, thermal & calibration check for MCH-0345",2026-11-16T12:00:00,,1403.0,In Progress,High,2026-11-04T12:00:00
+111,MNT-0111,189,70,Predictive,"Routine bearing, thermal & calibration check for MCH-0189",2026-12-24T12:00:00,,3343.14,In Progress,Low,2026-11-08T12:00:00
+112,MNT-0112,846,518,Corrective,"Routine bearing, thermal & calibration check for MCH-0846",2026-11-29T12:00:00,2026-11-29T14:00:00,2672.13,Completed,High,2026-11-23T12:00:00
+113,MNT-0113,7,815,Predictive,"Routine bearing, thermal & calibration check for MCH-0007",2027-01-08T12:00:00,2027-01-08T18:00:00,3942.75,Completed,High,2026-11-28T12:00:00
+114,MNT-0114,588,13,Corrective,"Routine bearing, thermal & calibration check for MCH-0588",2026-11-25T12:00:00,2026-11-25T14:00:00,2130.08,Completed,Low,2026-11-12T12:00:00
+115,MNT-0115,759,113,Corrective,"Routine bearing, thermal & calibration check for MCH-0759",2027-01-09T12:00:00,2027-01-09T16:00:00,1715.59,Completed,Critical,2026-11-13T12:00:00
+116,MNT-0116,833,45,Preventive,"Routine bearing, thermal & calibration check for MCH-0833",2026-12-12T12:00:00,2026-12-12T19:00:00,1821.79,Completed,Medium,2026-11-21T12:00:00
+117,MNT-0117,910,241,Predictive,"Routine bearing, thermal & calibration check for MCH-0910",2026-12-12T12:00:00,,3486.73,Scheduled,High,2026-10-27T12:00:00
+118,MNT-0118,849,85,Predictive,"Routine bearing, thermal & calibration check for MCH-0849",2026-11-19T12:00:00,,2084.46,Scheduled,Critical,2026-12-10T12:00:00
+119,MNT-0119,894,897,Corrective,"Routine bearing, thermal & calibration check for MCH-0894",2026-12-09T12:00:00,,2621.47,In Progress,High,2026-11-05T12:00:00
+120,MNT-0120,874,93,Corrective,"Routine bearing, thermal & calibration check for MCH-0874",2026-11-27T12:00:00,,4044.59,Scheduled,Critical,2026-11-09T12:00:00
+121,MNT-0121,398,29,Predictive,"Routine bearing, thermal & calibration check for MCH-0398",2026-12-19T12:00:00,,1597.13,In Progress,High,2026-10-16T12:00:00
+122,MNT-0122,528,139,Corrective,"Routine bearing, thermal & calibration check for MCH-0528",2026-11-16T12:00:00,,461.92,Scheduled,High,2026-11-18T12:00:00
+123,MNT-0123,415,880,Preventive,"Routine bearing, thermal & calibration check for MCH-0415",2026-12-04T12:00:00,2026-12-04T16:00:00,343.77,Completed,High,2026-11-07T12:00:00
+124,MNT-0124,84,168,Corrective,"Routine bearing, thermal & calibration check for MCH-0084",2026-12-30T12:00:00,,2082.92,Scheduled,Critical,2026-12-01T12:00:00
+125,MNT-0125,934,247,Corrective,"Routine bearing, thermal & calibration check for MCH-0934",2026-12-09T12:00:00,,2761.52,Scheduled,High,2026-12-05T12:00:00
+126,MNT-0126,76,744,Predictive,"Routine bearing, thermal & calibration check for MCH-0076",2027-01-06T12:00:00,2027-01-06T20:00:00,1373.1,Completed,Low,2026-11-18T12:00:00
+127,MNT-0127,855,609,Preventive,"Routine bearing, thermal & calibration check for MCH-0855",2026-12-20T12:00:00,,2835.36,In Progress,Critical,2026-12-06T12:00:00
+128,MNT-0128,213,779,Preventive,"Routine bearing, thermal & calibration check for MCH-0213",2026-11-28T12:00:00,,2230.92,Scheduled,Low,2026-11-07T12:00:00
+129,MNT-0129,238,311,Preventive,"Routine bearing, thermal & calibration check for MCH-0238",2026-12-25T12:00:00,,1512.96,Scheduled,Critical,2026-10-16T12:00:00
+130,MNT-0130,152,578,Corrective,"Routine bearing, thermal & calibration check for MCH-0152",2026-11-23T12:00:00,,729.62,In Progress,High,2026-11-10T12:00:00
+131,MNT-0131,440,692,Predictive,"Routine bearing, thermal & calibration check for MCH-0440",2026-11-14T12:00:00,,2523.05,Overdue,Medium,2026-11-29T12:00:00
+132,MNT-0132,299,707,Predictive,"Routine bearing, thermal & calibration check for MCH-0299",2026-12-17T12:00:00,,4221.04,Overdue,Critical,2026-11-20T12:00:00
+133,MNT-0133,870,975,Corrective,"Routine bearing, thermal & calibration check for MCH-0870",2026-12-18T12:00:00,,1986.06,Scheduled,High,2026-12-11T12:00:00
+134,MNT-0134,699,274,Predictive,"Routine bearing, thermal & calibration check for MCH-0699",2027-01-08T12:00:00,,2294.84,Scheduled,Low,2026-12-02T12:00:00
+135,MNT-0135,100,673,Predictive,"Routine bearing, thermal & calibration check for MCH-0100",2026-12-29T12:00:00,,225.27,In Progress,Low,2026-11-25T12:00:00
+136,MNT-0136,765,581,Predictive,"Routine bearing, thermal & calibration check for MCH-0765",2026-11-19T12:00:00,,640.58,In Progress,High,2026-10-30T12:00:00
+137,MNT-0137,782,408,Preventive,"Routine bearing, thermal & calibration check for MCH-0782",2026-12-25T12:00:00,,2607.42,In Progress,Medium,2026-11-27T12:00:00
+138,MNT-0138,821,489,Corrective,"Routine bearing, thermal & calibration check for MCH-0821",2027-01-04T12:00:00,,2156.45,Overdue,Low,2026-10-19T12:00:00
+139,MNT-0139,997,456,Corrective,"Routine bearing, thermal & calibration check for MCH-0997",2026-12-05T12:00:00,2026-12-05T20:00:00,3834.62,Completed,Low,2026-12-03T12:00:00
+140,MNT-0140,897,416,Predictive,"Routine bearing, thermal & calibration check for MCH-0897",2026-12-07T12:00:00,2026-12-07T22:00:00,444.24,Completed,High,2026-12-09T12:00:00
+141,MNT-0141,112,880,Predictive,"Routine bearing, thermal & calibration check for MCH-0112",2026-11-16T12:00:00,,2780.69,Overdue,Medium,2026-11-08T12:00:00
+142,MNT-0142,832,981,Preventive,"Routine bearing, thermal & calibration check for MCH-0832",2026-12-08T12:00:00,2026-12-08T16:00:00,1793.39,Completed,High,2026-12-08T12:00:00
+143,MNT-0143,899,349,Preventive,"Routine bearing, thermal & calibration check for MCH-0899",2026-12-29T12:00:00,2026-12-29T20:00:00,2997.3,Completed,Critical,2026-11-25T12:00:00
+144,MNT-0144,104,11,Predictive,"Routine bearing, thermal & calibration check for MCH-0104",2026-12-09T12:00:00,,2955.66,Scheduled,Medium,2026-11-04T12:00:00
+145,MNT-0145,259,487,Predictive,"Routine bearing, thermal & calibration check for MCH-0259",2026-12-08T12:00:00,,2831.16,Scheduled,Low,2026-11-22T12:00:00
+146,MNT-0146,403,597,Preventive,"Routine bearing, thermal & calibration check for MCH-0403",2026-11-15T12:00:00,2026-11-15T23:00:00,3532.67,Completed,High,2026-11-30T12:00:00
+147,MNT-0147,154,249,Corrective,"Routine bearing, thermal & calibration check for MCH-0154",2026-12-08T12:00:00,,2197.04,Scheduled,Medium,2026-10-26T12:00:00
+148,MNT-0148,850,473,Corrective,"Routine bearing, thermal & calibration check for MCH-0850",2027-01-06T12:00:00,,1835.83,Scheduled,Medium,2026-10-29T12:00:00
+149,MNT-0149,26,239,Corrective,"Routine bearing, thermal & calibration check for MCH-0026",2026-11-15T12:00:00,,3082.65,Scheduled,High,2026-12-07T12:00:00
+150,MNT-0150,410,470,Preventive,"Routine bearing, thermal & calibration check for MCH-0410",2026-12-29T12:00:00,,2157.15,Scheduled,Low,2026-10-27T12:00:00
+151,MNT-0151,650,415,Preventive,"Routine bearing, thermal & calibration check for MCH-0650",2026-12-10T12:00:00,2026-12-10T16:00:00,1041.53,Completed,Low,2026-11-05T12:00:00
+152,MNT-0152,831,424,Predictive,"Routine bearing, thermal & calibration check for MCH-0831",2026-11-19T12:00:00,2026-11-19T20:00:00,296.25,Completed,Critical,2026-10-21T12:00:00
+153,MNT-0153,82,523,Predictive,"Routine bearing, thermal & calibration check for MCH-0082",2027-01-04T12:00:00,2027-01-04T14:00:00,3547.9,Completed,High,2026-12-10T12:00:00
+154,MNT-0154,212,4,Corrective,"Routine bearing, thermal & calibration check for MCH-0212",2026-12-17T12:00:00,2026-12-17T15:00:00,2984.8,Completed,Low,2026-10-20T12:00:00
+155,MNT-0155,787,179,Corrective,"Routine bearing, thermal & calibration check for MCH-0787",2026-11-29T12:00:00,,2087.19,In Progress,High,2026-10-27T12:00:00
+156,MNT-0156,251,14,Preventive,"Routine bearing, thermal & calibration check for MCH-0251",2026-12-11T12:00:00,2026-12-11T18:00:00,3689.93,Completed,Critical,2026-12-08T12:00:00
+157,MNT-0157,430,181,Corrective,"Routine bearing, thermal & calibration check for MCH-0430",2026-12-29T12:00:00,2026-12-29T19:00:00,2153.86,Completed,Medium,2026-11-02T12:00:00
+158,MNT-0158,51,324,Preventive,"Routine bearing, thermal & calibration check for MCH-0051",2027-01-09T12:00:00,2027-01-09T21:00:00,1773.73,Completed,Critical,2026-10-23T12:00:00
+159,MNT-0159,171,758,Preventive,"Routine bearing, thermal & calibration check for MCH-0171",2026-12-03T12:00:00,,3967.95,Scheduled,Low,2026-11-04T12:00:00
+160,MNT-0160,284,9,Predictive,"Routine bearing, thermal & calibration check for MCH-0284",2026-11-28T12:00:00,2026-11-28T18:00:00,418.37,Completed,High,2026-12-06T12:00:00
+161,MNT-0161,541,977,Predictive,"Routine bearing, thermal & calibration check for MCH-0541",2026-12-04T12:00:00,,3332.06,Scheduled,High,2026-11-12T12:00:00
+162,MNT-0162,978,773,Corrective,"Routine bearing, thermal & calibration check for MCH-0978",2026-11-22T12:00:00,,3631.27,In Progress,Critical,2026-11-23T12:00:00
+163,MNT-0163,404,962,Preventive,"Routine bearing, thermal & calibration check for MCH-0404",2026-11-26T12:00:00,2026-11-26T21:00:00,3254.69,Completed,Medium,2026-11-08T12:00:00
+164,MNT-0164,433,816,Preventive,"Routine bearing, thermal & calibration check for MCH-0433",2027-01-03T12:00:00,2027-01-03T22:00:00,3418.63,Completed,High,2026-12-08T12:00:00
+165,MNT-0165,867,362,Corrective,"Routine bearing, thermal & calibration check for MCH-0867",2026-12-28T12:00:00,2026-12-28T19:00:00,4037.6,Completed,Low,2026-11-17T12:00:00
+166,MNT-0166,606,289,Corrective,"Routine bearing, thermal & calibration check for MCH-0606",2026-11-15T12:00:00,2026-11-15T18:00:00,4193.39,Completed,Critical,2026-11-01T12:00:00
+167,MNT-0167,751,643,Corrective,"Routine bearing, thermal & calibration check for MCH-0751",2027-01-01T12:00:00,,3745.28,Overdue,Medium,2026-10-24T12:00:00
+168,MNT-0168,714,862,Preventive,"Routine bearing, thermal & calibration check for MCH-0714",2026-11-20T12:00:00,,2228.39,In Progress,Low,2026-11-23T12:00:00
+169,MNT-0169,15,849,Preventive,"Routine bearing, thermal & calibration check for MCH-0015",2026-12-23T12:00:00,,814.36,In Progress,Low,2026-10-21T12:00:00
+170,MNT-0170,511,182,Preventive,"Routine bearing, thermal & calibration check for MCH-0511",2026-12-15T12:00:00,2026-12-15T17:00:00,3507.69,Completed,Medium,2026-12-11T12:00:00
+171,MNT-0171,875,154,Predictive,"Routine bearing, thermal & calibration check for MCH-0875",2026-12-18T12:00:00,2026-12-18T23:00:00,1492.19,Completed,Critical,2026-12-07T12:00:00
+172,MNT-0172,742,858,Corrective,"Routine bearing, thermal & calibration check for MCH-0742",2026-11-27T12:00:00,2026-11-27T17:00:00,624.13,Completed,Medium,2026-12-07T12:00:00
+173,MNT-0173,303,604,Predictive,"Routine bearing, thermal & calibration check for MCH-0303",2027-01-01T12:00:00,,2311.83,In Progress,High,2026-10-23T12:00:00
+174,MNT-0174,172,902,Corrective,"Routine bearing, thermal & calibration check for MCH-0172",2026-12-02T12:00:00,,4299.47,In Progress,Low,2026-11-05T12:00:00
+175,MNT-0175,432,331,Predictive,"Routine bearing, thermal & calibration check for MCH-0432",2026-12-10T12:00:00,2026-12-10T21:00:00,1495.67,Completed,High,2026-12-04T12:00:00
+176,MNT-0176,483,815,Predictive,"Routine bearing, thermal & calibration check for MCH-0483",2026-11-26T12:00:00,2026-11-26T21:00:00,2061.35,Completed,Critical,2026-10-18T12:00:00
+177,MNT-0177,894,798,Corrective,"Routine bearing, thermal & calibration check for MCH-0894",2026-12-06T12:00:00,,3913.9,Scheduled,Critical,2026-11-17T12:00:00
+178,MNT-0178,32,718,Corrective,"Routine bearing, thermal & calibration check for MCH-0032",2026-12-04T12:00:00,2026-12-04T23:00:00,4073.66,Completed,Critical,2026-10-24T12:00:00
+179,MNT-0179,950,757,Preventive,"Routine bearing, thermal & calibration check for MCH-0950",2026-11-30T12:00:00,,3702.98,Scheduled,Critical,2026-11-04T12:00:00
+180,MNT-0180,432,708,Predictive,"Routine bearing, thermal & calibration check for MCH-0432",2026-12-07T12:00:00,,2194.14,Scheduled,High,2026-11-29T12:00:00
+181,MNT-0181,225,661,Predictive,"Routine bearing, thermal & calibration check for MCH-0225",2026-12-03T12:00:00,2026-12-03T19:00:00,4003.62,Completed,Medium,2026-10-24T12:00:00
+182,MNT-0182,474,711,Preventive,"Routine bearing, thermal & calibration check for MCH-0474",2026-11-24T12:00:00,2026-11-24T23:00:00,3834.96,Completed,Critical,2026-12-01T12:00:00
+183,MNT-0183,179,9,Corrective,"Routine bearing, thermal & calibration check for MCH-0179",2026-12-28T12:00:00,2026-12-28T22:00:00,420.14,Completed,Critical,2026-11-05T12:00:00
+184,MNT-0184,392,916,Predictive,"Routine bearing, thermal & calibration check for MCH-0392",2027-01-01T12:00:00,,1940.9,In Progress,Low,2026-11-24T12:00:00
+185,MNT-0185,823,116,Preventive,"Routine bearing, thermal & calibration check for MCH-0823",2026-11-20T12:00:00,2026-11-20T14:00:00,2696.29,Completed,Low,2026-11-13T12:00:00
+186,MNT-0186,168,891,Predictive,"Routine bearing, thermal & calibration check for MCH-0168",2026-12-09T12:00:00,2026-12-09T14:00:00,1642.75,Completed,Critical,2026-11-28T12:00:00
+187,MNT-0187,660,956,Corrective,"Routine bearing, thermal & calibration check for MCH-0660",2027-01-11T12:00:00,,3844.55,Overdue,Medium,2026-12-01T12:00:00
+188,MNT-0188,847,943,Predictive,"Routine bearing, thermal & calibration check for MCH-0847",2026-12-15T12:00:00,,2617.77,Scheduled,Critical,2026-12-09T12:00:00
+189,MNT-0189,859,738,Corrective,"Routine bearing, thermal & calibration check for MCH-0859",2027-01-05T12:00:00,2027-01-05T15:00:00,3716.23,Completed,Low,2026-10-27T12:00:00
+190,MNT-0190,994,880,Predictive,"Routine bearing, thermal & calibration check for MCH-0994",2027-01-07T12:00:00,2027-01-07T15:00:00,1444.2,Completed,Critical,2026-11-13T12:00:00
+191,MNT-0191,977,686,Preventive,"Routine bearing, thermal & calibration check for MCH-0977",2026-12-16T12:00:00,2026-12-16T22:00:00,2353.2,Completed,Medium,2026-12-03T12:00:00
+192,MNT-0192,204,646,Predictive,"Routine bearing, thermal & calibration check for MCH-0204",2027-01-03T12:00:00,,3688.6,In Progress,Medium,2026-10-26T12:00:00
+193,MNT-0193,469,50,Predictive,"Routine bearing, thermal & calibration check for MCH-0469",2027-01-10T12:00:00,,268.86,Scheduled,Medium,2026-11-17T12:00:00
+194,MNT-0194,889,889,Corrective,"Routine bearing, thermal & calibration check for MCH-0889",2027-01-08T12:00:00,,2879.46,In Progress,Low,2026-12-03T12:00:00
+195,MNT-0195,147,571,Preventive,"Routine bearing, thermal & calibration check for MCH-0147",2026-12-12T12:00:00,2026-12-12T20:00:00,2613.96,Completed,Critical,2026-11-04T12:00:00
+196,MNT-0196,716,770,Predictive,"Routine bearing, thermal & calibration check for MCH-0716",2026-12-21T12:00:00,,570.1,In Progress,Critical,2026-10-27T12:00:00
+197,MNT-0197,367,548,Preventive,"Routine bearing, thermal & calibration check for MCH-0367",2026-12-16T12:00:00,,1584.85,Overdue,Critical,2026-11-21T12:00:00
+198,MNT-0198,761,635,Preventive,"Routine bearing, thermal & calibration check for MCH-0761",2026-12-03T12:00:00,2026-12-03T17:00:00,813.89,Completed,High,2026-10-26T12:00:00
+199,MNT-0199,400,770,Preventive,"Routine bearing, thermal & calibration check for MCH-0400",2026-11-21T12:00:00,2026-11-21T15:00:00,2461.03,Completed,Medium,2026-11-17T12:00:00
+200,MNT-0200,321,136,Preventive,"Routine bearing, thermal & calibration check for MCH-0321",2026-12-22T12:00:00,,1099.04,In Progress,Low,2026-11-04T12:00:00
+201,MNT-0201,796,558,Predictive,"Routine bearing, thermal & calibration check for MCH-0796",2026-12-18T12:00:00,2026-12-18T15:00:00,3254.85,Completed,Critical,2026-10-18T12:00:00
+202,MNT-0202,903,608,Corrective,"Routine bearing, thermal & calibration check for MCH-0903",2026-12-23T12:00:00,2026-12-23T22:00:00,1129.03,Completed,Critical,2026-12-01T12:00:00
+203,MNT-0203,633,243,Corrective,"Routine bearing, thermal & calibration check for MCH-0633",2026-12-07T12:00:00,,3393.18,Scheduled,High,2026-11-13T12:00:00
+204,MNT-0204,25,687,Predictive,"Routine bearing, thermal & calibration check for MCH-0025",2026-12-09T12:00:00,2026-12-09T15:00:00,2169.96,Completed,Low,2026-11-05T12:00:00
+205,MNT-0205,968,238,Predictive,"Routine bearing, thermal & calibration check for MCH-0968",2027-01-06T12:00:00,2027-01-06T18:00:00,3850.9,Completed,Low,2026-10-25T12:00:00
+206,MNT-0206,207,791,Predictive,"Routine bearing, thermal & calibration check for MCH-0207",2026-12-06T12:00:00,,4458.25,In Progress,Low,2026-11-07T12:00:00
+207,MNT-0207,913,534,Corrective,"Routine bearing, thermal & calibration check for MCH-0913",2026-11-16T12:00:00,,2471.03,Scheduled,Low,2026-12-11T12:00:00
+208,MNT-0208,66,724,Predictive,"Routine bearing, thermal & calibration check for MCH-0066",2027-01-08T12:00:00,,2087.47,In Progress,Critical,2026-11-25T12:00:00
+209,MNT-0209,419,323,Preventive,"Routine bearing, thermal & calibration check for MCH-0419",2026-11-30T12:00:00,,2637.3,In Progress,Low,2026-12-01T12:00:00
+210,MNT-0210,145,276,Corrective,"Routine bearing, thermal & calibration check for MCH-0145",2026-12-31T12:00:00,,2302.03,Scheduled,Low,2026-11-09T12:00:00
+211,MNT-0211,567,498,Corrective,"Routine bearing, thermal & calibration check for MCH-0567",2027-01-03T12:00:00,2027-01-03T21:00:00,936.79,Completed,Critical,2026-12-03T12:00:00
+212,MNT-0212,79,421,Preventive,"Routine bearing, thermal & calibration check for MCH-0079",2026-12-07T12:00:00,2026-12-07T21:00:00,432.92,Completed,Medium,2026-11-14T12:00:00
+213,MNT-0213,796,734,Preventive,"Routine bearing, thermal & calibration check for MCH-0796",2026-12-14T12:00:00,2026-12-14T20:00:00,2618.15,Completed,High,2026-11-10T12:00:00
+214,MNT-0214,676,57,Predictive,"Routine bearing, thermal & calibration check for MCH-0676",2026-12-25T12:00:00,,3442.88,Scheduled,Low,2026-11-29T12:00:00
+215,MNT-0215,390,413,Predictive,"Routine bearing, thermal & calibration check for MCH-0390",2026-12-21T12:00:00,,4261.83,In Progress,Critical,2026-11-10T12:00:00
+216,MNT-0216,652,47,Corrective,"Routine bearing, thermal & calibration check for MCH-0652",2026-11-27T12:00:00,2026-11-27T18:00:00,1740.7,Completed,High,2026-12-03T12:00:00
+217,MNT-0217,107,145,Corrective,"Routine bearing, thermal & calibration check for MCH-0107",2027-01-10T12:00:00,,4333.51,Scheduled,High,2026-11-24T12:00:00
+218,MNT-0218,312,490,Predictive,"Routine bearing, thermal & calibration check for MCH-0312",2027-01-09T12:00:00,2027-01-09T19:00:00,4417.47,Completed,High,2026-12-11T12:00:00
+219,MNT-0219,155,836,Predictive,"Routine bearing, thermal & calibration check for MCH-0155",2027-01-08T12:00:00,2027-01-08T16:00:00,2770.04,Completed,Low,2026-10-28T12:00:00
+220,MNT-0220,799,61,Preventive,"Routine bearing, thermal & calibration check for MCH-0799",2026-12-03T12:00:00,2026-12-03T23:00:00,2897.16,Completed,High,2026-11-23T12:00:00
+221,MNT-0221,196,148,Corrective,"Routine bearing, thermal & calibration check for MCH-0196",2026-12-31T12:00:00,,1259.16,Scheduled,High,2026-12-07T12:00:00
+222,MNT-0222,107,742,Corrective,"Routine bearing, thermal & calibration check for MCH-0107",2026-11-24T12:00:00,2026-11-24T17:00:00,2371.79,Completed,Medium,2026-11-16T12:00:00
+223,MNT-0223,196,235,Corrective,"Routine bearing, thermal & calibration check for MCH-0196",2026-11-25T12:00:00,2026-11-25T14:00:00,648.18,Completed,Critical,2026-11-05T12:00:00
+224,MNT-0224,332,668,Predictive,"Routine bearing, thermal & calibration check for MCH-0332",2026-12-01T12:00:00,2026-12-01T18:00:00,3079.89,Completed,High,2026-11-02T12:00:00
+225,MNT-0225,382,484,Predictive,"Routine bearing, thermal & calibration check for MCH-0382",2027-01-03T12:00:00,,420.0,Scheduled,Medium,2026-10-25T12:00:00
+226,MNT-0226,894,943,Corrective,"Routine bearing, thermal & calibration check for MCH-0894",2026-11-30T12:00:00,,363.78,Scheduled,Critical,2026-12-07T12:00:00
+227,MNT-0227,563,207,Preventive,"Routine bearing, thermal & calibration check for MCH-0563",2026-11-27T12:00:00,,2163.76,Scheduled,Low,2026-12-04T12:00:00
+228,MNT-0228,803,669,Predictive,"Routine bearing, thermal & calibration check for MCH-0803",2026-12-31T12:00:00,2026-12-31T23:00:00,4404.41,Completed,High,2026-11-08T12:00:00
+229,MNT-0229,566,464,Preventive,"Routine bearing, thermal & calibration check for MCH-0566",2026-12-08T12:00:00,,3719.92,Scheduled,High,2026-12-11T12:00:00
+230,MNT-0230,700,222,Predictive,"Routine bearing, thermal & calibration check for MCH-0700",2027-01-08T12:00:00,,482.44,In Progress,Critical,2026-12-03T12:00:00
+231,MNT-0231,289,328,Preventive,"Routine bearing, thermal & calibration check for MCH-0289",2026-12-31T12:00:00,,1487.97,In Progress,High,2026-11-24T12:00:00
+232,MNT-0232,525,594,Predictive,"Routine bearing, thermal & calibration check for MCH-0525",2027-01-02T12:00:00,2027-01-02T21:00:00,4231.15,Completed,High,2026-12-07T12:00:00
+233,MNT-0233,95,450,Corrective,"Routine bearing, thermal & calibration check for MCH-0095",2026-11-23T12:00:00,2026-11-23T18:00:00,603.95,Completed,Critical,2026-11-09T12:00:00
+234,MNT-0234,965,371,Predictive,"Routine bearing, thermal & calibration check for MCH-0965",2027-01-03T12:00:00,2027-01-03T20:00:00,3551.95,Completed,Critical,2026-11-28T12:00:00
+235,MNT-0235,218,997,Corrective,"Routine bearing, thermal & calibration check for MCH-0218",2026-12-24T12:00:00,,2970.16,Scheduled,Low,2026-11-20T12:00:00
+236,MNT-0236,860,509,Preventive,"Routine bearing, thermal & calibration check for MCH-0860",2026-12-02T12:00:00,2026-12-02T20:00:00,3428.64,Completed,High,2026-10-30T12:00:00
+237,MNT-0237,235,240,Preventive,"Routine bearing, thermal & calibration check for MCH-0235",2027-01-02T12:00:00,,3096.7,Scheduled,Medium,2026-11-07T12:00:00
+238,MNT-0238,306,275,Predictive,"Routine bearing, thermal & calibration check for MCH-0306",2026-12-09T12:00:00,,2062.56,Scheduled,Low,2026-11-17T12:00:00
+239,MNT-0239,297,774,Corrective,"Routine bearing, thermal & calibration check for MCH-0297",2026-12-16T12:00:00,2026-12-16T14:00:00,2344.43,Completed,Critical,2026-11-10T12:00:00
+240,MNT-0240,185,479,Predictive,"Routine bearing, thermal & calibration check for MCH-0185",2026-12-22T12:00:00,,3119.19,In Progress,Low,2026-10-16T12:00:00
+241,MNT-0241,502,430,Predictive,"Routine bearing, thermal & calibration check for MCH-0502",2026-12-16T12:00:00,2026-12-16T17:00:00,1533.55,Completed,Medium,2026-11-25T12:00:00
+242,MNT-0242,749,746,Corrective,"Routine bearing, thermal & calibration check for MCH-0749",2027-01-10T12:00:00,2027-01-10T15:00:00,3512.89,Completed,Low,2026-11-18T12:00:00
+243,MNT-0243,656,736,Preventive,"Routine bearing, thermal & calibration check for MCH-0656",2027-01-06T12:00:00,,1303.83,In Progress,High,2026-11-16T12:00:00
+244,MNT-0244,507,906,Corrective,"Routine bearing, thermal & calibration check for MCH-0507",2026-11-16T12:00:00,2026-11-16T16:00:00,3097.69,Completed,Low,2026-10-21T12:00:00
+245,MNT-0245,250,623,Preventive,"Routine bearing, thermal & calibration check for MCH-0250",2026-12-06T12:00:00,,1408.3,Overdue,Critical,2026-10-31T12:00:00
+246,MNT-0246,645,604,Preventive,"Routine bearing, thermal & calibration check for MCH-0645",2027-01-03T12:00:00,2027-01-03T22:00:00,570.07,Completed,Medium,2026-11-23T12:00:00
+247,MNT-0247,959,478,Predictive,"Routine bearing, thermal & calibration check for MCH-0959",2027-01-06T12:00:00,,4340.24,Scheduled,Medium,2026-12-10T12:00:00
+248,MNT-0248,809,877,Predictive,"Routine bearing, thermal & calibration check for MCH-0809",2026-12-01T12:00:00,2026-12-01T17:00:00,699.1,Completed,Medium,2026-11-09T12:00:00
+249,MNT-0249,237,755,Predictive,"Routine bearing, thermal & calibration check for MCH-0237",2027-01-01T12:00:00,,3924.68,Scheduled,Critical,2026-12-04T12:00:00
+250,MNT-0250,868,241,Predictive,"Routine bearing, thermal & calibration check for MCH-0868",2026-12-24T12:00:00,,486.31,Scheduled,High,2026-12-04T12:00:00
+251,MNT-0251,494,712,Preventive,"Routine bearing, thermal & calibration check for MCH-0494",2026-11-25T12:00:00,2026-11-25T15:00:00,1033.92,Completed,Medium,2026-10-25T12:00:00
+252,MNT-0252,170,279,Preventive,"Routine bearing, thermal & calibration check for MCH-0170",2026-12-02T12:00:00,2026-12-02T16:00:00,2282.21,Completed,Medium,2026-10-19T12:00:00
+253,MNT-0253,567,261,Preventive,"Routine bearing, thermal & calibration check for MCH-0567",2026-12-12T12:00:00,2026-12-12T15:00:00,261.65,Completed,Medium,2026-11-18T12:00:00
+254,MNT-0254,365,351,Predictive,"Routine bearing, thermal & calibration check for MCH-0365",2026-11-20T12:00:00,,296.69,Scheduled,Critical,2026-12-05T12:00:00
+255,MNT-0255,103,978,Predictive,"Routine bearing, thermal & calibration check for MCH-0103",2026-12-03T12:00:00,,3423.73,In Progress,Low,2026-12-11T12:00:00
+256,MNT-0256,67,183,Predictive,"Routine bearing, thermal & calibration check for MCH-0067",2026-12-24T12:00:00,,2860.74,In Progress,Low,2026-10-23T12:00:00
+257,MNT-0257,882,277,Preventive,"Routine bearing, thermal & calibration check for MCH-0882",2026-11-25T12:00:00,,3611.24,Scheduled,Critical,2026-11-04T12:00:00
+258,MNT-0258,865,508,Preventive,"Routine bearing, thermal & calibration check for MCH-0865",2027-01-11T12:00:00,,3672.93,Scheduled,Low,2026-10-27T12:00:00
+259,MNT-0259,124,745,Preventive,"Routine bearing, thermal & calibration check for MCH-0124",2027-01-09T12:00:00,2027-01-09T16:00:00,1097.24,Completed,Critical,2026-10-26T12:00:00
+260,MNT-0260,731,166,Preventive,"Routine bearing, thermal & calibration check for MCH-0731",2026-12-12T12:00:00,,852.62,Scheduled,Critical,2026-10-19T12:00:00
+261,MNT-0261,943,778,Preventive,"Routine bearing, thermal & calibration check for MCH-0943",2026-12-11T12:00:00,2026-12-11T18:00:00,3306.84,Completed,Critical,2026-10-21T12:00:00
+262,MNT-0262,92,531,Preventive,"Routine bearing, thermal & calibration check for MCH-0092",2026-12-27T12:00:00,2026-12-27T14:00:00,4069.63,Completed,Critical,2026-11-13T12:00:00
+263,MNT-0263,681,189,Corrective,"Routine bearing, thermal & calibration check for MCH-0681",2026-12-15T12:00:00,,1027.67,Overdue,Critical,2026-12-07T12:00:00
+264,MNT-0264,608,79,Corrective,"Routine bearing, thermal & calibration check for MCH-0608",2026-11-23T12:00:00,2026-11-23T23:00:00,710.74,Completed,Medium,2026-11-02T12:00:00
+265,MNT-0265,201,590,Corrective,"Routine bearing, thermal & calibration check for MCH-0201",2027-01-01T12:00:00,,1245.98,In Progress,High,2026-11-30T12:00:00
+266,MNT-0266,223,632,Corrective,"Routine bearing, thermal & calibration check for MCH-0223",2026-12-24T12:00:00,,1902.67,Overdue,High,2026-12-10T12:00:00
+267,MNT-0267,836,661,Preventive,"Routine bearing, thermal & calibration check for MCH-0836",2026-12-22T12:00:00,2026-12-22T15:00:00,2763.03,Completed,High,2026-11-26T12:00:00
+268,MNT-0268,788,867,Predictive,"Routine bearing, thermal & calibration check for MCH-0788",2026-12-15T12:00:00,,3361.55,Scheduled,High,2026-11-22T12:00:00
+269,MNT-0269,319,416,Preventive,"Routine bearing, thermal & calibration check for MCH-0319",2026-12-31T12:00:00,2026-12-31T19:00:00,3349.58,Completed,Medium,2026-11-26T12:00:00
+270,MNT-0270,61,789,Corrective,"Routine bearing, thermal & calibration check for MCH-0061",2026-12-11T12:00:00,,591.32,In Progress,Critical,2026-10-20T12:00:00
+271,MNT-0271,726,275,Preventive,"Routine bearing, thermal & calibration check for MCH-0726",2026-12-20T12:00:00,,1592.34,In Progress,Low,2026-11-25T12:00:00
+272,MNT-0272,77,975,Predictive,"Routine bearing, thermal & calibration check for MCH-0077",2027-01-08T12:00:00,2027-01-08T22:00:00,1369.63,Completed,High,2026-11-25T12:00:00
+273,MNT-0273,825,102,Corrective,"Routine bearing, thermal & calibration check for MCH-0825",2026-12-02T12:00:00,,1327.62,Scheduled,High,2026-11-09T12:00:00
+274,MNT-0274,433,843,Predictive,"Routine bearing, thermal & calibration check for MCH-0433",2026-12-12T12:00:00,2026-12-12T20:00:00,196.91,Completed,Medium,2026-11-27T12:00:00
+275,MNT-0275,566,20,Preventive,"Routine bearing, thermal & calibration check for MCH-0566",2026-11-27T12:00:00,,246.39,Scheduled,Medium,2026-11-29T12:00:00
+276,MNT-0276,620,564,Predictive,"Routine bearing, thermal & calibration check for MCH-0620",2026-11-26T12:00:00,,4066.43,Scheduled,High,2026-11-11T12:00:00
+277,MNT-0277,574,58,Predictive,"Routine bearing, thermal & calibration check for MCH-0574",2026-11-26T12:00:00,,4409.83,In Progress,Critical,2026-10-29T12:00:00
+278,MNT-0278,547,681,Corrective,"Routine bearing, thermal & calibration check for MCH-0547",2026-11-23T12:00:00,,2414.49,Scheduled,Medium,2026-11-13T12:00:00
+279,MNT-0279,960,96,Preventive,"Routine bearing, thermal & calibration check for MCH-0960",2026-12-09T12:00:00,2026-12-09T14:00:00,2172.07,Completed,High,2026-11-18T12:00:00
+280,MNT-0280,702,281,Corrective,"Routine bearing, thermal & calibration check for MCH-0702",2026-11-17T12:00:00,,2680.97,Scheduled,Medium,2026-12-04T12:00:00
+281,MNT-0281,979,895,Predictive,"Routine bearing, thermal & calibration check for MCH-0979",2026-11-23T12:00:00,2026-11-23T21:00:00,595.53,Completed,Medium,2026-10-28T12:00:00
+282,MNT-0282,401,998,Predictive,"Routine bearing, thermal & calibration check for MCH-0401",2026-11-14T12:00:00,,1510.3,In Progress,Critical,2026-10-16T12:00:00
+283,MNT-0283,670,772,Corrective,"Routine bearing, thermal & calibration check for MCH-0670",2026-12-01T12:00:00,2026-12-01T22:00:00,2242.3,Completed,High,2026-10-25T12:00:00
+284,MNT-0284,922,670,Corrective,"Routine bearing, thermal & calibration check for MCH-0922",2026-11-17T12:00:00,,3129.74,Scheduled,Critical,2026-10-22T12:00:00
+285,MNT-0285,250,898,Corrective,"Routine bearing, thermal & calibration check for MCH-0250",2026-12-27T12:00:00,,2629.72,Overdue,High,2026-10-27T12:00:00
+286,MNT-0286,864,298,Corrective,"Routine bearing, thermal & calibration check for MCH-0864",2026-12-15T12:00:00,,3961.43,Scheduled,High,2026-11-26T12:00:00
+287,MNT-0287,498,54,Corrective,"Routine bearing, thermal & calibration check for MCH-0498",2027-01-02T12:00:00,2027-01-02T23:00:00,1592.9,Completed,Critical,2026-10-24T12:00:00
+288,MNT-0288,739,285,Predictive,"Routine bearing, thermal & calibration check for MCH-0739",2026-12-03T12:00:00,,4298.26,In Progress,Critical,2026-11-04T12:00:00
+289,MNT-0289,37,230,Preventive,"Routine bearing, thermal & calibration check for MCH-0037",2026-12-05T12:00:00,2026-12-05T19:00:00,1363.92,Completed,Critical,2026-10-23T12:00:00
+290,MNT-0290,109,276,Corrective,"Routine bearing, thermal & calibration check for MCH-0109",2026-11-28T12:00:00,,3768.12,Scheduled,High,2026-10-21T12:00:00
+291,MNT-0291,657,106,Preventive,"Routine bearing, thermal & calibration check for MCH-0657",2026-12-25T12:00:00,2026-12-25T19:00:00,1145.07,Completed,Critical,2026-11-23T12:00:00
+292,MNT-0292,216,579,Preventive,"Routine bearing, thermal & calibration check for MCH-0216",2026-12-20T12:00:00,2026-12-20T15:00:00,2209.45,Completed,Medium,2026-12-06T12:00:00
+293,MNT-0293,266,256,Predictive,"Routine bearing, thermal & calibration check for MCH-0266",2026-11-16T12:00:00,,2575.42,Scheduled,High,2026-10-24T12:00:00
+294,MNT-0294,350,216,Corrective,"Routine bearing, thermal & calibration check for MCH-0350",2026-12-02T12:00:00,,3734.91,Scheduled,Low,2026-10-20T12:00:00
+295,MNT-0295,305,266,Corrective,"Routine bearing, thermal & calibration check for MCH-0305",2027-01-01T12:00:00,,1336.63,In Progress,High,2026-10-18T12:00:00
+296,MNT-0296,592,293,Predictive,"Routine bearing, thermal & calibration check for MCH-0592",2026-11-25T12:00:00,2026-11-25T17:00:00,891.96,Completed,Medium,2026-11-08T12:00:00
+297,MNT-0297,688,271,Predictive,"Routine bearing, thermal & calibration check for MCH-0688",2026-12-17T12:00:00,2026-12-17T21:00:00,1220.58,Completed,Critical,2026-10-22T12:00:00
+298,MNT-0298,713,171,Preventive,"Routine bearing, thermal & calibration check for MCH-0713",2026-11-22T12:00:00,2026-11-22T17:00:00,811.19,Completed,Low,2026-12-10T12:00:00
+299,MNT-0299,947,678,Corrective,"Routine bearing, thermal & calibration check for MCH-0947",2026-12-27T12:00:00,,3619.55,Scheduled,Critical,2026-11-22T12:00:00
+300,MNT-0300,749,491,Predictive,"Routine bearing, thermal & calibration check for MCH-0749",2026-11-28T12:00:00,,787.64,Overdue,Critical,2026-10-26T12:00:00
+301,MNT-0301,430,781,Preventive,"Routine bearing, thermal & calibration check for MCH-0430",2027-01-02T12:00:00,,1607.83,Overdue,Critical,2026-12-06T12:00:00
+302,MNT-0302,10,987,Predictive,"Routine bearing, thermal & calibration check for MCH-0010",2026-12-23T12:00:00,2026-12-23T18:00:00,2525.05,Completed,Critical,2026-12-02T12:00:00
+303,MNT-0303,223,15,Predictive,"Routine bearing, thermal & calibration check for MCH-0223",2026-12-12T12:00:00,,1880.39,Scheduled,Critical,2026-11-13T12:00:00
+304,MNT-0304,98,881,Preventive,"Routine bearing, thermal & calibration check for MCH-0098",2026-12-08T12:00:00,,335.64,Scheduled,High,2026-11-01T12:00:00
+305,MNT-0305,24,790,Corrective,"Routine bearing, thermal & calibration check for MCH-0024",2026-11-28T12:00:00,,3045.93,Scheduled,Critical,2026-10-28T12:00:00
+306,MNT-0306,986,930,Preventive,"Routine bearing, thermal & calibration check for MCH-0986",2026-12-27T12:00:00,,1125.64,Overdue,Critical,2026-10-27T12:00:00
+307,MNT-0307,103,382,Predictive,"Routine bearing, thermal & calibration check for MCH-0103",2026-12-12T12:00:00,,2361.2,Scheduled,Low,2026-11-23T12:00:00
+308,MNT-0308,499,954,Predictive,"Routine bearing, thermal & calibration check for MCH-0499",2027-01-10T12:00:00,,1531.9,In Progress,Critical,2026-11-07T12:00:00
+309,MNT-0309,970,942,Preventive,"Routine bearing, thermal & calibration check for MCH-0970",2026-11-21T12:00:00,2026-11-21T21:00:00,1329.47,Completed,High,2026-11-19T12:00:00
+310,MNT-0310,907,925,Predictive,"Routine bearing, thermal & calibration check for MCH-0907",2026-12-04T12:00:00,2026-12-04T18:00:00,2250.24,Completed,Low,2026-11-13T12:00:00
+311,MNT-0311,396,924,Corrective,"Routine bearing, thermal & calibration check for MCH-0396",2026-12-06T12:00:00,,1619.89,In Progress,High,2026-11-28T12:00:00
+312,MNT-0312,556,661,Corrective,"Routine bearing, thermal & calibration check for MCH-0556",2026-11-22T12:00:00,2026-11-22T22:00:00,676.3,Completed,Low,2026-11-04T12:00:00
+313,MNT-0313,210,751,Preventive,"Routine bearing, thermal & calibration check for MCH-0210",2027-01-09T12:00:00,,3537.92,Scheduled,High,2026-11-14T12:00:00
+314,MNT-0314,347,614,Corrective,"Routine bearing, thermal & calibration check for MCH-0347",2026-12-05T12:00:00,,2208.39,Overdue,Critical,2026-11-14T12:00:00
+315,MNT-0315,674,190,Preventive,"Routine bearing, thermal & calibration check for MCH-0674",2026-12-17T12:00:00,2026-12-17T21:00:00,414.0,Completed,Medium,2026-10-29T12:00:00
+316,MNT-0316,195,820,Preventive,"Routine bearing, thermal & calibration check for MCH-0195",2026-11-29T12:00:00,,3985.81,In Progress,Critical,2026-12-10T12:00:00
+317,MNT-0317,225,44,Preventive,"Routine bearing, thermal & calibration check for MCH-0225",2026-11-22T12:00:00,,958.4,In Progress,High,2026-12-06T12:00:00
+318,MNT-0318,638,224,Predictive,"Routine bearing, thermal & calibration check for MCH-0638",2026-12-16T12:00:00,,3011.68,Scheduled,Low,2026-11-20T12:00:00
+319,MNT-0319,593,893,Predictive,"Routine bearing, thermal & calibration check for MCH-0593",2026-11-25T12:00:00,,2480.36,Scheduled,Critical,2026-11-13T12:00:00
+320,MNT-0320,140,320,Corrective,"Routine bearing, thermal & calibration check for MCH-0140",2027-01-09T12:00:00,,657.3,In Progress,Low,2026-10-27T12:00:00
+321,MNT-0321,649,302,Preventive,"Routine bearing, thermal & calibration check for MCH-0649",2026-12-03T12:00:00,2026-12-03T14:00:00,1105.26,Completed,High,2026-12-11T12:00:00
+322,MNT-0322,587,970,Corrective,"Routine bearing, thermal & calibration check for MCH-0587",2026-11-21T12:00:00,,614.67,Scheduled,Low,2026-11-11T12:00:00
+323,MNT-0323,826,310,Corrective,"Routine bearing, thermal & calibration check for MCH-0826",2026-11-21T12:00:00,,2806.79,Overdue,Critical,2026-11-22T12:00:00
+324,MNT-0324,353,239,Corrective,"Routine bearing, thermal & calibration check for MCH-0353",2027-01-06T12:00:00,,3236.62,Scheduled,Low,2026-10-31T12:00:00
+325,MNT-0325,60,249,Predictive,"Routine bearing, thermal & calibration check for MCH-0060",2027-01-06T12:00:00,2027-01-06T22:00:00,1468.34,Completed,Low,2026-11-19T12:00:00
+326,MNT-0326,950,673,Preventive,"Routine bearing, thermal & calibration check for MCH-0950",2026-11-18T12:00:00,,1490.04,Overdue,Medium,2026-11-01T12:00:00
+327,MNT-0327,482,352,Preventive,"Routine bearing, thermal & calibration check for MCH-0482",2026-12-25T12:00:00,2026-12-25T15:00:00,2743.68,Completed,Critical,2026-11-25T12:00:00
+328,MNT-0328,957,479,Preventive,"Routine bearing, thermal & calibration check for MCH-0957",2026-12-08T12:00:00,2026-12-08T14:00:00,942.11,Completed,Low,2026-10-16T12:00:00
+329,MNT-0329,948,797,Corrective,"Routine bearing, thermal & calibration check for MCH-0948",2026-12-09T12:00:00,2026-12-09T23:00:00,3152.39,Completed,High,2026-12-03T12:00:00
+330,MNT-0330,110,528,Predictive,"Routine bearing, thermal & calibration check for MCH-0110",2026-12-03T12:00:00,,550.08,In Progress,Medium,2026-10-29T12:00:00
+331,MNT-0331,602,879,Preventive,"Routine bearing, thermal & calibration check for MCH-0602",2027-01-12T12:00:00,2027-01-12T22:00:00,883.92,Completed,Medium,2026-11-21T12:00:00
+332,MNT-0332,486,269,Corrective,"Routine bearing, thermal & calibration check for MCH-0486",2026-11-29T12:00:00,2026-11-29T19:00:00,2637.91,Completed,Critical,2026-11-20T12:00:00
+333,MNT-0333,230,563,Predictive,"Routine bearing, thermal & calibration check for MCH-0230",2026-12-29T12:00:00,2026-12-29T20:00:00,2871.53,Completed,Critical,2026-12-08T12:00:00
+334,MNT-0334,684,426,Corrective,"Routine bearing, thermal & calibration check for MCH-0684",2026-11-19T12:00:00,2026-11-19T15:00:00,2920.54,Completed,High,2026-10-31T12:00:00
+335,MNT-0335,674,313,Corrective,"Routine bearing, thermal & calibration check for MCH-0674",2026-12-10T12:00:00,,3627.33,Scheduled,Low,2026-11-23T12:00:00
+336,MNT-0336,510,450,Corrective,"Routine bearing, thermal & calibration check for MCH-0510",2026-12-01T12:00:00,,4299.56,Scheduled,Critical,2026-12-06T12:00:00
+337,MNT-0337,945,114,Preventive,"Routine bearing, thermal & calibration check for MCH-0945",2026-11-19T12:00:00,,4267.07,Scheduled,High,2026-10-22T12:00:00
+338,MNT-0338,776,493,Predictive,"Routine bearing, thermal & calibration check for MCH-0776",2026-11-20T12:00:00,2026-11-20T19:00:00,330.99,Completed,Medium,2026-11-13T12:00:00
+339,MNT-0339,78,589,Predictive,"Routine bearing, thermal & calibration check for MCH-0078",2027-01-04T12:00:00,2027-01-04T23:00:00,1770.67,Completed,High,2026-11-16T12:00:00
+340,MNT-0340,509,620,Predictive,"Routine bearing, thermal & calibration check for MCH-0509",2026-11-27T12:00:00,2026-11-27T17:00:00,3647.12,Completed,Medium,2026-11-12T12:00:00
+341,MNT-0341,754,216,Preventive,"Routine bearing, thermal & calibration check for MCH-0754",2026-12-08T12:00:00,,1712.06,Scheduled,Medium,2026-11-11T12:00:00
+342,MNT-0342,919,748,Preventive,"Routine bearing, thermal & calibration check for MCH-0919",2026-12-22T12:00:00,,3198.77,In Progress,Low,2026-11-02T12:00:00
+343,MNT-0343,673,378,Preventive,"Routine bearing, thermal & calibration check for MCH-0673",2026-12-09T12:00:00,2026-12-09T19:00:00,2992.69,Completed,Medium,2026-10-16T12:00:00
+344,MNT-0344,681,408,Preventive,"Routine bearing, thermal & calibration check for MCH-0681",2026-12-18T12:00:00,2026-12-18T20:00:00,1254.81,Completed,High,2026-10-23T12:00:00
+345,MNT-0345,202,56,Preventive,"Routine bearing, thermal & calibration check for MCH-0202",2026-12-24T12:00:00,2026-12-24T23:00:00,442.37,Completed,Medium,2026-11-22T12:00:00
+346,MNT-0346,903,52,Preventive,"Routine bearing, thermal & calibration check for MCH-0903",2026-12-20T12:00:00,,4148.96,Scheduled,Critical,2026-11-13T12:00:00
+347,MNT-0347,565,723,Preventive,"Routine bearing, thermal & calibration check for MCH-0565",2027-01-02T12:00:00,,3295.97,Overdue,Medium,2026-10-27T12:00:00
+348,MNT-0348,526,717,Preventive,"Routine bearing, thermal & calibration check for MCH-0526",2026-12-05T12:00:00,2026-12-05T17:00:00,1263.91,Completed,Medium,2026-12-13T12:00:00
+349,MNT-0349,814,952,Corrective,"Routine bearing, thermal & calibration check for MCH-0814",2027-01-05T12:00:00,2027-01-05T16:00:00,3428.0,Completed,Low,2026-11-14T12:00:00
+350,MNT-0350,509,438,Corrective,"Routine bearing, thermal & calibration check for MCH-0509",2026-12-02T12:00:00,2026-12-02T19:00:00,382.93,Completed,Low,2026-10-16T12:00:00
+351,MNT-0351,57,583,Predictive,"Routine bearing, thermal & calibration check for MCH-0057",2026-11-30T12:00:00,,510.59,In Progress,Medium,2026-11-16T12:00:00
+352,MNT-0352,175,215,Corrective,"Routine bearing, thermal & calibration check for MCH-0175",2026-12-11T12:00:00,,647.98,In Progress,Critical,2026-11-03T12:00:00
+353,MNT-0353,86,802,Preventive,"Routine bearing, thermal & calibration check for MCH-0086",2026-11-15T12:00:00,,615.7,In Progress,Critical,2026-11-07T12:00:00
+354,MNT-0354,553,287,Preventive,"Routine bearing, thermal & calibration check for MCH-0553",2026-12-14T12:00:00,2026-12-14T15:00:00,3625.64,Completed,Low,2026-12-13T12:00:00
+355,MNT-0355,533,648,Predictive,"Routine bearing, thermal & calibration check for MCH-0533",2026-11-14T12:00:00,,2525.34,Overdue,Low,2026-11-25T12:00:00
+356,MNT-0356,483,683,Preventive,"Routine bearing, thermal & calibration check for MCH-0483",2026-12-22T12:00:00,,330.53,Scheduled,Low,2026-10-28T12:00:00
+357,MNT-0357,36,651,Predictive,"Routine bearing, thermal & calibration check for MCH-0036",2026-12-04T12:00:00,,3154.48,Overdue,High,2026-11-11T12:00:00
+358,MNT-0358,667,376,Corrective,"Routine bearing, thermal & calibration check for MCH-0667",2026-11-30T12:00:00,2026-11-30T20:00:00,3131.1,Completed,Critical,2026-12-01T12:00:00
+359,MNT-0359,1000,28,Preventive,"Routine bearing, thermal & calibration check for MCH-1000",2026-12-19T12:00:00,,2012.11,Scheduled,High,2026-11-11T12:00:00
+360,MNT-0360,937,240,Predictive,"Routine bearing, thermal & calibration check for MCH-0937",2027-01-04T12:00:00,,1118.16,In Progress,Low,2026-11-13T12:00:00
+361,MNT-0361,261,565,Preventive,"Routine bearing, thermal & calibration check for MCH-0261",2026-12-17T12:00:00,,1932.59,Overdue,Low,2026-12-05T12:00:00
+362,MNT-0362,152,511,Corrective,"Routine bearing, thermal & calibration check for MCH-0152",2026-12-25T12:00:00,,2818.3,In Progress,Critical,2026-12-12T12:00:00
+363,MNT-0363,261,751,Preventive,"Routine bearing, thermal & calibration check for MCH-0261",2027-01-03T12:00:00,,1057.51,Overdue,High,2026-10-18T12:00:00
+364,MNT-0364,164,209,Corrective,"Routine bearing, thermal & calibration check for MCH-0164",2027-01-05T12:00:00,,4028.1,In Progress,Low,2026-11-26T12:00:00
+365,MNT-0365,205,407,Predictive,"Routine bearing, thermal & calibration check for MCH-0205",2026-12-01T12:00:00,,3381.9,In Progress,High,2026-11-26T12:00:00
+366,MNT-0366,266,38,Predictive,"Routine bearing, thermal & calibration check for MCH-0266",2026-12-22T12:00:00,,2124.82,Scheduled,Low,2026-11-11T12:00:00
+367,MNT-0367,777,625,Corrective,"Routine bearing, thermal & calibration check for MCH-0777",2026-12-29T12:00:00,2026-12-29T21:00:00,1583.95,Completed,Critical,2026-11-09T12:00:00
+368,MNT-0368,637,572,Corrective,"Routine bearing, thermal & calibration check for MCH-0637",2026-12-15T12:00:00,,758.74,Scheduled,High,2026-11-18T12:00:00
+369,MNT-0369,882,717,Preventive,"Routine bearing, thermal & calibration check for MCH-0882",2026-12-29T12:00:00,,4161.55,Scheduled,Medium,2026-11-30T12:00:00
+370,MNT-0370,721,70,Preventive,"Routine bearing, thermal & calibration check for MCH-0721",2026-11-28T12:00:00,2026-11-28T14:00:00,1851.27,Completed,Medium,2026-11-18T12:00:00
+371,MNT-0371,135,36,Corrective,"Routine bearing, thermal & calibration check for MCH-0135",2026-12-12T12:00:00,,1672.86,Scheduled,Low,2026-11-19T12:00:00
+372,MNT-0372,410,4,Preventive,"Routine bearing, thermal & calibration check for MCH-0410",2026-12-12T12:00:00,,801.54,Scheduled,High,2026-10-25T12:00:00
+373,MNT-0373,781,501,Corrective,"Routine bearing, thermal & calibration check for MCH-0781",2026-11-29T12:00:00,,2791.36,In Progress,Medium,2026-10-28T12:00:00
+374,MNT-0374,557,170,Preventive,"Routine bearing, thermal & calibration check for MCH-0557",2026-12-29T12:00:00,,3452.82,In Progress,Medium,2026-11-07T12:00:00
+375,MNT-0375,621,855,Predictive,"Routine bearing, thermal & calibration check for MCH-0621",2027-01-02T12:00:00,2027-01-02T17:00:00,326.54,Completed,Medium,2026-11-24T12:00:00
+376,MNT-0376,608,535,Preventive,"Routine bearing, thermal & calibration check for MCH-0608",2026-11-27T12:00:00,,3553.47,In Progress,Medium,2026-10-23T12:00:00
+377,MNT-0377,680,531,Preventive,"Routine bearing, thermal & calibration check for MCH-0680",2026-12-30T12:00:00,,4359.73,Scheduled,High,2026-12-06T12:00:00
+378,MNT-0378,585,342,Corrective,"Routine bearing, thermal & calibration check for MCH-0585",2027-01-07T12:00:00,,2952.98,In Progress,High,2026-12-04T12:00:00
+379,MNT-0379,182,417,Preventive,"Routine bearing, thermal & calibration check for MCH-0182",2026-12-31T12:00:00,2026-12-31T16:00:00,4404.7,Completed,Low,2026-11-03T12:00:00
+380,MNT-0380,301,244,Corrective,"Routine bearing, thermal & calibration check for MCH-0301",2027-01-07T12:00:00,,3728.84,In Progress,Low,2026-11-24T12:00:00
+381,MNT-0381,813,63,Preventive,"Routine bearing, thermal & calibration check for MCH-0813",2027-01-04T12:00:00,2027-01-04T20:00:00,2493.26,Completed,Critical,2026-11-29T12:00:00
+382,MNT-0382,169,133,Corrective,"Routine bearing, thermal & calibration check for MCH-0169",2026-11-23T12:00:00,,3680.05,Scheduled,Medium,2026-11-15T12:00:00
+383,MNT-0383,16,429,Preventive,"Routine bearing, thermal & calibration check for MCH-0016",2026-12-28T12:00:00,,3345.12,Scheduled,High,2026-11-22T12:00:00
+384,MNT-0384,650,69,Preventive,"Routine bearing, thermal & calibration check for MCH-0650",2026-12-08T12:00:00,2026-12-08T19:00:00,3643.68,Completed,Critical,2026-12-12T12:00:00
+385,MNT-0385,221,126,Preventive,"Routine bearing, thermal & calibration check for MCH-0221",2026-12-19T12:00:00,,4270.1,Overdue,Critical,2026-11-27T12:00:00
+386,MNT-0386,824,302,Corrective,"Routine bearing, thermal & calibration check for MCH-0824",2027-01-05T12:00:00,,4384.96,In Progress,Critical,2026-11-28T12:00:00
+387,MNT-0387,675,86,Predictive,"Routine bearing, thermal & calibration check for MCH-0675",2027-01-06T12:00:00,,2073.53,Scheduled,Low,2026-12-04T12:00:00
+388,MNT-0388,18,788,Corrective,"Routine bearing, thermal & calibration check for MCH-0018",2026-12-25T12:00:00,,3444.35,In Progress,High,2026-10-22T12:00:00
+389,MNT-0389,907,977,Predictive,"Routine bearing, thermal & calibration check for MCH-0907",2026-12-17T12:00:00,,2856.27,Scheduled,High,2026-12-13T12:00:00
+390,MNT-0390,110,117,Predictive,"Routine bearing, thermal & calibration check for MCH-0110",2026-12-07T12:00:00,,4220.53,Overdue,Low,2026-10-21T12:00:00
+391,MNT-0391,803,304,Predictive,"Routine bearing, thermal & calibration check for MCH-0803",2026-11-27T12:00:00,,2902.79,In Progress,Medium,2026-10-26T12:00:00
+392,MNT-0392,979,101,Predictive,"Routine bearing, thermal & calibration check for MCH-0979",2026-12-07T12:00:00,,4396.57,Scheduled,Medium,2026-11-08T12:00:00
+393,MNT-0393,572,309,Preventive,"Routine bearing, thermal & calibration check for MCH-0572",2026-11-28T12:00:00,2026-11-28T14:00:00,4399.74,Completed,Medium,2026-12-11T12:00:00
+394,MNT-0394,414,663,Predictive,"Routine bearing, thermal & calibration check for MCH-0414",2026-12-09T12:00:00,2026-12-09T20:00:00,2790.94,Completed,Low,2026-11-01T12:00:00
+395,MNT-0395,710,302,Corrective,"Routine bearing, thermal & calibration check for MCH-0710",2026-11-23T12:00:00,2026-11-23T14:00:00,3754.21,Completed,Low,2026-12-11T12:00:00
+396,MNT-0396,484,614,Corrective,"Routine bearing, thermal & calibration check for MCH-0484",2026-12-24T12:00:00,,3897.38,Scheduled,Medium,2026-11-18T12:00:00
+397,MNT-0397,18,133,Corrective,"Routine bearing, thermal & calibration check for MCH-0018",2027-01-04T12:00:00,2027-01-04T23:00:00,4270.27,Completed,High,2026-10-30T12:00:00
+398,MNT-0398,276,234,Corrective,"Routine bearing, thermal & calibration check for MCH-0276",2026-12-29T12:00:00,2026-12-29T17:00:00,3037.59,Completed,High,2026-12-04T12:00:00
+399,MNT-0399,926,167,Preventive,"Routine bearing, thermal & calibration check for MCH-0926",2027-01-12T12:00:00,2027-01-12T16:00:00,2509.47,Completed,High,2026-11-19T12:00:00
+400,MNT-0400,1,171,Predictive,"Routine bearing, thermal & calibration check for MCH-0001",2026-12-15T12:00:00,,3797.44,In Progress,Medium,2026-11-03T12:00:00
+401,MNT-0401,922,799,Preventive,"Routine bearing, thermal & calibration check for MCH-0922",2026-12-30T12:00:00,2026-12-30T17:00:00,4341.3,Completed,Critical,2026-11-13T12:00:00
+402,MNT-0402,121,43,Preventive,"Routine bearing, thermal & calibration check for MCH-0121",2026-12-13T12:00:00,2026-12-13T20:00:00,2497.74,Completed,Medium,2026-11-11T12:00:00
+403,MNT-0403,662,758,Predictive,"Routine bearing, thermal & calibration check for MCH-0662",2027-01-06T12:00:00,,513.2,Scheduled,Low,2026-11-08T12:00:00
+404,MNT-0404,643,180,Preventive,"Routine bearing, thermal & calibration check for MCH-0643",2026-12-06T12:00:00,2026-12-06T19:00:00,3180.45,Completed,Medium,2026-11-27T12:00:00
+405,MNT-0405,515,351,Preventive,"Routine bearing, thermal & calibration check for MCH-0515",2026-12-05T12:00:00,,400.9,In Progress,Critical,2026-12-02T12:00:00
+406,MNT-0406,786,122,Corrective,"Routine bearing, thermal & calibration check for MCH-0786",2026-12-13T12:00:00,,2507.57,In Progress,Medium,2026-11-06T12:00:00
+407,MNT-0407,469,772,Predictive,"Routine bearing, thermal & calibration check for MCH-0469",2026-11-29T12:00:00,2026-11-29T19:00:00,454.32,Completed,Critical,2026-11-27T12:00:00
+408,MNT-0408,270,708,Preventive,"Routine bearing, thermal & calibration check for MCH-0270",2026-12-30T12:00:00,,1469.79,In Progress,Critical,2026-11-27T12:00:00
+409,MNT-0409,280,994,Predictive,"Routine bearing, thermal & calibration check for MCH-0280",2026-12-23T12:00:00,2026-12-23T17:00:00,2386.21,Completed,Critical,2026-11-11T12:00:00
+410,MNT-0410,387,975,Corrective,"Routine bearing, thermal & calibration check for MCH-0387",2026-12-01T12:00:00,,205.28,Scheduled,High,2026-11-14T12:00:00
+411,MNT-0411,855,998,Preventive,"Routine bearing, thermal & calibration check for MCH-0855",2026-12-12T12:00:00,,3289.93,In Progress,High,2026-11-06T12:00:00
+412,MNT-0412,959,506,Corrective,"Routine bearing, thermal & calibration check for MCH-0959",2026-11-14T12:00:00,,3096.17,In Progress,Critical,2026-10-27T12:00:00
+413,MNT-0413,119,458,Predictive,"Routine bearing, thermal & calibration check for MCH-0119",2026-12-11T12:00:00,2026-12-11T16:00:00,488.86,Completed,High,2026-10-25T12:00:00
+414,MNT-0414,235,990,Corrective,"Routine bearing, thermal & calibration check for MCH-0235",2026-11-20T12:00:00,2026-11-20T19:00:00,1886.37,Completed,Low,2026-11-11T12:00:00
+415,MNT-0415,20,242,Corrective,"Routine bearing, thermal & calibration check for MCH-0020",2026-12-19T12:00:00,2026-12-19T14:00:00,1110.17,Completed,Low,2026-11-14T12:00:00
+416,MNT-0416,163,491,Preventive,"Routine bearing, thermal & calibration check for MCH-0163",2026-12-27T12:00:00,,4497.74,Overdue,Low,2026-12-13T12:00:00
+417,MNT-0417,336,333,Corrective,"Routine bearing, thermal & calibration check for MCH-0336",2026-12-28T12:00:00,,3570.24,Scheduled,Low,2026-11-15T12:00:00
+418,MNT-0418,31,713,Predictive,"Routine bearing, thermal & calibration check for MCH-0031",2026-12-06T12:00:00,,4246.53,Scheduled,High,2026-10-22T12:00:00
+419,MNT-0419,129,190,Corrective,"Routine bearing, thermal & calibration check for MCH-0129",2027-01-07T12:00:00,,3147.05,Scheduled,High,2026-11-20T12:00:00
+420,MNT-0420,500,46,Predictive,"Routine bearing, thermal & calibration check for MCH-0500",2026-11-18T12:00:00,,201.1,In Progress,Low,2026-11-01T12:00:00
+421,MNT-0421,220,915,Predictive,"Routine bearing, thermal & calibration check for MCH-0220",2026-12-21T12:00:00,,2622.96,Overdue,Medium,2026-11-01T12:00:00
+422,MNT-0422,257,429,Predictive,"Routine bearing, thermal & calibration check for MCH-0257",2026-12-16T12:00:00,,3361.73,In Progress,Medium,2026-10-16T12:00:00
+423,MNT-0423,814,808,Predictive,"Routine bearing, thermal & calibration check for MCH-0814",2026-12-24T12:00:00,,274.5,Scheduled,Medium,2026-10-26T12:00:00
+424,MNT-0424,445,55,Preventive,"Routine bearing, thermal & calibration check for MCH-0445",2026-12-04T12:00:00,2026-12-04T15:00:00,3010.54,Completed,High,2026-12-11T12:00:00
+425,MNT-0425,624,733,Preventive,"Routine bearing, thermal & calibration check for MCH-0624",2026-12-03T12:00:00,2026-12-03T22:00:00,582.22,Completed,Low,2026-10-17T12:00:00
+426,MNT-0426,450,777,Corrective,"Routine bearing, thermal & calibration check for MCH-0450",2026-12-10T12:00:00,2026-12-10T18:00:00,1989.36,Completed,Medium,2026-11-03T12:00:00
+427,MNT-0427,26,800,Predictive,"Routine bearing, thermal & calibration check for MCH-0026",2026-12-27T12:00:00,2026-12-27T15:00:00,1557.9,Completed,Medium,2026-10-29T12:00:00
+428,MNT-0428,456,517,Preventive,"Routine bearing, thermal & calibration check for MCH-0456",2026-11-26T12:00:00,,1768.23,In Progress,Medium,2026-11-08T12:00:00
+429,MNT-0429,461,616,Predictive,"Routine bearing, thermal & calibration check for MCH-0461",2026-12-14T12:00:00,2026-12-14T18:00:00,3973.26,Completed,Medium,2026-11-21T12:00:00
+430,MNT-0430,719,811,Predictive,"Routine bearing, thermal & calibration check for MCH-0719",2026-11-20T12:00:00,2026-11-20T19:00:00,1638.02,Completed,Medium,2026-10-27T12:00:00
+431,MNT-0431,798,936,Predictive,"Routine bearing, thermal & calibration check for MCH-0798",2027-01-12T12:00:00,2027-01-12T20:00:00,299.14,Completed,Critical,2026-10-27T12:00:00
+432,MNT-0432,735,194,Corrective,"Routine bearing, thermal & calibration check for MCH-0735",2026-11-21T12:00:00,2026-11-21T15:00:00,4276.79,Completed,Low,2026-10-23T12:00:00
+433,MNT-0433,114,696,Corrective,"Routine bearing, thermal & calibration check for MCH-0114",2027-01-08T12:00:00,,2780.91,Overdue,High,2026-11-12T12:00:00
+434,MNT-0434,8,429,Predictive,"Routine bearing, thermal & calibration check for MCH-0008",2026-11-29T12:00:00,,4192.6,In Progress,Critical,2026-12-09T12:00:00
+435,MNT-0435,54,330,Corrective,"Routine bearing, thermal & calibration check for MCH-0054",2026-12-24T12:00:00,2026-12-24T17:00:00,1006.52,Completed,High,2026-12-12T12:00:00
+436,MNT-0436,993,492,Corrective,"Routine bearing, thermal & calibration check for MCH-0993",2027-01-09T12:00:00,,1689.55,Scheduled,Low,2026-10-19T12:00:00
+437,MNT-0437,261,181,Predictive,"Routine bearing, thermal & calibration check for MCH-0261",2027-01-01T12:00:00,,2005.68,Scheduled,High,2026-11-09T12:00:00
+438,MNT-0438,968,281,Predictive,"Routine bearing, thermal & calibration check for MCH-0968",2027-01-07T12:00:00,,3460.83,Scheduled,Low,2026-12-04T12:00:00
+439,MNT-0439,90,121,Corrective,"Routine bearing, thermal & calibration check for MCH-0090",2026-12-26T12:00:00,,4444.94,Scheduled,Medium,2026-12-13T12:00:00
+440,MNT-0440,374,265,Preventive,"Routine bearing, thermal & calibration check for MCH-0374",2027-01-05T12:00:00,,1943.17,Scheduled,Medium,2026-10-23T12:00:00
+441,MNT-0441,972,917,Preventive,"Routine bearing, thermal & calibration check for MCH-0972",2026-12-23T12:00:00,,596.88,In Progress,Critical,2026-11-19T12:00:00
+442,MNT-0442,480,515,Preventive,"Routine bearing, thermal & calibration check for MCH-0480",2026-11-16T12:00:00,,1886.73,In Progress,Medium,2026-12-07T12:00:00
+443,MNT-0443,916,357,Preventive,"Routine bearing, thermal & calibration check for MCH-0916",2026-11-27T12:00:00,2026-11-27T18:00:00,611.67,Completed,Medium,2026-10-18T12:00:00
+444,MNT-0444,687,665,Corrective,"Routine bearing, thermal & calibration check for MCH-0687",2027-01-06T12:00:00,,3005.94,Overdue,Medium,2026-10-18T12:00:00
+445,MNT-0445,354,900,Preventive,"Routine bearing, thermal & calibration check for MCH-0354",2027-01-09T12:00:00,2027-01-09T23:00:00,2952.76,Completed,Medium,2026-10-18T12:00:00
+446,MNT-0446,783,241,Preventive,"Routine bearing, thermal & calibration check for MCH-0783",2026-11-15T12:00:00,,2025.98,Scheduled,High,2026-10-23T12:00:00
+447,MNT-0447,289,361,Preventive,"Routine bearing, thermal & calibration check for MCH-0289",2027-01-02T12:00:00,2027-01-02T19:00:00,2834.27,Completed,Low,2026-11-04T12:00:00
+448,MNT-0448,487,932,Predictive,"Routine bearing, thermal & calibration check for MCH-0487",2026-12-13T12:00:00,2026-12-13T14:00:00,4300.59,Completed,Low,2026-10-22T12:00:00
+449,MNT-0449,101,999,Predictive,"Routine bearing, thermal & calibration check for MCH-0101",2026-12-04T12:00:00,2026-12-04T22:00:00,1655.18,Completed,Critical,2026-11-06T12:00:00
+450,MNT-0450,608,683,Corrective,"Routine bearing, thermal & calibration check for MCH-0608",2026-11-23T12:00:00,,3759.15,Scheduled,High,2026-10-29T12:00:00
+451,MNT-0451,127,180,Predictive,"Routine bearing, thermal & calibration check for MCH-0127",2026-12-13T12:00:00,2026-12-13T15:00:00,406.0,Completed,Critical,2026-11-27T12:00:00
+452,MNT-0452,491,45,Predictive,"Routine bearing, thermal & calibration check for MCH-0491",2026-11-22T12:00:00,,1556.34,Scheduled,High,2026-10-30T12:00:00
+453,MNT-0453,841,31,Preventive,"Routine bearing, thermal & calibration check for MCH-0841",2027-01-09T12:00:00,2027-01-09T20:00:00,182.8,Completed,Critical,2026-10-26T12:00:00
+454,MNT-0454,886,569,Corrective,"Routine bearing, thermal & calibration check for MCH-0886",2026-11-16T12:00:00,2026-11-16T15:00:00,1803.23,Completed,Low,2026-11-17T12:00:00
+455,MNT-0455,428,869,Corrective,"Routine bearing, thermal & calibration check for MCH-0428",2027-01-09T12:00:00,2027-01-09T20:00:00,1336.27,Completed,Medium,2026-11-06T12:00:00
+456,MNT-0456,559,643,Predictive,"Routine bearing, thermal & calibration check for MCH-0559",2026-12-01T12:00:00,2026-12-01T23:00:00,435.57,Completed,Critical,2026-11-24T12:00:00
+457,MNT-0457,816,375,Preventive,"Routine bearing, thermal & calibration check for MCH-0816",2026-11-27T12:00:00,2026-11-27T22:00:00,4063.11,Completed,Low,2026-12-04T12:00:00
+458,MNT-0458,322,2,Predictive,"Routine bearing, thermal & calibration check for MCH-0322",2026-12-10T12:00:00,,556.83,Scheduled,High,2026-10-31T12:00:00
+459,MNT-0459,282,618,Predictive,"Routine bearing, thermal & calibration check for MCH-0282",2026-12-23T12:00:00,,3907.19,Scheduled,Critical,2026-11-07T12:00:00
+460,MNT-0460,79,823,Corrective,"Routine bearing, thermal & calibration check for MCH-0079",2027-01-09T12:00:00,2027-01-09T20:00:00,1823.97,Completed,Critical,2026-11-18T12:00:00
+461,MNT-0461,167,223,Preventive,"Routine bearing, thermal & calibration check for MCH-0167",2026-12-22T12:00:00,,2326.91,Scheduled,High,2026-11-15T12:00:00
+462,MNT-0462,78,868,Predictive,"Routine bearing, thermal & calibration check for MCH-0078",2027-01-10T12:00:00,2027-01-10T16:00:00,189.25,Completed,High,2026-11-25T12:00:00
+463,MNT-0463,103,902,Predictive,"Routine bearing, thermal & calibration check for MCH-0103",2026-11-24T12:00:00,,3346.82,Overdue,High,2026-11-09T12:00:00
+464,MNT-0464,272,153,Corrective,"Routine bearing, thermal & calibration check for MCH-0272",2026-12-27T12:00:00,,2966.66,In Progress,High,2026-11-20T12:00:00
+465,MNT-0465,12,251,Preventive,"Routine bearing, thermal & calibration check for MCH-0012",2026-12-28T12:00:00,,1189.22,Scheduled,Critical,2026-11-02T12:00:00
+466,MNT-0466,250,210,Corrective,"Routine bearing, thermal & calibration check for MCH-0250",2026-12-25T12:00:00,,1397.84,Scheduled,Medium,2026-12-13T12:00:00
+467,MNT-0467,489,247,Predictive,"Routine bearing, thermal & calibration check for MCH-0489",2026-12-09T12:00:00,2026-12-09T21:00:00,2641.15,Completed,High,2026-12-10T12:00:00
+468,MNT-0468,178,685,Predictive,"Routine bearing, thermal & calibration check for MCH-0178",2026-12-18T12:00:00,,1153.92,Scheduled,Critical,2026-12-01T12:00:00
+469,MNT-0469,426,130,Predictive,"Routine bearing, thermal & calibration check for MCH-0426",2027-01-06T12:00:00,2027-01-06T16:00:00,2992.75,Completed,Critical,2026-11-01T12:00:00
+470,MNT-0470,204,282,Predictive,"Routine bearing, thermal & calibration check for MCH-0204",2026-12-08T12:00:00,2026-12-08T15:00:00,3432.74,Completed,Critical,2026-11-23T12:00:00
+471,MNT-0471,568,647,Preventive,"Routine bearing, thermal & calibration check for MCH-0568",2026-12-21T12:00:00,,4392.49,Scheduled,Low,2026-11-06T12:00:00
+472,MNT-0472,349,285,Preventive,"Routine bearing, thermal & calibration check for MCH-0349",2027-01-01T12:00:00,2027-01-01T18:00:00,1196.32,Completed,Medium,2026-11-11T12:00:00
+473,MNT-0473,223,53,Predictive,"Routine bearing, thermal & calibration check for MCH-0223",2026-11-18T12:00:00,,1465.7,In Progress,Critical,2026-11-07T12:00:00
+474,MNT-0474,212,696,Predictive,"Routine bearing, thermal & calibration check for MCH-0212",2026-11-19T12:00:00,2026-11-19T21:00:00,2147.59,Completed,Low,2026-11-14T12:00:00
+475,MNT-0475,537,96,Corrective,"Routine bearing, thermal & calibration check for MCH-0537",2026-12-21T12:00:00,,2204.37,In Progress,Critical,2026-12-12T12:00:00
+476,MNT-0476,878,334,Predictive,"Routine bearing, thermal & calibration check for MCH-0878",2026-11-18T12:00:00,2026-11-18T21:00:00,324.51,Completed,Low,2026-10-17T12:00:00
+477,MNT-0477,992,209,Predictive,"Routine bearing, thermal & calibration check for MCH-0992",2026-11-28T12:00:00,,547.03,Overdue,Critical,2026-11-02T12:00:00
+478,MNT-0478,683,263,Preventive,"Routine bearing, thermal & calibration check for MCH-0683",2027-01-04T12:00:00,2027-01-04T15:00:00,3305.83,Completed,Medium,2026-11-29T12:00:00
+479,MNT-0479,579,939,Preventive,"Routine bearing, thermal & calibration check for MCH-0579",2026-11-17T12:00:00,2026-11-17T22:00:00,1080.73,Completed,High,2026-11-16T12:00:00
+480,MNT-0480,720,968,Corrective,"Routine bearing, thermal & calibration check for MCH-0720",2026-12-04T12:00:00,,2763.6,Scheduled,Low,2026-12-07T12:00:00
+481,MNT-0481,631,482,Corrective,"Routine bearing, thermal & calibration check for MCH-0631",2027-01-08T12:00:00,2027-01-08T19:00:00,4312.05,Completed,High,2026-10-19T12:00:00
+482,MNT-0482,342,287,Corrective,"Routine bearing, thermal & calibration check for MCH-0342",2026-12-28T12:00:00,2026-12-28T19:00:00,3034.49,Completed,High,2026-11-17T12:00:00
+483,MNT-0483,914,366,Preventive,"Routine bearing, thermal & calibration check for MCH-0914",2026-12-29T12:00:00,,541.22,Overdue,High,2026-11-30T12:00:00
+484,MNT-0484,751,102,Preventive,"Routine bearing, thermal & calibration check for MCH-0751",2027-01-05T12:00:00,,3586.13,In Progress,High,2026-10-18T12:00:00
+485,MNT-0485,479,245,Predictive,"Routine bearing, thermal & calibration check for MCH-0479",2027-01-12T12:00:00,,3265.49,In Progress,High,2026-11-12T12:00:00
+486,MNT-0486,702,353,Preventive,"Routine bearing, thermal & calibration check for MCH-0702",2026-12-09T12:00:00,2026-12-09T18:00:00,3283.41,Completed,Medium,2026-12-02T12:00:00
+487,MNT-0487,228,49,Predictive,"Routine bearing, thermal & calibration check for MCH-0228",2026-12-15T12:00:00,2026-12-15T20:00:00,193.3,Completed,High,2026-12-01T12:00:00
+488,MNT-0488,867,691,Corrective,"Routine bearing, thermal & calibration check for MCH-0867",2026-12-24T12:00:00,2026-12-24T21:00:00,4481.52,Completed,Medium,2026-10-30T12:00:00
+489,MNT-0489,182,923,Preventive,"Routine bearing, thermal & calibration check for MCH-0182",2026-12-28T12:00:00,2026-12-28T17:00:00,2964.59,Completed,High,2026-10-19T12:00:00
+490,MNT-0490,671,964,Predictive,"Routine bearing, thermal & calibration check for MCH-0671",2026-12-18T12:00:00,,3643.02,In Progress,Medium,2026-10-16T12:00:00
+491,MNT-0491,246,1000,Corrective,"Routine bearing, thermal & calibration check for MCH-0246",2026-12-29T12:00:00,,2327.28,In Progress,Low,2026-11-07T12:00:00
+492,MNT-0492,145,918,Preventive,"Routine bearing, thermal & calibration check for MCH-0145",2026-12-06T12:00:00,,655.68,Overdue,Critical,2026-10-25T12:00:00
+493,MNT-0493,760,303,Corrective,"Routine bearing, thermal & calibration check for MCH-0760",2026-11-20T12:00:00,,3874.73,In Progress,Medium,2026-11-28T12:00:00
+494,MNT-0494,692,234,Preventive,"Routine bearing, thermal & calibration check for MCH-0692",2026-12-01T12:00:00,2026-12-01T17:00:00,2421.17,Completed,High,2026-12-12T12:00:00
+495,MNT-0495,77,76,Corrective,"Routine bearing, thermal & calibration check for MCH-0077",2027-01-10T12:00:00,2027-01-10T19:00:00,1002.67,Completed,High,2026-11-15T12:00:00
+496,MNT-0496,32,271,Corrective,"Routine bearing, thermal & calibration check for MCH-0032",2026-11-26T12:00:00,,2918.91,In Progress,High,2026-10-27T12:00:00
+497,MNT-0497,910,465,Preventive,"Routine bearing, thermal & calibration check for MCH-0910",2026-11-28T12:00:00,2026-11-28T17:00:00,4070.96,Completed,High,2026-11-08T12:00:00
+498,MNT-0498,773,282,Preventive,"Routine bearing, thermal & calibration check for MCH-0773",2026-12-27T12:00:00,,2106.72,Scheduled,High,2026-11-05T12:00:00
+499,MNT-0499,982,559,Predictive,"Routine bearing, thermal & calibration check for MCH-0982",2026-12-26T12:00:00,,2010.06,Overdue,High,2026-10-19T12:00:00
+500,MNT-0500,961,311,Predictive,"Routine bearing, thermal & calibration check for MCH-0961",2027-01-06T12:00:00,2027-01-06T18:00:00,3493.42,Completed,Medium,2026-10-31T12:00:00
+501,MNT-0501,872,424,Predictive,"Routine bearing, thermal & calibration check for MCH-0872",2026-12-26T12:00:00,,1007.48,In Progress,Low,2026-11-14T12:00:00
+502,MNT-0502,730,596,Preventive,"Routine bearing, thermal & calibration check for MCH-0730",2026-12-11T12:00:00,,1680.93,Scheduled,Critical,2026-11-22T12:00:00
+503,MNT-0503,33,949,Preventive,"Routine bearing, thermal & calibration check for MCH-0033",2026-12-10T12:00:00,2026-12-10T15:00:00,3765.49,Completed,High,2026-11-24T12:00:00
+504,MNT-0504,282,488,Corrective,"Routine bearing, thermal & calibration check for MCH-0282",2026-11-15T12:00:00,2026-11-15T19:00:00,2034.05,Completed,Medium,2026-12-11T12:00:00
+505,MNT-0505,219,455,Preventive,"Routine bearing, thermal & calibration check for MCH-0219",2026-11-24T12:00:00,,3069.13,Overdue,High,2026-11-25T12:00:00
+506,MNT-0506,977,486,Preventive,"Routine bearing, thermal & calibration check for MCH-0977",2026-11-19T12:00:00,2026-11-19T14:00:00,1683.67,Completed,High,2026-11-26T12:00:00
+507,MNT-0507,102,664,Corrective,"Routine bearing, thermal & calibration check for MCH-0102",2026-11-17T12:00:00,,1079.88,Overdue,Low,2026-12-09T12:00:00
+508,MNT-0508,701,355,Preventive,"Routine bearing, thermal & calibration check for MCH-0701",2026-12-25T12:00:00,,3901.2,Scheduled,High,2026-11-25T12:00:00
+509,MNT-0509,757,936,Preventive,"Routine bearing, thermal & calibration check for MCH-0757",2026-12-16T12:00:00,,1530.48,Scheduled,Medium,2026-11-03T12:00:00
+510,MNT-0510,6,147,Preventive,"Routine bearing, thermal & calibration check for MCH-0006",2026-12-22T12:00:00,,1431.56,Scheduled,Critical,2026-11-05T12:00:00
+511,MNT-0511,251,931,Preventive,"Routine bearing, thermal & calibration check for MCH-0251",2027-01-11T12:00:00,2027-01-11T14:00:00,320.12,Completed,Medium,2026-12-03T12:00:00
+512,MNT-0512,487,950,Preventive,"Routine bearing, thermal & calibration check for MCH-0487",2026-12-19T12:00:00,,1879.57,Scheduled,Low,2026-11-25T12:00:00
+513,MNT-0513,542,81,Corrective,"Routine bearing, thermal & calibration check for MCH-0542",2026-12-15T12:00:00,2026-12-15T18:00:00,4380.0,Completed,Critical,2026-10-22T12:00:00
+514,MNT-0514,695,591,Predictive,"Routine bearing, thermal & calibration check for MCH-0695",2026-12-12T12:00:00,,1508.28,In Progress,Medium,2026-12-13T12:00:00
+515,MNT-0515,367,474,Predictive,"Routine bearing, thermal & calibration check for MCH-0367",2026-12-20T12:00:00,,1279.22,In Progress,Critical,2026-11-02T12:00:00
+516,MNT-0516,152,126,Corrective,"Routine bearing, thermal & calibration check for MCH-0152",2026-12-25T12:00:00,2026-12-25T19:00:00,4074.65,Completed,High,2026-10-23T12:00:00
+517,MNT-0517,665,842,Corrective,"Routine bearing, thermal & calibration check for MCH-0665",2026-11-24T12:00:00,2026-11-24T19:00:00,3587.75,Completed,High,2026-11-20T12:00:00
+518,MNT-0518,927,313,Corrective,"Routine bearing, thermal & calibration check for MCH-0927",2026-11-15T12:00:00,,1960.26,In Progress,Medium,2026-12-11T12:00:00
+519,MNT-0519,205,72,Corrective,"Routine bearing, thermal & calibration check for MCH-0205",2027-01-12T12:00:00,,4195.73,In Progress,Low,2026-12-03T12:00:00
+520,MNT-0520,803,564,Preventive,"Routine bearing, thermal & calibration check for MCH-0803",2026-12-01T12:00:00,,4293.08,Overdue,High,2026-11-16T12:00:00
+521,MNT-0521,30,843,Predictive,"Routine bearing, thermal & calibration check for MCH-0030",2026-11-25T12:00:00,2026-11-25T15:00:00,3605.79,Completed,Medium,2026-11-07T12:00:00
+522,MNT-0522,868,884,Predictive,"Routine bearing, thermal & calibration check for MCH-0868",2026-11-21T12:00:00,2026-11-21T17:00:00,1868.28,Completed,Medium,2026-11-01T12:00:00
+523,MNT-0523,455,452,Predictive,"Routine bearing, thermal & calibration check for MCH-0455",2026-11-15T12:00:00,,3912.35,Scheduled,Critical,2026-10-26T12:00:00
+524,MNT-0524,338,677,Preventive,"Routine bearing, thermal & calibration check for MCH-0338",2026-11-25T12:00:00,2026-11-25T20:00:00,3249.63,Completed,Medium,2026-11-19T12:00:00
+525,MNT-0525,74,871,Predictive,"Routine bearing, thermal & calibration check for MCH-0074",2026-12-27T12:00:00,2026-12-27T16:00:00,925.69,Completed,Medium,2026-11-25T12:00:00
+526,MNT-0526,944,903,Predictive,"Routine bearing, thermal & calibration check for MCH-0944",2026-12-17T12:00:00,,1760.14,In Progress,Low,2026-10-18T12:00:00
+527,MNT-0527,200,758,Corrective,"Routine bearing, thermal & calibration check for MCH-0200",2027-01-12T12:00:00,,3286.88,In Progress,Critical,2026-10-21T12:00:00
+528,MNT-0528,218,984,Preventive,"Routine bearing, thermal & calibration check for MCH-0218",2026-11-19T12:00:00,2026-11-19T14:00:00,1250.25,Completed,Medium,2026-12-02T12:00:00
+529,MNT-0529,634,112,Corrective,"Routine bearing, thermal & calibration check for MCH-0634",2026-12-25T12:00:00,,684.49,Scheduled,Low,2026-11-30T12:00:00
+530,MNT-0530,971,378,Corrective,"Routine bearing, thermal & calibration check for MCH-0971",2026-12-20T12:00:00,2026-12-20T18:00:00,2146.83,Completed,Medium,2026-12-09T12:00:00
+531,MNT-0531,830,643,Corrective,"Routine bearing, thermal & calibration check for MCH-0830",2026-11-29T12:00:00,,4012.25,Scheduled,Low,2026-11-24T12:00:00
+532,MNT-0532,909,766,Corrective,"Routine bearing, thermal & calibration check for MCH-0909",2027-01-10T12:00:00,,961.85,Overdue,High,2026-12-11T12:00:00
+533,MNT-0533,246,440,Predictive,"Routine bearing, thermal & calibration check for MCH-0246",2026-12-21T12:00:00,,788.65,Overdue,Low,2026-11-06T12:00:00
+534,MNT-0534,86,482,Corrective,"Routine bearing, thermal & calibration check for MCH-0086",2026-11-18T12:00:00,2026-11-18T17:00:00,3656.21,Completed,Critical,2026-11-08T12:00:00
+535,MNT-0535,525,259,Preventive,"Routine bearing, thermal & calibration check for MCH-0525",2027-01-07T12:00:00,2027-01-07T23:00:00,3601.16,Completed,Critical,2026-10-29T12:00:00
+536,MNT-0536,78,573,Corrective,"Routine bearing, thermal & calibration check for MCH-0078",2026-12-08T12:00:00,,473.82,Scheduled,High,2026-12-01T12:00:00
+537,MNT-0537,916,909,Predictive,"Routine bearing, thermal & calibration check for MCH-0916",2026-12-28T12:00:00,2026-12-28T15:00:00,3129.27,Completed,High,2026-11-03T12:00:00
+538,MNT-0538,34,286,Predictive,"Routine bearing, thermal & calibration check for MCH-0034",2026-11-21T12:00:00,,4166.4,In Progress,Critical,2026-10-19T12:00:00
+539,MNT-0539,21,740,Predictive,"Routine bearing, thermal & calibration check for MCH-0021",2026-12-12T12:00:00,,383.54,Scheduled,High,2026-11-16T12:00:00
+540,MNT-0540,945,29,Predictive,"Routine bearing, thermal & calibration check for MCH-0945",2026-12-05T12:00:00,2026-12-05T15:00:00,2753.7,Completed,Low,2026-11-06T12:00:00
+541,MNT-0541,799,751,Corrective,"Routine bearing, thermal & calibration check for MCH-0799",2027-01-09T12:00:00,2027-01-09T18:00:00,1370.28,Completed,Low,2026-12-03T12:00:00
+542,MNT-0542,603,55,Preventive,"Routine bearing, thermal & calibration check for MCH-0603",2027-01-10T12:00:00,2027-01-10T23:00:00,3553.55,Completed,Low,2026-11-08T12:00:00
+543,MNT-0543,481,735,Predictive,"Routine bearing, thermal & calibration check for MCH-0481",2026-12-18T12:00:00,2026-12-18T17:00:00,1278.84,Completed,Medium,2026-11-10T12:00:00
+544,MNT-0544,973,186,Preventive,"Routine bearing, thermal & calibration check for MCH-0973",2026-12-19T12:00:00,2026-12-19T16:00:00,1247.7,Completed,Medium,2026-11-10T12:00:00
+545,MNT-0545,558,618,Preventive,"Routine bearing, thermal & calibration check for MCH-0558",2026-12-02T12:00:00,2026-12-02T19:00:00,2633.5,Completed,Critical,2026-10-31T12:00:00
+546,MNT-0546,300,533,Corrective,"Routine bearing, thermal & calibration check for MCH-0300",2026-12-16T12:00:00,2026-12-16T23:00:00,1572.81,Completed,Low,2026-10-30T12:00:00
+547,MNT-0547,636,428,Corrective,"Routine bearing, thermal & calibration check for MCH-0636",2026-11-14T12:00:00,,3363.51,Scheduled,Critical,2026-10-20T12:00:00
+548,MNT-0548,503,516,Corrective,"Routine bearing, thermal & calibration check for MCH-0503",2026-11-26T12:00:00,2026-11-26T18:00:00,3234.0,Completed,Critical,2026-12-13T12:00:00
+549,MNT-0549,786,663,Corrective,"Routine bearing, thermal & calibration check for MCH-0786",2027-01-01T12:00:00,,2069.8,Scheduled,Medium,2026-11-04T12:00:00
+550,MNT-0550,603,640,Corrective,"Routine bearing, thermal & calibration check for MCH-0603",2026-12-18T12:00:00,,1212.03,Scheduled,Medium,2026-11-10T12:00:00
+551,MNT-0551,317,519,Corrective,"Routine bearing, thermal & calibration check for MCH-0317",2026-12-22T12:00:00,2026-12-22T19:00:00,3738.05,Completed,Critical,2026-11-11T12:00:00
+552,MNT-0552,434,879,Corrective,"Routine bearing, thermal & calibration check for MCH-0434",2026-12-10T12:00:00,,4432.63,Scheduled,Critical,2026-11-21T12:00:00
+553,MNT-0553,895,517,Corrective,"Routine bearing, thermal & calibration check for MCH-0895",2026-11-28T12:00:00,,4112.47,Scheduled,Low,2026-10-19T12:00:00
+554,MNT-0554,138,988,Preventive,"Routine bearing, thermal & calibration check for MCH-0138",2027-01-04T12:00:00,,971.96,In Progress,High,2026-11-09T12:00:00
+555,MNT-0555,426,125,Predictive,"Routine bearing, thermal & calibration check for MCH-0426",2027-01-12T12:00:00,,599.25,Scheduled,Low,2026-11-23T12:00:00
+556,MNT-0556,840,443,Preventive,"Routine bearing, thermal & calibration check for MCH-0840",2026-12-13T12:00:00,,659.48,Overdue,High,2026-10-17T12:00:00
+557,MNT-0557,953,96,Preventive,"Routine bearing, thermal & calibration check for MCH-0953",2026-12-16T12:00:00,,3984.37,Scheduled,Low,2026-11-10T12:00:00
+558,MNT-0558,870,121,Corrective,"Routine bearing, thermal & calibration check for MCH-0870",2026-11-14T12:00:00,,1324.11,Scheduled,High,2026-10-30T12:00:00
+559,MNT-0559,337,408,Predictive,"Routine bearing, thermal & calibration check for MCH-0337",2026-12-16T12:00:00,,490.46,Scheduled,High,2026-11-11T12:00:00
+560,MNT-0560,389,37,Preventive,"Routine bearing, thermal & calibration check for MCH-0389",2027-01-01T12:00:00,2027-01-01T23:00:00,3209.51,Completed,Medium,2026-12-03T12:00:00
+561,MNT-0561,706,461,Corrective,"Routine bearing, thermal & calibration check for MCH-0706",2026-12-03T12:00:00,2026-12-03T14:00:00,946.26,Completed,Medium,2026-11-12T12:00:00
+562,MNT-0562,142,687,Corrective,"Routine bearing, thermal & calibration check for MCH-0142",2026-12-21T12:00:00,2026-12-21T17:00:00,3735.56,Completed,Low,2026-12-08T12:00:00
+563,MNT-0563,394,807,Preventive,"Routine bearing, thermal & calibration check for MCH-0394",2026-12-01T12:00:00,2026-12-01T14:00:00,4017.01,Completed,High,2026-10-22T12:00:00
+564,MNT-0564,960,108,Corrective,"Routine bearing, thermal & calibration check for MCH-0960",2026-11-16T12:00:00,2026-11-16T19:00:00,1387.28,Completed,Medium,2026-10-18T12:00:00
+565,MNT-0565,376,665,Corrective,"Routine bearing, thermal & calibration check for MCH-0376",2027-01-07T12:00:00,2027-01-07T15:00:00,3711.41,Completed,Low,2026-12-09T12:00:00
+566,MNT-0566,842,642,Predictive,"Routine bearing, thermal & calibration check for MCH-0842",2027-01-11T12:00:00,2027-01-11T16:00:00,507.71,Completed,Low,2026-10-16T12:00:00
+567,MNT-0567,448,658,Corrective,"Routine bearing, thermal & calibration check for MCH-0448",2026-11-24T12:00:00,2026-11-24T16:00:00,722.5,Completed,High,2026-12-03T12:00:00
+568,MNT-0568,149,955,Predictive,"Routine bearing, thermal & calibration check for MCH-0149",2027-01-09T12:00:00,,3133.36,Scheduled,Medium,2026-12-05T12:00:00
+569,MNT-0569,51,377,Preventive,"Routine bearing, thermal & calibration check for MCH-0051",2027-01-12T12:00:00,2027-01-12T18:00:00,1515.65,Completed,Low,2026-10-27T12:00:00
+570,MNT-0570,813,471,Predictive,"Routine bearing, thermal & calibration check for MCH-0813",2026-12-27T12:00:00,,3100.46,In Progress,Medium,2026-11-01T12:00:00
+571,MNT-0571,810,464,Corrective,"Routine bearing, thermal & calibration check for MCH-0810",2026-12-02T12:00:00,,366.66,Overdue,Critical,2026-11-13T12:00:00
+572,MNT-0572,362,501,Predictive,"Routine bearing, thermal & calibration check for MCH-0362",2026-12-15T12:00:00,,1411.42,Overdue,Critical,2026-11-23T12:00:00
+573,MNT-0573,648,270,Preventive,"Routine bearing, thermal & calibration check for MCH-0648",2027-01-12T12:00:00,2027-01-12T20:00:00,2034.39,Completed,Low,2026-10-30T12:00:00
+574,MNT-0574,426,804,Corrective,"Routine bearing, thermal & calibration check for MCH-0426",2026-11-23T12:00:00,,4335.25,In Progress,Medium,2026-11-29T12:00:00
+575,MNT-0575,224,955,Corrective,"Routine bearing, thermal & calibration check for MCH-0224",2026-12-08T12:00:00,,1001.68,Scheduled,Medium,2026-11-18T12:00:00
+576,MNT-0576,704,895,Preventive,"Routine bearing, thermal & calibration check for MCH-0704",2026-12-10T12:00:00,2026-12-10T14:00:00,3960.41,Completed,High,2026-11-19T12:00:00
+577,MNT-0577,834,760,Corrective,"Routine bearing, thermal & calibration check for MCH-0834",2026-11-23T12:00:00,,2204.31,Scheduled,Low,2026-11-13T12:00:00
+578,MNT-0578,924,960,Preventive,"Routine bearing, thermal & calibration check for MCH-0924",2026-11-26T12:00:00,2026-11-26T23:00:00,3224.61,Completed,High,2026-11-21T12:00:00
+579,MNT-0579,761,587,Predictive,"Routine bearing, thermal & calibration check for MCH-0761",2027-01-06T12:00:00,,4345.81,Overdue,Critical,2026-11-19T12:00:00
+580,MNT-0580,83,492,Predictive,"Routine bearing, thermal & calibration check for MCH-0083",2027-01-12T12:00:00,2027-01-12T20:00:00,2740.66,Completed,Medium,2026-11-02T12:00:00
+581,MNT-0581,62,414,Preventive,"Routine bearing, thermal & calibration check for MCH-0062",2026-11-19T12:00:00,,3654.19,Scheduled,Critical,2026-11-24T12:00:00
+582,MNT-0582,224,655,Corrective,"Routine bearing, thermal & calibration check for MCH-0224",2026-11-27T12:00:00,2026-11-27T16:00:00,2814.82,Completed,Critical,2026-12-02T12:00:00
+583,MNT-0583,142,50,Corrective,"Routine bearing, thermal & calibration check for MCH-0142",2026-12-13T12:00:00,,2700.54,In Progress,Low,2026-11-18T12:00:00
+584,MNT-0584,636,208,Corrective,"Routine bearing, thermal & calibration check for MCH-0636",2026-11-22T12:00:00,,592.99,In Progress,Low,2026-12-09T12:00:00
+585,MNT-0585,259,801,Corrective,"Routine bearing, thermal & calibration check for MCH-0259",2026-12-20T12:00:00,,4204.87,In Progress,Critical,2026-10-30T12:00:00
+586,MNT-0586,780,899,Corrective,"Routine bearing, thermal & calibration check for MCH-0780",2026-12-28T12:00:00,,1606.6,In Progress,Low,2026-10-24T12:00:00
+587,MNT-0587,112,301,Preventive,"Routine bearing, thermal & calibration check for MCH-0112",2027-01-06T12:00:00,2027-01-06T15:00:00,614.21,Completed,Medium,2026-11-14T12:00:00
+588,MNT-0588,236,535,Corrective,"Routine bearing, thermal & calibration check for MCH-0236",2026-12-21T12:00:00,,1561.97,Overdue,Medium,2026-11-04T12:00:00
+589,MNT-0589,105,10,Predictive,"Routine bearing, thermal & calibration check for MCH-0105",2026-12-07T12:00:00,2026-12-07T20:00:00,353.21,Completed,Low,2026-12-01T12:00:00
+590,MNT-0590,433,356,Preventive,"Routine bearing, thermal & calibration check for MCH-0433",2027-01-02T12:00:00,2027-01-02T19:00:00,1779.71,Completed,High,2026-10-16T12:00:00
+591,MNT-0591,88,21,Corrective,"Routine bearing, thermal & calibration check for MCH-0088",2027-01-08T12:00:00,,1373.51,In Progress,Low,2026-11-14T12:00:00
+592,MNT-0592,52,893,Predictive,"Routine bearing, thermal & calibration check for MCH-0052",2026-12-23T12:00:00,2026-12-23T21:00:00,1926.68,Completed,Critical,2026-11-19T12:00:00
+593,MNT-0593,763,228,Predictive,"Routine bearing, thermal & calibration check for MCH-0763",2026-12-04T12:00:00,2026-12-04T17:00:00,4166.43,Completed,Medium,2026-11-13T12:00:00
+594,MNT-0594,545,201,Predictive,"Routine bearing, thermal & calibration check for MCH-0545",2027-01-09T12:00:00,2027-01-09T17:00:00,4005.76,Completed,Low,2026-11-28T12:00:00
+595,MNT-0595,462,917,Preventive,"Routine bearing, thermal & calibration check for MCH-0462",2026-12-03T12:00:00,,341.13,Overdue,Critical,2026-10-16T12:00:00
+596,MNT-0596,419,671,Preventive,"Routine bearing, thermal & calibration check for MCH-0419",2026-12-14T12:00:00,,1935.36,Overdue,High,2026-12-12T12:00:00
+597,MNT-0597,278,381,Preventive,"Routine bearing, thermal & calibration check for MCH-0278",2026-12-06T12:00:00,,2955.36,Scheduled,Critical,2026-10-26T12:00:00
+598,MNT-0598,892,973,Predictive,"Routine bearing, thermal & calibration check for MCH-0892",2026-12-22T12:00:00,,2971.42,Scheduled,Low,2026-12-06T12:00:00
+599,MNT-0599,817,535,Corrective,"Routine bearing, thermal & calibration check for MCH-0817",2026-11-23T12:00:00,,1480.74,Scheduled,Medium,2026-11-23T12:00:00
+600,MNT-0600,51,17,Preventive,"Routine bearing, thermal & calibration check for MCH-0051",2026-12-04T12:00:00,,4494.92,Overdue,High,2026-11-28T12:00:00
+601,MNT-0601,330,916,Preventive,"Routine bearing, thermal & calibration check for MCH-0330",2027-01-04T12:00:00,,550.56,Scheduled,High,2026-12-08T12:00:00
+602,MNT-0602,460,573,Corrective,"Routine bearing, thermal & calibration check for MCH-0460",2026-12-05T12:00:00,,1050.84,Overdue,Medium,2026-11-07T12:00:00
+603,MNT-0603,373,124,Corrective,"Routine bearing, thermal & calibration check for MCH-0373",2026-12-23T12:00:00,,2298.13,In Progress,Low,2026-10-19T12:00:00
+604,MNT-0604,845,40,Predictive,"Routine bearing, thermal & calibration check for MCH-0845",2027-01-07T12:00:00,,2261.78,Scheduled,Medium,2026-10-21T12:00:00
+605,MNT-0605,982,23,Corrective,"Routine bearing, thermal & calibration check for MCH-0982",2026-11-18T12:00:00,2026-11-18T16:00:00,1980.19,Completed,Critical,2026-11-27T12:00:00
+606,MNT-0606,319,583,Predictive,"Routine bearing, thermal & calibration check for MCH-0319",2027-01-04T12:00:00,2027-01-04T19:00:00,2633.66,Completed,High,2026-11-07T12:00:00
+607,MNT-0607,897,948,Predictive,"Routine bearing, thermal & calibration check for MCH-0897",2026-11-30T12:00:00,,3708.81,Scheduled,High,2026-12-06T12:00:00
+608,MNT-0608,559,153,Preventive,"Routine bearing, thermal & calibration check for MCH-0559",2026-12-13T12:00:00,,1473.47,In Progress,Critical,2026-11-09T12:00:00
+609,MNT-0609,305,11,Corrective,"Routine bearing, thermal & calibration check for MCH-0305",2026-12-07T12:00:00,2026-12-07T19:00:00,2239.49,Completed,High,2026-10-29T12:00:00
+610,MNT-0610,199,154,Preventive,"Routine bearing, thermal & calibration check for MCH-0199",2026-11-21T12:00:00,2026-11-21T21:00:00,3045.8,Completed,Critical,2026-11-21T12:00:00
+611,MNT-0611,950,498,Preventive,"Routine bearing, thermal & calibration check for MCH-0950",2026-12-15T12:00:00,,3007.1,Scheduled,Critical,2026-11-14T12:00:00
+612,MNT-0612,480,318,Corrective,"Routine bearing, thermal & calibration check for MCH-0480",2026-12-24T12:00:00,,2064.03,Scheduled,Medium,2026-11-01T12:00:00
+613,MNT-0613,138,417,Preventive,"Routine bearing, thermal & calibration check for MCH-0138",2027-01-12T12:00:00,2027-01-12T21:00:00,2809.26,Completed,Low,2026-11-01T12:00:00
+614,MNT-0614,663,482,Preventive,"Routine bearing, thermal & calibration check for MCH-0663",2027-01-02T12:00:00,2027-01-02T21:00:00,727.67,Completed,Medium,2026-10-27T12:00:00
+615,MNT-0615,327,360,Corrective,"Routine bearing, thermal & calibration check for MCH-0327",2026-11-21T12:00:00,,724.43,Overdue,Low,2026-12-08T12:00:00
+616,MNT-0616,22,295,Corrective,"Routine bearing, thermal & calibration check for MCH-0022",2026-12-29T12:00:00,,1161.97,Scheduled,Medium,2026-11-18T12:00:00
+617,MNT-0617,833,707,Corrective,"Routine bearing, thermal & calibration check for MCH-0833",2027-01-07T12:00:00,,908.21,Overdue,Critical,2026-12-05T12:00:00
+618,MNT-0618,709,27,Corrective,"Routine bearing, thermal & calibration check for MCH-0709",2026-12-11T12:00:00,,4149.91,Scheduled,High,2026-10-16T12:00:00
+619,MNT-0619,485,581,Corrective,"Routine bearing, thermal & calibration check for MCH-0485",2026-12-06T12:00:00,2026-12-06T21:00:00,4083.64,Completed,Low,2026-11-26T12:00:00
+620,MNT-0620,172,227,Corrective,"Routine bearing, thermal & calibration check for MCH-0172",2026-12-06T12:00:00,2026-12-06T22:00:00,1018.89,Completed,Medium,2026-11-22T12:00:00
+621,MNT-0621,644,965,Predictive,"Routine bearing, thermal & calibration check for MCH-0644",2026-12-11T12:00:00,,631.91,Overdue,Critical,2026-12-12T12:00:00
+622,MNT-0622,126,413,Predictive,"Routine bearing, thermal & calibration check for MCH-0126",2026-11-30T12:00:00,,3491.94,Scheduled,Low,2026-11-15T12:00:00
+623,MNT-0623,729,542,Preventive,"Routine bearing, thermal & calibration check for MCH-0729",2026-11-26T12:00:00,,2237.19,In Progress,Low,2026-10-25T12:00:00
+624,MNT-0624,97,850,Corrective,"Routine bearing, thermal & calibration check for MCH-0097",2026-12-26T12:00:00,,3607.06,Scheduled,Medium,2026-10-31T12:00:00
+625,MNT-0625,894,210,Predictive,"Routine bearing, thermal & calibration check for MCH-0894",2027-01-06T12:00:00,,1639.69,Scheduled,Low,2026-11-23T12:00:00
+626,MNT-0626,255,477,Predictive,"Routine bearing, thermal & calibration check for MCH-0255",2027-01-06T12:00:00,,810.75,Scheduled,High,2026-12-06T12:00:00
+627,MNT-0627,60,615,Preventive,"Routine bearing, thermal & calibration check for MCH-0060",2026-12-02T12:00:00,,3464.5,In Progress,Critical,2026-12-02T12:00:00
+628,MNT-0628,695,765,Preventive,"Routine bearing, thermal & calibration check for MCH-0695",2027-01-12T12:00:00,2027-01-12T21:00:00,1371.66,Completed,Medium,2026-11-22T12:00:00
+629,MNT-0629,806,379,Predictive,"Routine bearing, thermal & calibration check for MCH-0806",2027-01-09T12:00:00,2027-01-09T21:00:00,1105.78,Completed,High,2026-12-02T12:00:00
+630,MNT-0630,948,802,Preventive,"Routine bearing, thermal & calibration check for MCH-0948",2026-12-14T12:00:00,,3563.19,Scheduled,Medium,2026-11-21T12:00:00
+631,MNT-0631,828,797,Corrective,"Routine bearing, thermal & calibration check for MCH-0828",2026-12-12T12:00:00,,3382.72,In Progress,Medium,2026-11-23T12:00:00
+632,MNT-0632,365,714,Preventive,"Routine bearing, thermal & calibration check for MCH-0365",2027-01-01T12:00:00,,3739.26,In Progress,Low,2026-11-26T12:00:00
+633,MNT-0633,567,869,Preventive,"Routine bearing, thermal & calibration check for MCH-0567",2026-11-27T12:00:00,,4371.36,In Progress,High,2026-11-21T12:00:00
+634,MNT-0634,947,358,Preventive,"Routine bearing, thermal & calibration check for MCH-0947",2026-12-21T12:00:00,2026-12-21T19:00:00,2352.08,Completed,Medium,2026-10-16T12:00:00
+635,MNT-0635,467,376,Corrective,"Routine bearing, thermal & calibration check for MCH-0467",2026-12-10T12:00:00,2026-12-10T18:00:00,378.32,Completed,Critical,2026-11-14T12:00:00
+636,MNT-0636,550,754,Corrective,"Routine bearing, thermal & calibration check for MCH-0550",2026-12-23T12:00:00,,653.13,Scheduled,Low,2026-11-22T12:00:00
+637,MNT-0637,256,205,Predictive,"Routine bearing, thermal & calibration check for MCH-0256",2026-12-27T12:00:00,2026-12-27T18:00:00,4438.95,Completed,High,2026-10-28T12:00:00
+638,MNT-0638,474,254,Preventive,"Routine bearing, thermal & calibration check for MCH-0474",2026-12-05T12:00:00,2026-12-05T22:00:00,923.48,Completed,High,2026-10-16T12:00:00
+639,MNT-0639,131,276,Predictive,"Routine bearing, thermal & calibration check for MCH-0131",2026-12-27T12:00:00,,2106.17,Scheduled,Low,2026-10-20T12:00:00
+640,MNT-0640,794,963,Predictive,"Routine bearing, thermal & calibration check for MCH-0794",2026-11-30T12:00:00,,1101.0,In Progress,Low,2026-10-27T12:00:00
+641,MNT-0641,549,598,Preventive,"Routine bearing, thermal & calibration check for MCH-0549",2026-11-20T12:00:00,2026-11-20T22:00:00,898.14,Completed,High,2026-11-27T12:00:00
+642,MNT-0642,926,321,Preventive,"Routine bearing, thermal & calibration check for MCH-0926",2026-12-29T12:00:00,,701.61,In Progress,Low,2026-10-29T12:00:00
+643,MNT-0643,280,612,Preventive,"Routine bearing, thermal & calibration check for MCH-0280",2026-12-16T12:00:00,2026-12-16T19:00:00,2504.72,Completed,Critical,2026-12-08T12:00:00
+644,MNT-0644,485,92,Preventive,"Routine bearing, thermal & calibration check for MCH-0485",2026-12-23T12:00:00,,3859.82,Scheduled,Critical,2026-11-16T12:00:00
+645,MNT-0645,163,236,Preventive,"Routine bearing, thermal & calibration check for MCH-0163",2027-01-01T12:00:00,2027-01-01T23:00:00,2262.78,Completed,Medium,2026-12-10T12:00:00
+646,MNT-0646,258,512,Preventive,"Routine bearing, thermal & calibration check for MCH-0258",2027-01-09T12:00:00,2027-01-09T15:00:00,567.39,Completed,Low,2026-11-01T12:00:00
+647,MNT-0647,75,61,Corrective,"Routine bearing, thermal & calibration check for MCH-0075",2026-11-16T12:00:00,,2657.92,Scheduled,Critical,2026-11-03T12:00:00
+648,MNT-0648,156,922,Predictive,"Routine bearing, thermal & calibration check for MCH-0156",2027-01-01T12:00:00,,4063.48,Scheduled,Critical,2026-12-05T12:00:00
+649,MNT-0649,293,49,Predictive,"Routine bearing, thermal & calibration check for MCH-0293",2026-11-23T12:00:00,,1949.52,In Progress,Medium,2026-11-05T12:00:00
+650,MNT-0650,882,765,Predictive,"Routine bearing, thermal & calibration check for MCH-0882",2026-12-07T12:00:00,2026-12-07T17:00:00,4433.77,Completed,High,2026-12-07T12:00:00
+651,MNT-0651,501,500,Predictive,"Routine bearing, thermal & calibration check for MCH-0501",2027-01-03T12:00:00,,4040.44,In Progress,Critical,2026-11-23T12:00:00
+652,MNT-0652,380,928,Preventive,"Routine bearing, thermal & calibration check for MCH-0380",2026-11-23T12:00:00,,1505.01,In Progress,Critical,2026-11-14T12:00:00
+653,MNT-0653,964,483,Corrective,"Routine bearing, thermal & calibration check for MCH-0964",2027-01-05T12:00:00,2027-01-05T16:00:00,2245.99,Completed,Medium,2026-11-10T12:00:00
+654,MNT-0654,230,314,Predictive,"Routine bearing, thermal & calibration check for MCH-0230",2026-12-21T12:00:00,,3462.72,Scheduled,Medium,2026-11-15T12:00:00
+655,MNT-0655,970,238,Corrective,"Routine bearing, thermal & calibration check for MCH-0970",2027-01-03T12:00:00,,552.1,Overdue,High,2026-11-02T12:00:00
+656,MNT-0656,212,139,Corrective,"Routine bearing, thermal & calibration check for MCH-0212",2026-12-15T12:00:00,2026-12-15T21:00:00,242.06,Completed,Low,2026-11-28T12:00:00
+657,MNT-0657,185,755,Corrective,"Routine bearing, thermal & calibration check for MCH-0185",2026-11-14T12:00:00,,465.55,In Progress,Medium,2026-11-22T12:00:00
+658,MNT-0658,979,509,Corrective,"Routine bearing, thermal & calibration check for MCH-0979",2026-12-04T12:00:00,,3111.29,Scheduled,Medium,2026-10-17T12:00:00
+659,MNT-0659,91,159,Preventive,"Routine bearing, thermal & calibration check for MCH-0091",2026-11-16T12:00:00,,4075.44,Overdue,High,2026-11-13T12:00:00
+660,MNT-0660,575,55,Corrective,"Routine bearing, thermal & calibration check for MCH-0575",2026-12-21T12:00:00,,3295.9,Scheduled,Critical,2026-11-06T12:00:00
+661,MNT-0661,558,705,Corrective,"Routine bearing, thermal & calibration check for MCH-0558",2026-12-13T12:00:00,2026-12-13T15:00:00,4099.44,Completed,Critical,2026-11-17T12:00:00
+662,MNT-0662,323,294,Corrective,"Routine bearing, thermal & calibration check for MCH-0323",2026-11-17T12:00:00,,539.51,In Progress,Critical,2026-12-01T12:00:00
+663,MNT-0663,458,359,Corrective,"Routine bearing, thermal & calibration check for MCH-0458",2026-11-16T12:00:00,,3547.67,In Progress,Critical,2026-11-29T12:00:00
+664,MNT-0664,866,361,Predictive,"Routine bearing, thermal & calibration check for MCH-0866",2026-11-14T12:00:00,,3679.26,Scheduled,Medium,2026-11-20T12:00:00
+665,MNT-0665,982,789,Predictive,"Routine bearing, thermal & calibration check for MCH-0982",2026-11-15T12:00:00,,3311.86,Scheduled,Medium,2026-12-10T12:00:00
+666,MNT-0666,1000,167,Predictive,"Routine bearing, thermal & calibration check for MCH-1000",2026-12-31T12:00:00,2026-12-31T22:00:00,4002.44,Completed,High,2026-11-14T12:00:00
+667,MNT-0667,735,708,Predictive,"Routine bearing, thermal & calibration check for MCH-0735",2026-12-07T12:00:00,,1149.06,Overdue,Critical,2026-11-26T12:00:00
+668,MNT-0668,415,513,Corrective,"Routine bearing, thermal & calibration check for MCH-0415",2026-12-07T12:00:00,,1603.3,In Progress,Medium,2026-11-21T12:00:00
+669,MNT-0669,989,178,Corrective,"Routine bearing, thermal & calibration check for MCH-0989",2026-12-07T12:00:00,,3225.66,In Progress,Low,2026-10-25T12:00:00
+670,MNT-0670,647,332,Corrective,"Routine bearing, thermal & calibration check for MCH-0647",2026-12-28T12:00:00,2026-12-28T16:00:00,733.56,Completed,High,2026-11-03T12:00:00
+671,MNT-0671,113,869,Predictive,"Routine bearing, thermal & calibration check for MCH-0113",2026-12-21T12:00:00,,650.09,Overdue,Critical,2026-12-02T12:00:00
+672,MNT-0672,961,590,Preventive,"Routine bearing, thermal & calibration check for MCH-0961",2026-11-30T12:00:00,,291.48,Scheduled,High,2026-12-02T12:00:00
+673,MNT-0673,856,599,Preventive,"Routine bearing, thermal & calibration check for MCH-0856",2026-12-06T12:00:00,2026-12-06T14:00:00,692.44,Completed,Critical,2026-11-23T12:00:00
+674,MNT-0674,608,661,Corrective,"Routine bearing, thermal & calibration check for MCH-0608",2027-01-12T12:00:00,,3735.34,Overdue,Medium,2026-11-22T12:00:00
+675,MNT-0675,351,631,Preventive,"Routine bearing, thermal & calibration check for MCH-0351",2026-12-28T12:00:00,,2869.46,Overdue,Medium,2026-10-23T12:00:00
+676,MNT-0676,132,780,Predictive,"Routine bearing, thermal & calibration check for MCH-0132",2026-11-16T12:00:00,,2178.4,In Progress,Medium,2026-11-02T12:00:00
+677,MNT-0677,77,689,Predictive,"Routine bearing, thermal & calibration check for MCH-0077",2026-12-12T12:00:00,,208.96,Scheduled,Medium,2026-11-04T12:00:00
+678,MNT-0678,581,699,Predictive,"Routine bearing, thermal & calibration check for MCH-0581",2026-12-23T12:00:00,2026-12-23T16:00:00,2520.67,Completed,Medium,2026-12-01T12:00:00
+679,MNT-0679,112,326,Corrective,"Routine bearing, thermal & calibration check for MCH-0112",2026-11-15T12:00:00,,245.32,Scheduled,Critical,2026-12-11T12:00:00
+680,MNT-0680,159,327,Predictive,"Routine bearing, thermal & calibration check for MCH-0159",2026-11-15T12:00:00,,751.96,Scheduled,Medium,2026-10-27T12:00:00
+681,MNT-0681,560,84,Corrective,"Routine bearing, thermal & calibration check for MCH-0560",2026-12-08T12:00:00,2026-12-08T15:00:00,3673.56,Completed,High,2026-10-17T12:00:00
+682,MNT-0682,375,147,Predictive,"Routine bearing, thermal & calibration check for MCH-0375",2026-11-28T12:00:00,2026-11-28T18:00:00,2041.79,Completed,Low,2026-10-20T12:00:00
+683,MNT-0683,363,234,Preventive,"Routine bearing, thermal & calibration check for MCH-0363",2026-12-13T12:00:00,2026-12-13T15:00:00,2948.64,Completed,Low,2026-11-04T12:00:00
+684,MNT-0684,383,358,Preventive,"Routine bearing, thermal & calibration check for MCH-0383",2026-12-20T12:00:00,,1430.58,Scheduled,High,2026-11-02T12:00:00
+685,MNT-0685,812,836,Corrective,"Routine bearing, thermal & calibration check for MCH-0812",2027-01-12T12:00:00,2027-01-12T23:00:00,1453.26,Completed,High,2026-11-03T12:00:00
+686,MNT-0686,785,292,Preventive,"Routine bearing, thermal & calibration check for MCH-0785",2027-01-01T12:00:00,,2300.1,Scheduled,Medium,2026-10-24T12:00:00
+687,MNT-0687,88,684,Preventive,"Routine bearing, thermal & calibration check for MCH-0088",2026-12-31T12:00:00,,1940.31,In Progress,High,2026-11-13T12:00:00
+688,MNT-0688,209,880,Corrective,"Routine bearing, thermal & calibration check for MCH-0209",2026-12-21T12:00:00,2026-12-21T16:00:00,558.31,Completed,Critical,2026-11-18T12:00:00
+689,MNT-0689,747,984,Predictive,"Routine bearing, thermal & calibration check for MCH-0747",2026-11-30T12:00:00,,2387.37,In Progress,Medium,2026-11-29T12:00:00
+690,MNT-0690,140,668,Preventive,"Routine bearing, thermal & calibration check for MCH-0140",2026-11-26T12:00:00,,3374.25,Scheduled,Medium,2026-12-07T12:00:00
+691,MNT-0691,522,649,Preventive,"Routine bearing, thermal & calibration check for MCH-0522",2026-11-28T12:00:00,,2462.39,Overdue,Medium,2026-11-14T12:00:00
+692,MNT-0692,240,955,Predictive,"Routine bearing, thermal & calibration check for MCH-0240",2026-11-18T12:00:00,,663.77,In Progress,Critical,2026-10-21T12:00:00
+693,MNT-0693,256,369,Predictive,"Routine bearing, thermal & calibration check for MCH-0256",2027-01-10T12:00:00,,4154.3,Scheduled,Critical,2026-11-13T12:00:00
+694,MNT-0694,119,817,Corrective,"Routine bearing, thermal & calibration check for MCH-0119",2027-01-02T12:00:00,2027-01-02T17:00:00,4008.43,Completed,Medium,2026-10-17T12:00:00
+695,MNT-0695,379,186,Predictive,"Routine bearing, thermal & calibration check for MCH-0379",2026-11-30T12:00:00,,2814.74,Overdue,Medium,2026-11-13T12:00:00
+696,MNT-0696,356,651,Preventive,"Routine bearing, thermal & calibration check for MCH-0356",2026-12-21T12:00:00,,1949.84,Overdue,Low,2026-10-24T12:00:00
+697,MNT-0697,796,855,Corrective,"Routine bearing, thermal & calibration check for MCH-0796",2027-01-10T12:00:00,,1347.74,Scheduled,Critical,2026-11-16T12:00:00
+698,MNT-0698,511,787,Preventive,"Routine bearing, thermal & calibration check for MCH-0511",2026-12-27T12:00:00,,864.8,In Progress,Low,2026-11-04T12:00:00
+699,MNT-0699,796,753,Corrective,"Routine bearing, thermal & calibration check for MCH-0796",2026-12-18T12:00:00,2026-12-18T14:00:00,3930.75,Completed,Critical,2026-12-05T12:00:00
+700,MNT-0700,826,427,Preventive,"Routine bearing, thermal & calibration check for MCH-0826",2026-12-19T12:00:00,2026-12-19T15:00:00,1024.11,Completed,Critical,2026-10-28T12:00:00
+701,MNT-0701,786,52,Corrective,"Routine bearing, thermal & calibration check for MCH-0786",2027-01-09T12:00:00,2027-01-09T21:00:00,520.54,Completed,High,2026-11-21T12:00:00
+702,MNT-0702,937,101,Preventive,"Routine bearing, thermal & calibration check for MCH-0937",2027-01-08T12:00:00,2027-01-08T20:00:00,1781.65,Completed,High,2026-10-22T12:00:00
+703,MNT-0703,427,351,Preventive,"Routine bearing, thermal & calibration check for MCH-0427",2026-12-04T12:00:00,,2191.13,Scheduled,High,2026-11-15T12:00:00
+704,MNT-0704,644,556,Preventive,"Routine bearing, thermal & calibration check for MCH-0644",2026-12-16T12:00:00,2026-12-16T17:00:00,2302.37,Completed,Low,2026-12-04T12:00:00
+705,MNT-0705,973,461,Predictive,"Routine bearing, thermal & calibration check for MCH-0973",2026-12-19T12:00:00,,658.09,Overdue,Medium,2026-11-11T12:00:00
+706,MNT-0706,518,154,Corrective,"Routine bearing, thermal & calibration check for MCH-0518",2027-01-05T12:00:00,,1369.88,Overdue,High,2026-11-12T12:00:00
+707,MNT-0707,163,630,Preventive,"Routine bearing, thermal & calibration check for MCH-0163",2026-11-22T12:00:00,2026-11-22T17:00:00,1133.57,Completed,High,2026-12-06T12:00:00
+708,MNT-0708,657,759,Corrective,"Routine bearing, thermal & calibration check for MCH-0657",2026-12-07T12:00:00,2026-12-07T16:00:00,3674.05,Completed,Low,2026-12-04T12:00:00
+709,MNT-0709,549,432,Predictive,"Routine bearing, thermal & calibration check for MCH-0549",2026-12-22T12:00:00,2026-12-22T23:00:00,1015.49,Completed,Critical,2026-11-15T12:00:00
+710,MNT-0710,877,633,Corrective,"Routine bearing, thermal & calibration check for MCH-0877",2027-01-01T12:00:00,,628.92,Overdue,High,2026-11-07T12:00:00
+711,MNT-0711,532,285,Corrective,"Routine bearing, thermal & calibration check for MCH-0532",2026-12-23T12:00:00,,2320.48,Scheduled,Low,2026-11-19T12:00:00
+712,MNT-0712,391,615,Preventive,"Routine bearing, thermal & calibration check for MCH-0391",2027-01-09T12:00:00,,3207.55,In Progress,Low,2026-11-24T12:00:00
+713,MNT-0713,966,999,Predictive,"Routine bearing, thermal & calibration check for MCH-0966",2027-01-03T12:00:00,2027-01-03T22:00:00,3314.73,Completed,High,2026-10-26T12:00:00
+714,MNT-0714,639,647,Corrective,"Routine bearing, thermal & calibration check for MCH-0639",2026-12-07T12:00:00,,2829.93,Scheduled,High,2026-10-22T12:00:00
+715,MNT-0715,742,76,Predictive,"Routine bearing, thermal & calibration check for MCH-0742",2027-01-08T12:00:00,,624.25,Scheduled,Critical,2026-11-09T12:00:00
+716,MNT-0716,234,950,Corrective,"Routine bearing, thermal & calibration check for MCH-0234",2026-12-25T12:00:00,2026-12-25T20:00:00,2580.39,Completed,Low,2026-11-11T12:00:00
+717,MNT-0717,198,567,Predictive,"Routine bearing, thermal & calibration check for MCH-0198",2026-12-14T12:00:00,,1659.73,Scheduled,Low,2026-10-29T12:00:00
+718,MNT-0718,676,470,Preventive,"Routine bearing, thermal & calibration check for MCH-0676",2026-12-20T12:00:00,2026-12-20T16:00:00,1271.84,Completed,High,2026-11-14T12:00:00
+719,MNT-0719,170,526,Corrective,"Routine bearing, thermal & calibration check for MCH-0170",2027-01-09T12:00:00,,3857.47,In Progress,Critical,2026-11-16T12:00:00
+720,MNT-0720,745,895,Predictive,"Routine bearing, thermal & calibration check for MCH-0745",2026-12-08T12:00:00,,1560.84,In Progress,High,2026-10-30T12:00:00
+721,MNT-0721,567,39,Corrective,"Routine bearing, thermal & calibration check for MCH-0567",2026-12-29T12:00:00,2026-12-29T23:00:00,4465.49,Completed,High,2026-12-08T12:00:00
+722,MNT-0722,128,763,Corrective,"Routine bearing, thermal & calibration check for MCH-0128",2026-12-25T12:00:00,2026-12-25T23:00:00,821.61,Completed,Critical,2026-11-18T12:00:00
+723,MNT-0723,692,999,Preventive,"Routine bearing, thermal & calibration check for MCH-0692",2026-12-19T12:00:00,2026-12-19T23:00:00,4424.87,Completed,High,2026-11-12T12:00:00
+724,MNT-0724,144,363,Predictive,"Routine bearing, thermal & calibration check for MCH-0144",2026-12-13T12:00:00,2026-12-13T14:00:00,3096.68,Completed,Medium,2026-10-22T12:00:00
+725,MNT-0725,920,435,Corrective,"Routine bearing, thermal & calibration check for MCH-0920",2026-12-20T12:00:00,,346.76,In Progress,Low,2026-11-13T12:00:00
+726,MNT-0726,360,612,Predictive,"Routine bearing, thermal & calibration check for MCH-0360",2026-11-19T12:00:00,,192.07,Overdue,Low,2026-10-24T12:00:00
+727,MNT-0727,13,160,Corrective,"Routine bearing, thermal & calibration check for MCH-0013",2026-12-23T12:00:00,2026-12-23T19:00:00,2603.37,Completed,Low,2026-11-14T12:00:00
+728,MNT-0728,344,8,Preventive,"Routine bearing, thermal & calibration check for MCH-0344",2026-11-15T12:00:00,,3392.35,Scheduled,Low,2026-11-29T12:00:00
+729,MNT-0729,243,408,Preventive,"Routine bearing, thermal & calibration check for MCH-0243",2026-12-22T12:00:00,,2595.51,Scheduled,High,2026-12-11T12:00:00
+730,MNT-0730,431,753,Predictive,"Routine bearing, thermal & calibration check for MCH-0431",2026-12-19T12:00:00,,3182.57,Scheduled,Medium,2026-10-21T12:00:00
+731,MNT-0731,573,570,Preventive,"Routine bearing, thermal & calibration check for MCH-0573",2026-12-17T12:00:00,2026-12-17T16:00:00,2037.75,Completed,Low,2026-11-18T12:00:00
+732,MNT-0732,150,491,Predictive,"Routine bearing, thermal & calibration check for MCH-0150",2027-01-10T12:00:00,2027-01-10T18:00:00,2076.59,Completed,High,2026-10-21T12:00:00
+733,MNT-0733,211,835,Predictive,"Routine bearing, thermal & calibration check for MCH-0211",2026-12-27T12:00:00,2026-12-27T22:00:00,4105.63,Completed,Low,2026-12-06T12:00:00
+734,MNT-0734,296,625,Predictive,"Routine bearing, thermal & calibration check for MCH-0296",2026-12-19T12:00:00,,3026.87,Scheduled,Critical,2026-12-11T12:00:00
+735,MNT-0735,206,362,Corrective,"Routine bearing, thermal & calibration check for MCH-0206",2026-12-19T12:00:00,2026-12-19T23:00:00,4223.85,Completed,Low,2026-10-26T12:00:00
+736,MNT-0736,846,48,Preventive,"Routine bearing, thermal & calibration check for MCH-0846",2026-12-18T12:00:00,2026-12-18T17:00:00,2987.17,Completed,Medium,2026-10-20T12:00:00
+737,MNT-0737,28,876,Predictive,"Routine bearing, thermal & calibration check for MCH-0028",2026-12-13T12:00:00,,4086.06,Scheduled,Low,2026-12-04T12:00:00
+738,MNT-0738,497,662,Predictive,"Routine bearing, thermal & calibration check for MCH-0497",2026-12-20T12:00:00,,4490.55,Scheduled,Low,2026-11-26T12:00:00
+739,MNT-0739,935,687,Predictive,"Routine bearing, thermal & calibration check for MCH-0935",2026-12-05T12:00:00,,204.13,Scheduled,Medium,2026-10-21T12:00:00
+740,MNT-0740,339,553,Predictive,"Routine bearing, thermal & calibration check for MCH-0339",2026-12-18T12:00:00,,239.34,Scheduled,Low,2026-11-01T12:00:00
+741,MNT-0741,166,763,Predictive,"Routine bearing, thermal & calibration check for MCH-0166",2026-12-25T12:00:00,,1366.96,In Progress,Medium,2026-11-05T12:00:00
+742,MNT-0742,309,689,Preventive,"Routine bearing, thermal & calibration check for MCH-0309",2026-12-14T12:00:00,,3739.84,In Progress,Critical,2026-12-06T12:00:00
+743,MNT-0743,600,867,Preventive,"Routine bearing, thermal & calibration check for MCH-0600",2026-12-14T12:00:00,2026-12-14T18:00:00,2372.15,Completed,Critical,2026-12-06T12:00:00
+744,MNT-0744,403,648,Predictive,"Routine bearing, thermal & calibration check for MCH-0403",2026-12-04T12:00:00,,3950.92,Scheduled,Low,2026-11-18T12:00:00
+745,MNT-0745,305,108,Predictive,"Routine bearing, thermal & calibration check for MCH-0305",2026-12-08T12:00:00,,1475.64,In Progress,Low,2026-11-16T12:00:00
+746,MNT-0746,657,928,Preventive,"Routine bearing, thermal & calibration check for MCH-0657",2027-01-01T12:00:00,,889.93,Scheduled,High,2026-11-04T12:00:00
+747,MNT-0747,255,393,Predictive,"Routine bearing, thermal & calibration check for MCH-0255",2026-11-20T12:00:00,,871.99,Scheduled,Medium,2026-11-21T12:00:00
+748,MNT-0748,407,43,Predictive,"Routine bearing, thermal & calibration check for MCH-0407",2026-12-30T12:00:00,2026-12-30T20:00:00,410.15,Completed,Low,2026-11-12T12:00:00
+749,MNT-0749,56,626,Corrective,"Routine bearing, thermal & calibration check for MCH-0056",2026-12-28T12:00:00,,1879.78,Scheduled,Medium,2026-10-28T12:00:00
+750,MNT-0750,2,246,Predictive,"Routine bearing, thermal & calibration check for MCH-0002",2026-12-31T12:00:00,,283.27,Scheduled,High,2026-10-29T12:00:00
+751,MNT-0751,777,816,Predictive,"Routine bearing, thermal & calibration check for MCH-0777",2026-11-27T12:00:00,2026-11-27T22:00:00,4016.1,Completed,High,2026-11-07T12:00:00
+752,MNT-0752,90,647,Corrective,"Routine bearing, thermal & calibration check for MCH-0090",2026-11-20T12:00:00,,3950.29,Scheduled,High,2026-10-17T12:00:00
+753,MNT-0753,476,292,Predictive,"Routine bearing, thermal & calibration check for MCH-0476",2026-12-07T12:00:00,2026-12-07T16:00:00,433.08,Completed,Low,2026-11-10T12:00:00
+754,MNT-0754,611,644,Predictive,"Routine bearing, thermal & calibration check for MCH-0611",2026-12-24T12:00:00,2026-12-24T23:00:00,3099.11,Completed,High,2026-12-01T12:00:00
+755,MNT-0755,465,435,Preventive,"Routine bearing, thermal & calibration check for MCH-0465",2027-01-10T12:00:00,,3154.39,Scheduled,Low,2026-11-12T12:00:00
+756,MNT-0756,57,936,Corrective,"Routine bearing, thermal & calibration check for MCH-0057",2026-12-24T12:00:00,,437.89,Scheduled,High,2026-10-19T12:00:00
+757,MNT-0757,308,18,Preventive,"Routine bearing, thermal & calibration check for MCH-0308",2026-12-20T12:00:00,,1111.46,Overdue,Critical,2026-10-22T12:00:00
+758,MNT-0758,39,753,Predictive,"Routine bearing, thermal & calibration check for MCH-0039",2026-12-21T12:00:00,,1414.9,Scheduled,Critical,2026-11-15T12:00:00
+759,MNT-0759,533,891,Predictive,"Routine bearing, thermal & calibration check for MCH-0533",2026-11-29T12:00:00,,3145.37,Scheduled,Low,2026-12-13T12:00:00
+760,MNT-0760,896,992,Corrective,"Routine bearing, thermal & calibration check for MCH-0896",2026-11-19T12:00:00,,3576.9,In Progress,Low,2026-10-27T12:00:00
+761,MNT-0761,157,918,Predictive,"Routine bearing, thermal & calibration check for MCH-0157",2026-12-03T12:00:00,2026-12-03T16:00:00,1071.26,Completed,High,2026-11-22T12:00:00
+762,MNT-0762,543,76,Predictive,"Routine bearing, thermal & calibration check for MCH-0543",2026-11-22T12:00:00,,3608.47,In Progress,Critical,2026-10-29T12:00:00
+763,MNT-0763,738,997,Corrective,"Routine bearing, thermal & calibration check for MCH-0738",2026-11-22T12:00:00,,2057.66,In Progress,Critical,2026-10-19T12:00:00
+764,MNT-0764,136,134,Predictive,"Routine bearing, thermal & calibration check for MCH-0136",2026-12-14T12:00:00,,2476.16,In Progress,Medium,2026-12-13T12:00:00
+765,MNT-0765,564,861,Preventive,"Routine bearing, thermal & calibration check for MCH-0564",2027-01-11T12:00:00,,1039.43,Scheduled,Low,2026-11-28T12:00:00
+766,MNT-0766,225,439,Corrective,"Routine bearing, thermal & calibration check for MCH-0225",2027-01-12T12:00:00,2027-01-12T22:00:00,2131.23,Completed,Critical,2026-11-05T12:00:00
+767,MNT-0767,723,244,Corrective,"Routine bearing, thermal & calibration check for MCH-0723",2026-12-11T12:00:00,2026-12-11T19:00:00,2084.74,Completed,Critical,2026-11-21T12:00:00
+768,MNT-0768,62,769,Corrective,"Routine bearing, thermal & calibration check for MCH-0062",2027-01-07T12:00:00,,2045.2,In Progress,Critical,2026-10-30T12:00:00
+769,MNT-0769,56,268,Predictive,"Routine bearing, thermal & calibration check for MCH-0056",2027-01-04T12:00:00,,185.92,Scheduled,Critical,2026-12-05T12:00:00
+770,MNT-0770,324,114,Preventive,"Routine bearing, thermal & calibration check for MCH-0324",2026-11-20T12:00:00,,3160.53,In Progress,Medium,2026-12-04T12:00:00
+771,MNT-0771,289,818,Corrective,"Routine bearing, thermal & calibration check for MCH-0289",2026-12-07T12:00:00,2026-12-07T21:00:00,3304.37,Completed,Medium,2026-10-17T12:00:00
+772,MNT-0772,995,588,Preventive,"Routine bearing, thermal & calibration check for MCH-0995",2027-01-10T12:00:00,,1341.42,In Progress,Critical,2026-10-19T12:00:00
+773,MNT-0773,146,469,Predictive,"Routine bearing, thermal & calibration check for MCH-0146",2026-11-23T12:00:00,2026-11-23T21:00:00,622.14,Completed,Medium,2026-10-22T12:00:00
+774,MNT-0774,271,341,Preventive,"Routine bearing, thermal & calibration check for MCH-0271",2026-11-20T12:00:00,,2830.11,Scheduled,Medium,2026-11-12T12:00:00
+775,MNT-0775,575,596,Corrective,"Routine bearing, thermal & calibration check for MCH-0575",2027-01-07T12:00:00,,2649.71,Scheduled,Critical,2026-10-28T12:00:00
+776,MNT-0776,803,852,Corrective,"Routine bearing, thermal & calibration check for MCH-0803",2026-12-22T12:00:00,,3890.73,Scheduled,Medium,2026-12-09T12:00:00
+777,MNT-0777,74,591,Corrective,"Routine bearing, thermal & calibration check for MCH-0074",2026-12-16T12:00:00,,4403.85,Scheduled,Medium,2026-11-30T12:00:00
+778,MNT-0778,596,940,Predictive,"Routine bearing, thermal & calibration check for MCH-0596",2026-12-12T12:00:00,,4118.1,In Progress,High,2026-10-25T12:00:00
+779,MNT-0779,327,383,Corrective,"Routine bearing, thermal & calibration check for MCH-0327",2026-11-16T12:00:00,,970.14,Scheduled,Critical,2026-11-30T12:00:00
+780,MNT-0780,309,874,Preventive,"Routine bearing, thermal & calibration check for MCH-0309",2026-12-06T12:00:00,,4417.65,In Progress,Critical,2026-10-26T12:00:00
+781,MNT-0781,509,849,Preventive,"Routine bearing, thermal & calibration check for MCH-0509",2026-12-09T12:00:00,,794.66,Overdue,High,2026-11-06T12:00:00
+782,MNT-0782,58,165,Preventive,"Routine bearing, thermal & calibration check for MCH-0058",2026-12-27T12:00:00,,3496.88,Overdue,High,2026-11-16T12:00:00
+783,MNT-0783,16,174,Predictive,"Routine bearing, thermal & calibration check for MCH-0016",2026-12-12T12:00:00,2026-12-12T23:00:00,3133.98,Completed,High,2026-11-02T12:00:00
+784,MNT-0784,313,448,Predictive,"Routine bearing, thermal & calibration check for MCH-0313",2027-01-06T12:00:00,,2766.08,Scheduled,Critical,2026-12-09T12:00:00
+785,MNT-0785,734,366,Corrective,"Routine bearing, thermal & calibration check for MCH-0734",2026-12-07T12:00:00,2026-12-07T20:00:00,234.51,Completed,Critical,2026-11-20T12:00:00
+786,MNT-0786,186,538,Corrective,"Routine bearing, thermal & calibration check for MCH-0186",2027-01-10T12:00:00,,4365.32,Scheduled,Medium,2026-10-30T12:00:00
+787,MNT-0787,276,893,Corrective,"Routine bearing, thermal & calibration check for MCH-0276",2026-12-08T12:00:00,,4415.85,In Progress,Critical,2026-12-08T12:00:00
+788,MNT-0788,643,150,Predictive,"Routine bearing, thermal & calibration check for MCH-0643",2027-01-12T12:00:00,2027-01-12T14:00:00,3415.38,Completed,Medium,2026-12-10T12:00:00
+789,MNT-0789,906,679,Corrective,"Routine bearing, thermal & calibration check for MCH-0906",2027-01-09T12:00:00,2027-01-09T22:00:00,1065.19,Completed,High,2026-10-26T12:00:00
+790,MNT-0790,243,155,Preventive,"Routine bearing, thermal & calibration check for MCH-0243",2026-12-23T12:00:00,2026-12-23T14:00:00,2694.11,Completed,High,2026-11-12T12:00:00
+791,MNT-0791,488,224,Corrective,"Routine bearing, thermal & calibration check for MCH-0488",2026-11-20T12:00:00,2026-11-20T23:00:00,2630.84,Completed,Low,2026-11-16T12:00:00
+792,MNT-0792,369,723,Corrective,"Routine bearing, thermal & calibration check for MCH-0369",2026-12-06T12:00:00,,1555.28,Scheduled,Critical,2026-11-19T12:00:00
+793,MNT-0793,700,666,Corrective,"Routine bearing, thermal & calibration check for MCH-0700",2026-11-15T12:00:00,,1348.25,Scheduled,Medium,2026-11-03T12:00:00
+794,MNT-0794,915,20,Corrective,"Routine bearing, thermal & calibration check for MCH-0915",2026-11-24T12:00:00,,3442.84,Overdue,Critical,2026-10-19T12:00:00
+795,MNT-0795,604,202,Predictive,"Routine bearing, thermal & calibration check for MCH-0604",2026-12-13T12:00:00,2026-12-13T19:00:00,2750.17,Completed,High,2026-12-08T12:00:00
+796,MNT-0796,126,171,Corrective,"Routine bearing, thermal & calibration check for MCH-0126",2026-11-25T12:00:00,2026-11-25T14:00:00,2374.61,Completed,Medium,2026-10-18T12:00:00
+797,MNT-0797,369,192,Corrective,"Routine bearing, thermal & calibration check for MCH-0369",2027-01-09T12:00:00,,2212.88,Overdue,Medium,2026-10-27T12:00:00
+798,MNT-0798,28,639,Predictive,"Routine bearing, thermal & calibration check for MCH-0028",2026-12-13T12:00:00,2026-12-13T16:00:00,430.15,Completed,Medium,2026-10-23T12:00:00
+799,MNT-0799,165,814,Preventive,"Routine bearing, thermal & calibration check for MCH-0165",2027-01-11T12:00:00,2027-01-11T14:00:00,3770.29,Completed,Critical,2026-11-07T12:00:00
+800,MNT-0800,508,22,Preventive,"Routine bearing, thermal & calibration check for MCH-0508",2026-12-30T12:00:00,2026-12-30T21:00:00,2274.99,Completed,High,2026-10-19T12:00:00
+801,MNT-0801,666,526,Preventive,"Routine bearing, thermal & calibration check for MCH-0666",2026-12-05T12:00:00,2026-12-05T16:00:00,333.88,Completed,Critical,2026-11-07T12:00:00
+802,MNT-0802,412,46,Predictive,"Routine bearing, thermal & calibration check for MCH-0412",2026-12-07T12:00:00,2026-12-07T21:00:00,717.69,Completed,High,2026-11-01T12:00:00
+803,MNT-0803,14,13,Corrective,"Routine bearing, thermal & calibration check for MCH-0014",2027-01-07T12:00:00,,1327.1,Scheduled,Critical,2026-12-06T12:00:00
+804,MNT-0804,583,523,Predictive,"Routine bearing, thermal & calibration check for MCH-0583",2027-01-03T12:00:00,2027-01-03T23:00:00,381.43,Completed,High,2026-10-30T12:00:00
+805,MNT-0805,923,561,Corrective,"Routine bearing, thermal & calibration check for MCH-0923",2026-11-27T12:00:00,,1692.35,Scheduled,Medium,2026-11-12T12:00:00
+806,MNT-0806,454,754,Corrective,"Routine bearing, thermal & calibration check for MCH-0454",2026-11-23T12:00:00,2026-11-23T23:00:00,815.85,Completed,Medium,2026-11-04T12:00:00
+807,MNT-0807,146,778,Preventive,"Routine bearing, thermal & calibration check for MCH-0146",2026-12-28T12:00:00,,2143.08,In Progress,Critical,2026-10-16T12:00:00
+808,MNT-0808,796,633,Predictive,"Routine bearing, thermal & calibration check for MCH-0796",2026-11-22T12:00:00,,352.18,Scheduled,Low,2026-11-29T12:00:00
+809,MNT-0809,698,408,Predictive,"Routine bearing, thermal & calibration check for MCH-0698",2027-01-12T12:00:00,,589.53,In Progress,Critical,2026-10-22T12:00:00
+810,MNT-0810,865,107,Corrective,"Routine bearing, thermal & calibration check for MCH-0865",2026-12-07T12:00:00,2026-12-07T23:00:00,2383.29,Completed,High,2026-12-13T12:00:00
+811,MNT-0811,954,279,Corrective,"Routine bearing, thermal & calibration check for MCH-0954",2026-12-30T12:00:00,,1423.43,In Progress,Medium,2026-11-03T12:00:00
+812,MNT-0812,625,482,Predictive,"Routine bearing, thermal & calibration check for MCH-0625",2026-11-28T12:00:00,2026-11-28T16:00:00,3757.4,Completed,Medium,2026-11-19T12:00:00
+813,MNT-0813,926,668,Predictive,"Routine bearing, thermal & calibration check for MCH-0926",2026-12-08T12:00:00,,2119.16,Overdue,Low,2026-10-30T12:00:00
+814,MNT-0814,983,788,Preventive,"Routine bearing, thermal & calibration check for MCH-0983",2026-11-22T12:00:00,,3673.24,Scheduled,Medium,2026-10-25T12:00:00
+815,MNT-0815,568,245,Predictive,"Routine bearing, thermal & calibration check for MCH-0568",2027-01-05T12:00:00,2027-01-05T18:00:00,1459.4,Completed,High,2026-11-26T12:00:00
+816,MNT-0816,283,326,Corrective,"Routine bearing, thermal & calibration check for MCH-0283",2026-12-24T12:00:00,,913.94,Scheduled,Critical,2026-12-13T12:00:00
+817,MNT-0817,649,995,Preventive,"Routine bearing, thermal & calibration check for MCH-0649",2026-12-31T12:00:00,2026-12-31T16:00:00,266.04,Completed,High,2026-11-19T12:00:00
+818,MNT-0818,279,502,Preventive,"Routine bearing, thermal & calibration check for MCH-0279",2026-12-08T12:00:00,,2546.44,Scheduled,High,2026-10-19T12:00:00
+819,MNT-0819,69,945,Predictive,"Routine bearing, thermal & calibration check for MCH-0069",2026-12-31T12:00:00,,3746.17,Scheduled,Critical,2026-12-11T12:00:00
+820,MNT-0820,214,1,Corrective,"Routine bearing, thermal & calibration check for MCH-0214",2026-12-31T12:00:00,,1741.36,Scheduled,Medium,2026-11-07T12:00:00
+821,MNT-0821,424,638,Corrective,"Routine bearing, thermal & calibration check for MCH-0424",2027-01-09T12:00:00,,4033.03,In Progress,Medium,2026-11-12T12:00:00
+822,MNT-0822,376,920,Corrective,"Routine bearing, thermal & calibration check for MCH-0376",2026-12-13T12:00:00,2026-12-13T15:00:00,2406.68,Completed,Low,2026-11-27T12:00:00
+823,MNT-0823,561,682,Corrective,"Routine bearing, thermal & calibration check for MCH-0561",2026-11-25T12:00:00,,4153.71,Overdue,High,2026-12-08T12:00:00
+824,MNT-0824,128,719,Predictive,"Routine bearing, thermal & calibration check for MCH-0128",2027-01-11T12:00:00,,3934.03,Scheduled,Critical,2026-12-08T12:00:00
+825,MNT-0825,109,744,Predictive,"Routine bearing, thermal & calibration check for MCH-0109",2026-12-31T12:00:00,,2432.59,Scheduled,Medium,2026-11-25T12:00:00
+826,MNT-0826,507,861,Preventive,"Routine bearing, thermal & calibration check for MCH-0507",2026-12-19T12:00:00,,1394.25,In Progress,Low,2026-10-17T12:00:00
+827,MNT-0827,242,651,Corrective,"Routine bearing, thermal & calibration check for MCH-0242",2026-11-16T12:00:00,,4448.88,Scheduled,Critical,2026-10-24T12:00:00
+828,MNT-0828,959,71,Corrective,"Routine bearing, thermal & calibration check for MCH-0959",2026-12-28T12:00:00,,3954.24,In Progress,Critical,2026-11-14T12:00:00
+829,MNT-0829,584,4,Predictive,"Routine bearing, thermal & calibration check for MCH-0584",2027-01-04T12:00:00,2027-01-04T18:00:00,2703.74,Completed,Critical,2026-10-21T12:00:00
+830,MNT-0830,527,208,Corrective,"Routine bearing, thermal & calibration check for MCH-0527",2026-12-27T12:00:00,2026-12-27T20:00:00,3573.0,Completed,Medium,2026-12-10T12:00:00
+831,MNT-0831,885,284,Preventive,"Routine bearing, thermal & calibration check for MCH-0885",2026-12-15T12:00:00,,1992.19,In Progress,High,2026-10-26T12:00:00
+832,MNT-0832,185,43,Predictive,"Routine bearing, thermal & calibration check for MCH-0185",2026-12-25T12:00:00,,3551.97,In Progress,Low,2026-10-18T12:00:00
+833,MNT-0833,678,348,Preventive,"Routine bearing, thermal & calibration check for MCH-0678",2026-12-15T12:00:00,2026-12-15T16:00:00,2724.32,Completed,Medium,2026-11-05T12:00:00
+834,MNT-0834,988,237,Preventive,"Routine bearing, thermal & calibration check for MCH-0988",2026-12-01T12:00:00,,4276.53,In Progress,Medium,2026-10-28T12:00:00
+835,MNT-0835,331,969,Predictive,"Routine bearing, thermal & calibration check for MCH-0331",2026-12-26T12:00:00,,1829.09,Scheduled,Medium,2026-11-10T12:00:00
+836,MNT-0836,86,173,Preventive,"Routine bearing, thermal & calibration check for MCH-0086",2027-01-09T12:00:00,,888.17,Overdue,Low,2026-10-24T12:00:00
+837,MNT-0837,945,818,Corrective,"Routine bearing, thermal & calibration check for MCH-0945",2026-11-20T12:00:00,2026-11-20T22:00:00,4158.39,Completed,High,2026-11-28T12:00:00
+838,MNT-0838,268,659,Corrective,"Routine bearing, thermal & calibration check for MCH-0268",2026-11-18T12:00:00,,2737.84,Scheduled,Low,2026-12-02T12:00:00
+839,MNT-0839,999,181,Predictive,"Routine bearing, thermal & calibration check for MCH-0999",2027-01-06T12:00:00,,395.26,In Progress,Low,2026-10-23T12:00:00
+840,MNT-0840,105,530,Predictive,"Routine bearing, thermal & calibration check for MCH-0105",2026-11-20T12:00:00,2026-11-20T14:00:00,3182.5,Completed,Critical,2026-10-25T12:00:00
+841,MNT-0841,936,143,Predictive,"Routine bearing, thermal & calibration check for MCH-0936",2027-01-02T12:00:00,2027-01-02T14:00:00,1203.43,Completed,Low,2026-11-22T12:00:00
+842,MNT-0842,719,122,Corrective,"Routine bearing, thermal & calibration check for MCH-0719",2027-01-01T12:00:00,2027-01-01T22:00:00,530.39,Completed,Medium,2026-11-08T12:00:00
+843,MNT-0843,629,374,Corrective,"Routine bearing, thermal & calibration check for MCH-0629",2026-12-06T12:00:00,,4481.76,Scheduled,Medium,2026-12-13T12:00:00
+844,MNT-0844,509,317,Predictive,"Routine bearing, thermal & calibration check for MCH-0509",2026-12-16T12:00:00,,4145.28,Scheduled,Low,2026-11-17T12:00:00
+845,MNT-0845,970,155,Predictive,"Routine bearing, thermal & calibration check for MCH-0970",2026-12-19T12:00:00,,3619.51,Scheduled,Medium,2026-12-13T12:00:00
+846,MNT-0846,635,148,Preventive,"Routine bearing, thermal & calibration check for MCH-0635",2026-12-09T12:00:00,,427.6,In Progress,Medium,2026-10-29T12:00:00
+847,MNT-0847,718,896,Preventive,"Routine bearing, thermal & calibration check for MCH-0718",2026-12-26T12:00:00,2026-12-26T19:00:00,1173.9,Completed,Medium,2026-12-07T12:00:00
+848,MNT-0848,107,733,Corrective,"Routine bearing, thermal & calibration check for MCH-0107",2026-12-19T12:00:00,2026-12-19T15:00:00,3164.84,Completed,Critical,2026-11-14T12:00:00
+849,MNT-0849,718,505,Predictive,"Routine bearing, thermal & calibration check for MCH-0718",2026-12-05T12:00:00,2026-12-05T16:00:00,1791.53,Completed,Critical,2026-11-28T12:00:00
+850,MNT-0850,717,360,Corrective,"Routine bearing, thermal & calibration check for MCH-0717",2026-12-15T12:00:00,,3393.42,Scheduled,Critical,2026-11-08T12:00:00
+851,MNT-0851,925,862,Predictive,"Routine bearing, thermal & calibration check for MCH-0925",2027-01-08T12:00:00,,3318.7,Scheduled,Critical,2026-12-12T12:00:00
+852,MNT-0852,413,315,Preventive,"Routine bearing, thermal & calibration check for MCH-0413",2026-11-17T12:00:00,2026-11-17T22:00:00,507.1,Completed,Medium,2026-11-09T12:00:00
+853,MNT-0853,552,173,Preventive,"Routine bearing, thermal & calibration check for MCH-0552",2026-12-16T12:00:00,2026-12-16T22:00:00,4371.72,Completed,Medium,2026-11-24T12:00:00
+854,MNT-0854,455,107,Preventive,"Routine bearing, thermal & calibration check for MCH-0455",2026-12-01T12:00:00,2026-12-01T15:00:00,2963.2,Completed,High,2026-12-02T12:00:00
+855,MNT-0855,515,999,Predictive,"Routine bearing, thermal & calibration check for MCH-0515",2026-11-29T12:00:00,2026-11-29T22:00:00,858.34,Completed,High,2026-11-26T12:00:00
+856,MNT-0856,269,868,Preventive,"Routine bearing, thermal & calibration check for MCH-0269",2026-12-19T12:00:00,2026-12-19T19:00:00,1237.69,Completed,Critical,2026-10-20T12:00:00
+857,MNT-0857,394,12,Predictive,"Routine bearing, thermal & calibration check for MCH-0394",2027-01-07T12:00:00,,4011.15,Scheduled,Low,2026-11-28T12:00:00
+858,MNT-0858,70,221,Predictive,"Routine bearing, thermal & calibration check for MCH-0070",2026-12-23T12:00:00,,840.84,Overdue,High,2026-11-26T12:00:00
+859,MNT-0859,211,654,Corrective,"Routine bearing, thermal & calibration check for MCH-0211",2027-01-04T12:00:00,,4047.22,Scheduled,Critical,2026-11-19T12:00:00
+860,MNT-0860,83,323,Preventive,"Routine bearing, thermal & calibration check for MCH-0083",2027-01-05T12:00:00,,3327.09,Scheduled,High,2026-11-20T12:00:00
+861,MNT-0861,776,711,Corrective,"Routine bearing, thermal & calibration check for MCH-0776",2026-12-31T12:00:00,,2371.25,In Progress,High,2026-10-17T12:00:00
+862,MNT-0862,947,537,Predictive,"Routine bearing, thermal & calibration check for MCH-0947",2026-11-26T12:00:00,,2361.45,In Progress,High,2026-11-04T12:00:00
+863,MNT-0863,319,46,Corrective,"Routine bearing, thermal & calibration check for MCH-0319",2027-01-02T12:00:00,,537.27,In Progress,Critical,2026-11-25T12:00:00
+864,MNT-0864,434,761,Preventive,"Routine bearing, thermal & calibration check for MCH-0434",2026-12-30T12:00:00,,1529.31,Scheduled,Low,2026-11-20T12:00:00
+865,MNT-0865,241,437,Preventive,"Routine bearing, thermal & calibration check for MCH-0241",2026-11-29T12:00:00,,3262.71,In Progress,Medium,2026-10-28T12:00:00
+866,MNT-0866,287,401,Predictive,"Routine bearing, thermal & calibration check for MCH-0287",2026-12-08T12:00:00,,2537.29,Scheduled,High,2026-11-16T12:00:00
+867,MNT-0867,941,372,Predictive,"Routine bearing, thermal & calibration check for MCH-0941",2026-12-31T12:00:00,2026-12-31T17:00:00,3994.92,Completed,Medium,2026-12-03T12:00:00
+868,MNT-0868,257,845,Corrective,"Routine bearing, thermal & calibration check for MCH-0257",2026-12-23T12:00:00,2026-12-23T21:00:00,2413.03,Completed,High,2026-11-08T12:00:00
+869,MNT-0869,70,700,Predictive,"Routine bearing, thermal & calibration check for MCH-0070",2026-12-26T12:00:00,,2419.24,In Progress,Medium,2026-11-13T12:00:00
+870,MNT-0870,310,67,Corrective,"Routine bearing, thermal & calibration check for MCH-0310",2026-11-14T12:00:00,2026-11-14T16:00:00,2796.58,Completed,Medium,2026-11-30T12:00:00
+871,MNT-0871,422,113,Corrective,"Routine bearing, thermal & calibration check for MCH-0422",2026-11-19T12:00:00,2026-11-19T20:00:00,3720.98,Completed,Low,2026-10-30T12:00:00
+872,MNT-0872,319,704,Preventive,"Routine bearing, thermal & calibration check for MCH-0319",2026-11-18T12:00:00,,783.5,Scheduled,High,2026-12-03T12:00:00
+873,MNT-0873,358,44,Predictive,"Routine bearing, thermal & calibration check for MCH-0358",2027-01-01T12:00:00,,2920.08,Scheduled,Critical,2026-12-03T12:00:00
+874,MNT-0874,868,7,Corrective,"Routine bearing, thermal & calibration check for MCH-0868",2027-01-12T12:00:00,2027-01-12T21:00:00,3181.63,Completed,Critical,2026-12-02T12:00:00
+875,MNT-0875,809,467,Preventive,"Routine bearing, thermal & calibration check for MCH-0809",2026-11-17T12:00:00,2026-11-17T18:00:00,1586.51,Completed,Critical,2026-10-21T12:00:00
+876,MNT-0876,343,244,Predictive,"Routine bearing, thermal & calibration check for MCH-0343",2026-12-24T12:00:00,,2861.87,In Progress,High,2026-11-14T12:00:00
+877,MNT-0877,319,258,Predictive,"Routine bearing, thermal & calibration check for MCH-0319",2026-11-21T12:00:00,2026-11-21T15:00:00,3374.19,Completed,Medium,2026-11-09T12:00:00
+878,MNT-0878,805,559,Preventive,"Routine bearing, thermal & calibration check for MCH-0805",2026-11-20T12:00:00,,1399.6,Scheduled,Low,2026-12-13T12:00:00
+879,MNT-0879,74,779,Predictive,"Routine bearing, thermal & calibration check for MCH-0074",2026-12-06T12:00:00,2026-12-06T21:00:00,224.97,Completed,Low,2026-12-05T12:00:00
+880,MNT-0880,471,480,Corrective,"Routine bearing, thermal & calibration check for MCH-0471",2026-12-10T12:00:00,2026-12-10T23:00:00,719.91,Completed,Low,2026-11-05T12:00:00
+881,MNT-0881,466,622,Corrective,"Routine bearing, thermal & calibration check for MCH-0466",2026-12-19T12:00:00,,1785.96,In Progress,Medium,2026-10-19T12:00:00
+882,MNT-0882,945,338,Corrective,"Routine bearing, thermal & calibration check for MCH-0945",2026-12-18T12:00:00,,427.95,Scheduled,Medium,2026-12-12T12:00:00
+883,MNT-0883,418,932,Corrective,"Routine bearing, thermal & calibration check for MCH-0418",2026-11-18T12:00:00,2026-11-18T23:00:00,204.37,Completed,High,2026-12-13T12:00:00
+884,MNT-0884,901,586,Corrective,"Routine bearing, thermal & calibration check for MCH-0901",2026-11-24T12:00:00,,2605.07,Scheduled,Low,2026-11-06T12:00:00
+885,MNT-0885,679,202,Preventive,"Routine bearing, thermal & calibration check for MCH-0679",2026-12-05T12:00:00,,2465.23,Scheduled,Low,2026-10-16T12:00:00
+886,MNT-0886,628,692,Corrective,"Routine bearing, thermal & calibration check for MCH-0628",2026-11-25T12:00:00,,4475.19,In Progress,Critical,2026-12-08T12:00:00
+887,MNT-0887,204,720,Preventive,"Routine bearing, thermal & calibration check for MCH-0204",2026-11-14T12:00:00,,4259.31,Overdue,Low,2026-12-12T12:00:00
+888,MNT-0888,430,330,Predictive,"Routine bearing, thermal & calibration check for MCH-0430",2026-12-07T12:00:00,,1370.9,Overdue,Low,2026-10-30T12:00:00
+889,MNT-0889,26,130,Corrective,"Routine bearing, thermal & calibration check for MCH-0026",2026-11-29T12:00:00,2026-11-29T22:00:00,2427.82,Completed,Medium,2026-11-20T12:00:00
+890,MNT-0890,628,458,Preventive,"Routine bearing, thermal & calibration check for MCH-0628",2026-11-19T12:00:00,,4116.95,Scheduled,Medium,2026-10-23T12:00:00
+891,MNT-0891,964,318,Predictive,"Routine bearing, thermal & calibration check for MCH-0964",2026-12-09T12:00:00,,3916.52,In Progress,High,2026-10-18T12:00:00
+892,MNT-0892,648,928,Predictive,"Routine bearing, thermal & calibration check for MCH-0648",2026-11-14T12:00:00,,1036.53,Scheduled,Critical,2026-11-02T12:00:00
+893,MNT-0893,736,196,Predictive,"Routine bearing, thermal & calibration check for MCH-0736",2027-01-07T12:00:00,,2370.44,Scheduled,Medium,2026-10-21T12:00:00
+894,MNT-0894,383,891,Corrective,"Routine bearing, thermal & calibration check for MCH-0383",2026-12-03T12:00:00,,1098.05,Scheduled,Critical,2026-11-01T12:00:00
+895,MNT-0895,986,385,Corrective,"Routine bearing, thermal & calibration check for MCH-0986",2026-12-29T12:00:00,,264.6,Scheduled,Critical,2026-10-17T12:00:00
+896,MNT-0896,233,715,Corrective,"Routine bearing, thermal & calibration check for MCH-0233",2027-01-08T12:00:00,2027-01-08T23:00:00,629.91,Completed,Medium,2026-10-31T12:00:00
+897,MNT-0897,272,809,Predictive,"Routine bearing, thermal & calibration check for MCH-0272",2026-12-16T12:00:00,,3825.06,Overdue,Low,2026-10-16T12:00:00
+898,MNT-0898,507,813,Corrective,"Routine bearing, thermal & calibration check for MCH-0507",2026-11-17T12:00:00,2026-11-17T16:00:00,1804.08,Completed,High,2026-12-06T12:00:00
+899,MNT-0899,432,323,Preventive,"Routine bearing, thermal & calibration check for MCH-0432",2026-12-16T12:00:00,2026-12-16T16:00:00,3809.36,Completed,High,2026-11-10T12:00:00
+900,MNT-0900,27,329,Corrective,"Routine bearing, thermal & calibration check for MCH-0027",2027-01-02T12:00:00,,4161.66,Scheduled,Medium,2026-11-26T12:00:00
+901,MNT-0901,631,476,Corrective,"Routine bearing, thermal & calibration check for MCH-0631",2026-12-21T12:00:00,,823.76,Scheduled,Low,2026-11-23T12:00:00
+902,MNT-0902,569,261,Preventive,"Routine bearing, thermal & calibration check for MCH-0569",2026-12-06T12:00:00,,1169.49,Overdue,Critical,2026-12-02T12:00:00
+903,MNT-0903,584,100,Predictive,"Routine bearing, thermal & calibration check for MCH-0584",2026-11-14T12:00:00,2026-11-14T22:00:00,3014.1,Completed,Critical,2026-11-27T12:00:00
+904,MNT-0904,481,456,Predictive,"Routine bearing, thermal & calibration check for MCH-0481",2026-12-10T12:00:00,2026-12-10T15:00:00,185.69,Completed,Low,2026-11-15T12:00:00
+905,MNT-0905,271,642,Preventive,"Routine bearing, thermal & calibration check for MCH-0271",2026-12-16T12:00:00,,2489.24,Scheduled,High,2026-11-30T12:00:00
+906,MNT-0906,132,906,Corrective,"Routine bearing, thermal & calibration check for MCH-0132",2026-12-20T12:00:00,,4495.35,In Progress,Medium,2026-10-21T12:00:00
+907,MNT-0907,585,793,Corrective,"Routine bearing, thermal & calibration check for MCH-0585",2026-12-15T12:00:00,,2869.78,In Progress,Medium,2026-10-21T12:00:00
+908,MNT-0908,880,506,Predictive,"Routine bearing, thermal & calibration check for MCH-0880",2027-01-09T12:00:00,,357.26,In Progress,High,2026-11-20T12:00:00
+909,MNT-0909,205,958,Predictive,"Routine bearing, thermal & calibration check for MCH-0205",2026-11-20T12:00:00,,3516.57,In Progress,Critical,2026-12-07T12:00:00
+910,MNT-0910,46,554,Corrective,"Routine bearing, thermal & calibration check for MCH-0046",2027-01-07T12:00:00,,268.8,In Progress,High,2026-10-20T12:00:00
+911,MNT-0911,603,702,Predictive,"Routine bearing, thermal & calibration check for MCH-0603",2026-11-30T12:00:00,,2212.83,Scheduled,Critical,2026-12-01T12:00:00
+912,MNT-0912,442,954,Corrective,"Routine bearing, thermal & calibration check for MCH-0442",2026-12-28T12:00:00,2026-12-28T22:00:00,1999.67,Completed,High,2026-11-14T12:00:00
+913,MNT-0913,618,731,Preventive,"Routine bearing, thermal & calibration check for MCH-0618",2027-01-02T12:00:00,,3609.74,Overdue,High,2026-10-20T12:00:00
+914,MNT-0914,710,737,Corrective,"Routine bearing, thermal & calibration check for MCH-0710",2026-11-14T12:00:00,2026-11-14T18:00:00,4068.93,Completed,High,2026-11-30T12:00:00
+915,MNT-0915,487,864,Corrective,"Routine bearing, thermal & calibration check for MCH-0487",2027-01-08T12:00:00,2027-01-08T17:00:00,829.12,Completed,Medium,2026-10-27T12:00:00
+916,MNT-0916,32,47,Corrective,"Routine bearing, thermal & calibration check for MCH-0032",2026-11-22T12:00:00,2026-11-22T21:00:00,3142.83,Completed,Medium,2026-12-08T12:00:00
+917,MNT-0917,603,746,Predictive,"Routine bearing, thermal & calibration check for MCH-0603",2027-01-11T12:00:00,2027-01-11T17:00:00,1682.93,Completed,Medium,2026-11-11T12:00:00
+918,MNT-0918,640,565,Predictive,"Routine bearing, thermal & calibration check for MCH-0640",2027-01-02T12:00:00,2027-01-02T14:00:00,2682.42,Completed,Medium,2026-11-10T12:00:00
+919,MNT-0919,903,675,Preventive,"Routine bearing, thermal & calibration check for MCH-0903",2026-11-14T12:00:00,,3831.71,Overdue,Critical,2026-10-23T12:00:00
+920,MNT-0920,802,478,Corrective,"Routine bearing, thermal & calibration check for MCH-0802",2026-11-20T12:00:00,,3838.31,Scheduled,Low,2026-11-23T12:00:00
+921,MNT-0921,764,37,Predictive,"Routine bearing, thermal & calibration check for MCH-0764",2026-12-13T12:00:00,,1239.32,Overdue,Low,2026-12-12T12:00:00
+922,MNT-0922,289,64,Predictive,"Routine bearing, thermal & calibration check for MCH-0289",2026-12-20T12:00:00,2026-12-20T15:00:00,1585.54,Completed,Low,2026-11-29T12:00:00
+923,MNT-0923,651,931,Predictive,"Routine bearing, thermal & calibration check for MCH-0651",2027-01-08T12:00:00,,3359.84,Scheduled,Medium,2026-10-31T12:00:00
+924,MNT-0924,68,956,Predictive,"Routine bearing, thermal & calibration check for MCH-0068",2026-12-18T12:00:00,2026-12-18T14:00:00,1236.18,Completed,High,2026-11-12T12:00:00
+925,MNT-0925,658,28,Corrective,"Routine bearing, thermal & calibration check for MCH-0658",2026-12-10T12:00:00,,667.32,In Progress,High,2026-12-01T12:00:00
+926,MNT-0926,782,414,Corrective,"Routine bearing, thermal & calibration check for MCH-0782",2026-11-16T12:00:00,2026-11-16T21:00:00,2609.85,Completed,Critical,2026-11-11T12:00:00
+927,MNT-0927,249,636,Corrective,"Routine bearing, thermal & calibration check for MCH-0249",2027-01-09T12:00:00,,281.96,Scheduled,Critical,2026-11-25T12:00:00
+928,MNT-0928,408,889,Preventive,"Routine bearing, thermal & calibration check for MCH-0408",2026-11-18T12:00:00,2026-11-18T23:00:00,2262.19,Completed,Medium,2026-12-03T12:00:00
+929,MNT-0929,21,350,Corrective,"Routine bearing, thermal & calibration check for MCH-0021",2026-12-18T12:00:00,2026-12-18T21:00:00,968.34,Completed,Medium,2026-11-25T12:00:00
+930,MNT-0930,730,169,Preventive,"Routine bearing, thermal & calibration check for MCH-0730",2027-01-04T12:00:00,2027-01-04T15:00:00,1609.23,Completed,Low,2026-10-16T12:00:00
+931,MNT-0931,281,949,Predictive,"Routine bearing, thermal & calibration check for MCH-0281",2027-01-03T12:00:00,2027-01-03T18:00:00,2027.44,Completed,Low,2026-11-14T12:00:00
+932,MNT-0932,466,146,Preventive,"Routine bearing, thermal & calibration check for MCH-0466",2026-12-03T12:00:00,,416.83,In Progress,High,2026-10-23T12:00:00
+933,MNT-0933,733,240,Corrective,"Routine bearing, thermal & calibration check for MCH-0733",2026-12-23T12:00:00,,3213.99,Scheduled,High,2026-11-07T12:00:00
+934,MNT-0934,824,802,Predictive,"Routine bearing, thermal & calibration check for MCH-0824",2026-12-22T12:00:00,2026-12-22T18:00:00,1677.92,Completed,Low,2026-11-22T12:00:00
+935,MNT-0935,289,311,Preventive,"Routine bearing, thermal & calibration check for MCH-0289",2026-12-18T12:00:00,,1686.11,Overdue,Low,2026-11-02T12:00:00
+936,MNT-0936,329,107,Corrective,"Routine bearing, thermal & calibration check for MCH-0329",2026-11-15T12:00:00,,4276.73,Scheduled,Low,2026-11-03T12:00:00
+937,MNT-0937,61,564,Predictive,"Routine bearing, thermal & calibration check for MCH-0061",2026-11-30T12:00:00,,4160.53,Scheduled,Low,2026-10-26T12:00:00
+938,MNT-0938,736,501,Corrective,"Routine bearing, thermal & calibration check for MCH-0736",2026-12-18T12:00:00,,3034.72,Scheduled,Low,2026-11-09T12:00:00
+939,MNT-0939,98,997,Corrective,"Routine bearing, thermal & calibration check for MCH-0098",2027-01-01T12:00:00,,1260.46,In Progress,Critical,2026-10-17T12:00:00
+940,MNT-0940,957,421,Predictive,"Routine bearing, thermal & calibration check for MCH-0957",2026-11-27T12:00:00,,2881.57,Scheduled,High,2026-10-21T12:00:00
+941,MNT-0941,546,552,Corrective,"Routine bearing, thermal & calibration check for MCH-0546",2026-11-22T12:00:00,,1747.85,In Progress,Medium,2026-12-01T12:00:00
+942,MNT-0942,782,346,Predictive,"Routine bearing, thermal & calibration check for MCH-0782",2026-11-26T12:00:00,,4339.54,In Progress,Critical,2026-11-14T12:00:00
+943,MNT-0943,296,162,Predictive,"Routine bearing, thermal & calibration check for MCH-0296",2026-12-21T12:00:00,2026-12-21T20:00:00,2213.76,Completed,Low,2026-11-07T12:00:00
+944,MNT-0944,684,656,Preventive,"Routine bearing, thermal & calibration check for MCH-0684",2026-12-31T12:00:00,2026-12-31T21:00:00,2854.09,Completed,Critical,2026-10-17T12:00:00
+945,MNT-0945,560,530,Preventive,"Routine bearing, thermal & calibration check for MCH-0560",2026-12-20T12:00:00,,1916.45,In Progress,High,2026-10-16T12:00:00
+946,MNT-0946,71,815,Corrective,"Routine bearing, thermal & calibration check for MCH-0071",2026-11-23T12:00:00,2026-11-23T16:00:00,4185.39,Completed,Low,2026-11-08T12:00:00
+947,MNT-0947,295,26,Predictive,"Routine bearing, thermal & calibration check for MCH-0295",2026-11-29T12:00:00,,1268.91,In Progress,High,2026-11-11T12:00:00
+948,MNT-0948,915,562,Predictive,"Routine bearing, thermal & calibration check for MCH-0915",2026-12-24T12:00:00,,3357.16,Overdue,Critical,2026-10-30T12:00:00
+949,MNT-0949,964,725,Corrective,"Routine bearing, thermal & calibration check for MCH-0964",2026-12-01T12:00:00,,493.68,Overdue,Low,2026-10-29T12:00:00
+950,MNT-0950,445,510,Preventive,"Routine bearing, thermal & calibration check for MCH-0445",2026-12-12T12:00:00,,4159.89,Overdue,Critical,2026-11-28T12:00:00
+951,MNT-0951,292,783,Preventive,"Routine bearing, thermal & calibration check for MCH-0292",2026-11-29T12:00:00,,1230.82,Scheduled,Low,2026-12-07T12:00:00
+952,MNT-0952,842,456,Predictive,"Routine bearing, thermal & calibration check for MCH-0842",2026-12-25T12:00:00,,653.79,Scheduled,Low,2026-10-18T12:00:00
+953,MNT-0953,921,568,Predictive,"Routine bearing, thermal & calibration check for MCH-0921",2026-12-21T12:00:00,,2972.19,In Progress,High,2026-11-23T12:00:00
+954,MNT-0954,258,649,Corrective,"Routine bearing, thermal & calibration check for MCH-0258",2026-11-14T12:00:00,,3574.7,Scheduled,Low,2026-11-29T12:00:00
+955,MNT-0955,736,92,Predictive,"Routine bearing, thermal & calibration check for MCH-0736",2027-01-07T12:00:00,,1095.7,In Progress,Critical,2026-10-26T12:00:00
+956,MNT-0956,421,590,Corrective,"Routine bearing, thermal & calibration check for MCH-0421",2026-12-21T12:00:00,,2814.25,Scheduled,Low,2026-11-23T12:00:00
+957,MNT-0957,706,268,Preventive,"Routine bearing, thermal & calibration check for MCH-0706",2026-12-22T12:00:00,,215.42,Scheduled,Low,2026-11-10T12:00:00
+958,MNT-0958,308,375,Corrective,"Routine bearing, thermal & calibration check for MCH-0308",2027-01-03T12:00:00,,2180.19,Overdue,Low,2026-10-26T12:00:00
+959,MNT-0959,327,500,Corrective,"Routine bearing, thermal & calibration check for MCH-0327",2026-12-31T12:00:00,2026-12-31T20:00:00,2055.79,Completed,High,2026-11-02T12:00:00
+960,MNT-0960,868,668,Corrective,"Routine bearing, thermal & calibration check for MCH-0868",2026-12-08T12:00:00,2026-12-08T22:00:00,3968.37,Completed,Low,2026-10-19T12:00:00
+961,MNT-0961,266,422,Preventive,"Routine bearing, thermal & calibration check for MCH-0266",2026-11-28T12:00:00,,3103.03,Scheduled,Critical,2026-11-22T12:00:00
+962,MNT-0962,4,756,Corrective,"Routine bearing, thermal & calibration check for MCH-0004",2026-11-25T12:00:00,,1221.32,Scheduled,High,2026-12-03T12:00:00
+963,MNT-0963,963,147,Preventive,"Routine bearing, thermal & calibration check for MCH-0963",2026-11-23T12:00:00,2026-11-23T21:00:00,3266.22,Completed,High,2026-11-03T12:00:00
+964,MNT-0964,190,580,Corrective,"Routine bearing, thermal & calibration check for MCH-0190",2026-12-16T12:00:00,2026-12-16T14:00:00,4271.16,Completed,Low,2026-10-29T12:00:00
+965,MNT-0965,88,179,Preventive,"Routine bearing, thermal & calibration check for MCH-0088",2027-01-02T12:00:00,2027-01-02T17:00:00,1684.83,Completed,Medium,2026-12-01T12:00:00
+966,MNT-0966,625,206,Preventive,"Routine bearing, thermal & calibration check for MCH-0625",2026-11-22T12:00:00,,1015.61,In Progress,Low,2026-12-02T12:00:00
+967,MNT-0967,781,529,Predictive,"Routine bearing, thermal & calibration check for MCH-0781",2026-12-16T12:00:00,,872.87,In Progress,Medium,2026-11-20T12:00:00
+968,MNT-0968,389,452,Preventive,"Routine bearing, thermal & calibration check for MCH-0389",2026-11-22T12:00:00,2026-11-22T22:00:00,1908.86,Completed,High,2026-11-22T12:00:00
+969,MNT-0969,473,113,Corrective,"Routine bearing, thermal & calibration check for MCH-0473",2026-12-24T12:00:00,,3988.52,Scheduled,Critical,2026-12-10T12:00:00
+970,MNT-0970,362,888,Corrective,"Routine bearing, thermal & calibration check for MCH-0362",2026-12-25T12:00:00,,2950.0,Scheduled,Low,2026-12-13T12:00:00
+971,MNT-0971,702,94,Preventive,"Routine bearing, thermal & calibration check for MCH-0702",2026-12-25T12:00:00,,3979.71,Scheduled,Medium,2026-10-27T12:00:00
+972,MNT-0972,534,617,Predictive,"Routine bearing, thermal & calibration check for MCH-0534",2026-11-17T12:00:00,2026-11-17T20:00:00,1784.8,Completed,Low,2026-10-28T12:00:00
+973,MNT-0973,250,60,Corrective,"Routine bearing, thermal & calibration check for MCH-0250",2026-12-13T12:00:00,,757.66,In Progress,Critical,2026-10-16T12:00:00
+974,MNT-0974,673,935,Predictive,"Routine bearing, thermal & calibration check for MCH-0673",2026-12-12T12:00:00,,947.24,Scheduled,High,2026-11-14T12:00:00
+975,MNT-0975,589,735,Preventive,"Routine bearing, thermal & calibration check for MCH-0589",2026-12-31T12:00:00,2026-12-31T21:00:00,2468.14,Completed,Critical,2026-11-09T12:00:00
+976,MNT-0976,820,848,Corrective,"Routine bearing, thermal & calibration check for MCH-0820",2027-01-03T12:00:00,,2844.35,In Progress,Critical,2026-12-13T12:00:00
+977,MNT-0977,248,410,Corrective,"Routine bearing, thermal & calibration check for MCH-0248",2026-11-19T12:00:00,2026-11-19T15:00:00,4411.78,Completed,Low,2026-10-24T12:00:00
+978,MNT-0978,404,5,Corrective,"Routine bearing, thermal & calibration check for MCH-0404",2026-12-04T12:00:00,,910.12,Scheduled,High,2026-11-04T12:00:00
+979,MNT-0979,998,844,Predictive,"Routine bearing, thermal & calibration check for MCH-0998",2027-01-04T12:00:00,,482.28,In Progress,Medium,2026-11-11T12:00:00
+980,MNT-0980,566,101,Preventive,"Routine bearing, thermal & calibration check for MCH-0566",2026-11-22T12:00:00,,3272.18,Overdue,Low,2026-12-01T12:00:00
+981,MNT-0981,485,76,Preventive,"Routine bearing, thermal & calibration check for MCH-0485",2026-11-20T12:00:00,,2586.41,Scheduled,Medium,2026-10-30T12:00:00
+982,MNT-0982,911,190,Corrective,"Routine bearing, thermal & calibration check for MCH-0911",2026-12-04T12:00:00,2026-12-04T22:00:00,4263.29,Completed,High,2026-12-11T12:00:00
+983,MNT-0983,100,142,Corrective,"Routine bearing, thermal & calibration check for MCH-0100",2026-12-25T12:00:00,2026-12-25T18:00:00,2533.01,Completed,Low,2026-11-05T12:00:00
+984,MNT-0984,238,325,Predictive,"Routine bearing, thermal & calibration check for MCH-0238",2026-11-24T12:00:00,,668.76,Overdue,Medium,2026-10-22T12:00:00
+985,MNT-0985,70,517,Preventive,"Routine bearing, thermal & calibration check for MCH-0070",2026-12-14T12:00:00,2026-12-14T14:00:00,727.6,Completed,Low,2026-10-25T12:00:00
+986,MNT-0986,129,701,Preventive,"Routine bearing, thermal & calibration check for MCH-0129",2026-12-21T12:00:00,,332.17,Scheduled,High,2026-11-19T12:00:00
+987,MNT-0987,32,536,Predictive,"Routine bearing, thermal & calibration check for MCH-0032",2026-12-05T12:00:00,,2794.7,Scheduled,Critical,2026-11-29T12:00:00
+988,MNT-0988,294,350,Preventive,"Routine bearing, thermal & calibration check for MCH-0294",2026-11-30T12:00:00,,4147.93,Scheduled,Low,2026-11-04T12:00:00
+989,MNT-0989,555,245,Predictive,"Routine bearing, thermal & calibration check for MCH-0555",2026-12-29T12:00:00,,1062.61,Scheduled,High,2026-10-19T12:00:00
+990,MNT-0990,144,71,Preventive,"Routine bearing, thermal & calibration check for MCH-0144",2026-12-28T12:00:00,2026-12-28T15:00:00,3700.44,Completed,High,2026-11-07T12:00:00
+991,MNT-0991,678,98,Preventive,"Routine bearing, thermal & calibration check for MCH-0678",2027-01-11T12:00:00,2027-01-11T14:00:00,1962.57,Completed,High,2026-11-02T12:00:00
+992,MNT-0992,839,893,Corrective,"Routine bearing, thermal & calibration check for MCH-0839",2026-11-18T12:00:00,,3599.95,Overdue,Medium,2026-10-18T12:00:00
+993,MNT-0993,821,557,Corrective,"Routine bearing, thermal & calibration check for MCH-0821",2027-01-04T12:00:00,,953.47,Scheduled,Critical,2026-10-26T12:00:00
+994,MNT-0994,435,901,Preventive,"Routine bearing, thermal & calibration check for MCH-0435",2026-11-26T12:00:00,,3053.41,In Progress,Medium,2026-10-16T12:00:00
+995,MNT-0995,641,196,Predictive,"Routine bearing, thermal & calibration check for MCH-0641",2026-12-12T12:00:00,,4324.67,In Progress,Low,2026-12-05T12:00:00
+996,MNT-0996,55,872,Preventive,"Routine bearing, thermal & calibration check for MCH-0055",2026-12-24T12:00:00,,4280.2,Scheduled,Medium,2026-10-30T12:00:00
+997,MNT-0997,254,504,Preventive,"Routine bearing, thermal & calibration check for MCH-0254",2026-11-16T12:00:00,2026-11-16T22:00:00,883.38,Completed,Critical,2026-11-04T12:00:00
+998,MNT-0998,183,445,Preventive,"Routine bearing, thermal & calibration check for MCH-0183",2026-12-14T12:00:00,2026-12-14T23:00:00,2048.48,Completed,Medium,2026-11-24T12:00:00
+999,MNT-0999,927,799,Corrective,"Routine bearing, thermal & calibration check for MCH-0927",2026-11-17T12:00:00,,3294.05,Scheduled,High,2026-12-10T12:00:00
+1000,MNT-1000,558,89,Corrective,"Routine bearing, thermal & calibration check for MCH-0558",2026-11-30T12:00:00,,1052.21,Overdue,Critical,2026-10-24T12:00:00

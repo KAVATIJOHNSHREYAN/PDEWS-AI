@@ -1,0 +1,1001 @@
+id,machine_code,name,machine_type,line,location,temperature,pressure,vibration,runtime_hours,downtime_hours,status,health_score,last_maintenance_at,created_at
+1,MCH-0001,Hydraulic Press #001,Injection Molder,Line-E,Kakinada Unit - Bay 4,68.7,118.51,2.01,7375.4,196.2,Running,81.52,2026-11-18T12:00:00,2026-04-21T12:00:00
+2,MCH-0002,Packaging Unit #002,Injection Molder,Line-D,Kakinada Unit - Bay 4,72.03,106.4,0.81,5387.2,137.0,Running,94.05,2026-10-28T12:00:00,2025-11-25T12:00:00
+3,MCH-0003,Hydraulic Press #003,Packaging Unit,Line-B,Kakinada Unit - Bay 4,63.26,109.11,1.84,7351.1,180.0,Running,97.55,2026-10-24T12:00:00,2025-10-06T12:00:00
+4,MCH-0004,Conveyor Drive #004,Injection Molder,Line-C,Kakinada Unit - Bay 4,66.49,100.1,0.85,2909.1,62.9,Running,86.22,2026-12-01T12:00:00,2025-10-12T12:00:00
+5,MCH-0005,Packaging Unit #005,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,71.52,110.63,1.3,3564.0,112.9,Running,93.97,2026-11-08T12:00:00,2025-09-04T12:00:00
+6,MCH-0006,CNC Mill #006,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,66.89,115.18,1.32,6882.0,136.6,Running,93.24,2026-11-23T12:00:00,2025-10-18T12:00:00
+7,MCH-0007,Hydraulic Press #007,CNC Mill,Line-B,Kakinada Unit - Bay 4,87.15,164.91,8.29,7533.5,1007.0,Critical,36.96,2026-11-22T12:00:00,2026-03-14T12:00:00
+8,MCH-0008,Packaging Unit #008,Conveyor Drive,Line-D,Tirupati Cleanroom,65.67,102.1,1.7,283.0,4.0,Running,87.36,2026-11-22T12:00:00,2026-05-30T12:00:00
+9,MCH-0009,Conveyor Drive #009,Injection Molder,Line-E,Kakinada Unit - Bay 4,74.63,105.08,0.8,7594.6,213.2,Running,83.3,2026-10-23T12:00:00,2025-12-02T12:00:00
+10,MCH-0010,Hydraulic Press #010,Hydraulic Press,Line-D,Tirupati Cleanroom,67.94,105.77,0.8,2539.5,59.7,Running,95.69,2026-11-30T12:00:00,2025-10-06T12:00:00
+11,MCH-0011,Injection Molder #011,Packaging Unit,Line-B,Tirupati Cleanroom,67.94,100.77,1.58,1815.6,24.0,Running,89.67,2026-10-07T12:00:00,2025-08-15T12:00:00
+12,MCH-0012,Conveyor Drive #012,Conveyor Drive,Line-C,Visakhapatnam Plant - Bay 1,69.13,96.06,0.87,2037.3,69.5,Running,96.17,2026-10-30T12:00:00,2026-02-04T12:00:00
+13,MCH-0013,Conveyor Drive #013,Injection Molder,Line-C,Visakhapatnam Plant - Bay 1,68.25,106.65,1.03,6486.0,133.0,Offline,94.59,2026-11-22T12:00:00,2026-04-03T12:00:00
+14,MCH-0014,Packaging Unit #014,CNC Mill,Line-B,Tirupati Cleanroom,75.22,107.74,0.86,1926.0,37.6,Running,93.45,2026-09-27T12:00:00,2026-08-03T12:00:00
+15,MCH-0015,Robotic Welder #015,Injection Molder,Line-E,Visakhapatnam Plant - Bay 1,96.84,160.18,4.47,2004.6,256.8,Warning,48.1,2026-11-01T12:00:00,2025-09-14T12:00:00
+16,MCH-0016,Conveyor Drive #016,CNC Mill,Line-B,Kakinada Unit - Bay 4,58.64,107.16,2.32,3385.0,92.3,Running,91.39,2026-09-26T12:00:00,2026-04-15T12:00:00
+17,MCH-0017,Packaging Unit #017,Packaging Unit,Line-A,Tirupati Cleanroom,67.12,95.6,1.15,2906.8,78.9,Running,90.75,2026-11-17T12:00:00,2026-05-17T12:00:00
+18,MCH-0018,Conveyor Drive #018,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,105.18,131.84,6.2,4268.1,145.0,Critical,31.6,2026-10-07T12:00:00,2026-07-30T12:00:00
+19,MCH-0019,Conveyor Drive #019,CNC Mill,Line-D,Kakinada Unit - Bay 4,58.36,113.67,1.43,5202.3,66.4,Maintenance,95.03,2026-10-04T12:00:00,2026-01-31T12:00:00
+20,MCH-0020,Injection Molder #020,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,69.55,95.88,1.14,3797.7,138.6,Running,88.68,2026-12-06T12:00:00,2026-05-31T12:00:00
+21,MCH-0021,Robotic Welder #021,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,72.55,96.39,1.56,5778.3,133.9,Running,89.67,2026-09-26T12:00:00,2025-11-16T12:00:00
+22,MCH-0022,Conveyor Drive #022,Packaging Unit,Line-C,Tirupati Cleanroom,65.65,118.18,1.42,7117.0,227.1,Running,86.37,2026-11-07T12:00:00,2025-10-20T12:00:00
+23,MCH-0023,Packaging Unit #023,Injection Molder,Line-E,Sri City SEZ - Bay 2,62.41,100.98,1.32,3808.7,131.7,Running,84.55,2026-10-05T12:00:00,2025-10-21T12:00:00
+24,MCH-0024,Packaging Unit #024,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,57.44,115.32,1.36,7731.9,210.4,Running,87.76,2026-10-16T12:00:00,2026-01-17T12:00:00
+25,MCH-0025,Robotic Welder #025,Injection Molder,Line-A,Sri City SEZ - Bay 2,111.35,135.2,7.61,6815.3,459.1,Critical,18.71,2026-10-17T12:00:00,2026-06-13T12:00:00
+26,MCH-0026,Robotic Welder #026,Robotic Welder,Line-B,Tirupati Cleanroom,67.91,100.14,2.26,2313.9,84.0,Running,86.47,2026-10-07T12:00:00,2026-05-05T12:00:00
+27,MCH-0027,Robotic Welder #027,CNC Mill,Line-A,Tirupati Cleanroom,67.73,100.65,0.69,4083.0,82.9,Running,91.05,2026-11-01T12:00:00,2026-05-24T12:00:00
+28,MCH-0028,Conveyor Drive #028,Packaging Unit,Line-B,Kakinada Unit - Bay 4,68.9,106.54,0.53,979.2,17.1,Running,84.19,2026-10-03T12:00:00,2026-08-13T12:00:00
+29,MCH-0029,Hydraulic Press #029,Robotic Welder,Line-B,Kakinada Unit - Bay 4,66.44,96.93,1.65,8003.9,310.9,Running,91.68,2026-11-08T12:00:00,2025-12-07T12:00:00
+30,MCH-0030,Conveyor Drive #030,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,68.35,123.01,2.01,6503.7,252.7,Running,94.59,2026-10-16T12:00:00,2026-08-03T12:00:00
+31,MCH-0031,Conveyor Drive #031,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,61.66,96.41,1.33,8171.9,113.1,Maintenance,85.69,2026-09-22T12:00:00,2026-04-19T12:00:00
+32,MCH-0032,Hydraulic Press #032,Packaging Unit,Line-D,Sri City SEZ - Bay 2,61.7,106.18,1.3,4889.2,144.7,Running,90.11,2026-10-26T12:00:00,2025-12-20T12:00:00
+33,MCH-0033,Packaging Unit #033,Robotic Welder,Line-A,Vijayawada Hub - Bay 3,69.68,100.82,1.44,2827.2,43.4,Running,87.09,2026-11-19T12:00:00,2026-08-28T12:00:00
+34,MCH-0034,CNC Mill #034,CNC Mill,Line-B,Kakinada Unit - Bay 4,103.32,150.18,8.6,6834.9,572.8,Critical,20.79,2026-09-30T12:00:00,2026-07-12T12:00:00
+35,MCH-0035,Robotic Welder #035,Injection Molder,Line-E,Sri City SEZ - Bay 2,67.26,107.06,1.53,2558.6,78.2,Running,92.24,2026-10-03T12:00:00,2025-10-04T12:00:00
+36,MCH-0036,Packaging Unit #036,Injection Molder,Line-D,Vijayawada Hub - Bay 3,66.39,98.43,1.18,4746.1,86.0,Running,98.72,2026-12-02T12:00:00,2026-04-27T12:00:00
+37,MCH-0037,Injection Molder #037,CNC Mill,Line-C,Kakinada Unit - Bay 4,56.6,107.05,2.66,4129.0,77.3,Running,89.17,2026-12-06T12:00:00,2026-03-14T12:00:00
+38,MCH-0038,Robotic Welder #038,Conveyor Drive,Line-A,Visakhapatnam Plant - Bay 1,64.45,96.95,1.32,5552.5,164.2,Running,94.79,2026-12-07T12:00:00,2026-01-05T12:00:00
+39,MCH-0039,Packaging Unit #039,Robotic Welder,Line-D,Tirupati Cleanroom,64.91,91.83,1.58,2587.3,58.8,Maintenance,82.07,2026-10-29T12:00:00,2026-05-17T12:00:00
+40,MCH-0040,Robotic Welder #040,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,65.64,111.36,1.82,3859.7,120.4,Maintenance,93.23,2026-11-05T12:00:00,2026-08-04T12:00:00
+41,MCH-0041,Robotic Welder #041,Packaging Unit,Line-E,Kakinada Unit - Bay 4,68.31,106.37,1.89,2924.0,78.7,Running,86.32,2026-12-13T12:00:00,2026-05-26T12:00:00
+42,MCH-0042,Packaging Unit #042,Packaging Unit,Line-B,Tirupati Cleanroom,68.06,87.18,0.97,1239.0,49.5,Running,97.76,2026-10-17T12:00:00,2026-03-25T12:00:00
+43,MCH-0043,Hydraulic Press #043,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,110.78,125.8,6.17,6169.2,795.2,Critical,26.71,2026-11-02T12:00:00,2025-11-24T12:00:00
+44,MCH-0044,CNC Mill #044,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,65.06,88.72,0.93,2351.9,33.6,Running,95.2,2026-09-29T12:00:00,2025-12-14T12:00:00
+45,MCH-0045,CNC Mill #045,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,67.66,109.86,0.3,3550.5,49.7,Running,86.84,2026-10-26T12:00:00,2026-06-21T12:00:00
+46,MCH-0046,Robotic Welder #046,Hydraulic Press,Line-C,Vijayawada Hub - Bay 3,107.07,153.19,6.69,3338.5,323.5,Critical,27.35,2026-12-05T12:00:00,2025-10-15T12:00:00
+47,MCH-0047,CNC Mill #047,Conveyor Drive,Line-A,Visakhapatnam Plant - Bay 1,67.01,114.48,1.26,7389.8,159.6,Running,95.79,2026-10-25T12:00:00,2026-03-31T12:00:00
+48,MCH-0048,Packaging Unit #048,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,64.59,108.83,1.5,2047.2,73.7,Maintenance,92.18,2026-11-28T12:00:00,2026-04-20T12:00:00
+49,MCH-0049,CNC Mill #049,CNC Mill,Line-E,Sri City SEZ - Bay 2,61.74,113.45,1.53,1395.5,52.0,Running,93.89,2026-10-16T12:00:00,2026-02-05T12:00:00
+50,MCH-0050,Packaging Unit #050,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,65.52,104.37,2.23,3077.2,90.7,Running,91.43,2026-11-08T12:00:00,2026-02-18T12:00:00
+51,MCH-0051,Packaging Unit #051,Hydraulic Press,Line-C,Vijayawada Hub - Bay 3,87.9,132.43,5.1,5268.5,174.5,Warning,52.87,2026-11-25T12:00:00,2025-09-18T12:00:00
+52,MCH-0052,CNC Mill #052,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,59.68,102.08,1.22,8162.0,312.9,Running,92.97,2026-10-08T12:00:00,2025-11-24T12:00:00
+53,MCH-0053,Injection Molder #053,Packaging Unit,Line-C,Vijayawada Hub - Bay 3,101.43,164.56,8.65,1124.5,69.1,Critical,22.23,2026-11-13T12:00:00,2026-05-02T12:00:00
+54,MCH-0054,Hydraulic Press #054,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,104.06,135.95,5.82,995.5,74.4,Critical,34.58,2026-10-15T12:00:00,2026-07-04T12:00:00
+55,MCH-0055,Robotic Welder #055,CNC Mill,Line-C,Vijayawada Hub - Bay 3,67.76,91.59,1.53,1875.1,23.0,Running,88.56,2026-10-19T12:00:00,2026-06-17T12:00:00
+56,MCH-0056,Hydraulic Press #056,Injection Molder,Line-A,Kakinada Unit - Bay 4,89.62,144.74,7.26,970.6,65.4,Critical,40.09,2026-12-09T12:00:00,2026-01-16T12:00:00
+57,MCH-0057,Hydraulic Press #057,Conveyor Drive,Line-D,Sri City SEZ - Bay 2,53.13,93.55,1.68,8421.1,335.9,Offline,83.01,2026-09-26T12:00:00,2025-08-10T12:00:00
+58,MCH-0058,CNC Mill #058,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,69.53,107.3,0.71,1035.7,24.4,Running,89.84,2026-10-11T12:00:00,2026-04-23T12:00:00
+59,MCH-0059,Packaging Unit #059,CNC Mill,Line-D,Vijayawada Hub - Bay 3,60.28,90.03,2.01,4691.7,72.8,Running,99.8,2026-12-08T12:00:00,2026-02-19T12:00:00
+60,MCH-0060,CNC Mill #060,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,90.2,149.49,5.44,1672.0,218.8,Warning,49.03,2026-10-26T12:00:00,2026-08-19T12:00:00
+61,MCH-0061,Robotic Welder #061,Injection Molder,Line-A,Kakinada Unit - Bay 4,69.66,102.1,1.8,6200.5,103.2,Running,94.95,2026-09-17T12:00:00,2026-06-20T12:00:00
+62,MCH-0062,Packaging Unit #062,CNC Mill,Line-A,Kakinada Unit - Bay 4,70.15,104.81,1.89,5719.1,139.6,Running,92.98,2026-10-17T12:00:00,2025-09-08T12:00:00
+63,MCH-0063,Packaging Unit #063,Robotic Welder,Line-D,Tirupati Cleanroom,74.14,102.92,1.26,2834.9,100.4,Running,86.81,2026-10-27T12:00:00,2026-04-07T12:00:00
+64,MCH-0064,Packaging Unit #064,Injection Molder,Line-D,Kakinada Unit - Bay 4,55.16,101.56,1.38,4214.6,75.0,Running,87.37,2026-10-16T12:00:00,2026-06-01T12:00:00
+65,MCH-0065,Packaging Unit #065,CNC Mill,Line-E,Sri City SEZ - Bay 2,71.44,85.98,1.06,4764.1,111.8,Running,95.92,2026-10-16T12:00:00,2025-10-09T12:00:00
+66,MCH-0066,Packaging Unit #066,Injection Molder,Line-A,Tirupati Cleanroom,68.84,98.36,1.29,8226.3,255.9,Running,86.98,2026-10-07T12:00:00,2026-07-03T12:00:00
+67,MCH-0067,Robotic Welder #067,Robotic Welder,Line-C,Kakinada Unit - Bay 4,57.4,103.76,1.51,7758.2,119.7,Running,99.5,2026-10-06T12:00:00,2026-04-01T12:00:00
+68,MCH-0068,Packaging Unit #068,CNC Mill,Line-C,Tirupati Cleanroom,70.09,108.2,1.55,5606.0,152.6,Running,89.72,2026-12-08T12:00:00,2026-07-05T12:00:00
+69,MCH-0069,Robotic Welder #069,CNC Mill,Line-D,Vijayawada Hub - Bay 3,59.82,105.52,1.94,4706.2,177.4,Running,86.46,2026-11-17T12:00:00,2026-02-02T12:00:00
+70,MCH-0070,Hydraulic Press #070,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,69.31,96.57,1.86,7146.3,111.4,Running,89.77,2026-11-30T12:00:00,2026-06-10T12:00:00
+71,MCH-0071,Robotic Welder #071,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,67.5,119.91,2.04,2684.1,79.9,Running,89.46,2026-11-04T12:00:00,2026-01-25T12:00:00
+72,MCH-0072,Robotic Welder #072,Injection Molder,Line-A,Kakinada Unit - Bay 4,67.99,104.05,1.71,7801.4,199.4,Running,99.61,2026-11-15T12:00:00,2026-04-30T12:00:00
+73,MCH-0073,Hydraulic Press #073,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,64.23,102.04,1.49,5113.4,183.9,Running,92.81,2026-09-19T12:00:00,2026-05-01T12:00:00
+74,MCH-0074,Conveyor Drive #074,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,62.46,107.08,1.32,8471.2,123.5,Running,91.98,2026-12-10T12:00:00,2026-02-10T12:00:00
+75,MCH-0075,Conveyor Drive #075,Packaging Unit,Line-C,Kakinada Unit - Bay 4,62.01,103.29,2.39,3776.3,95.6,Running,90.91,2026-12-01T12:00:00,2026-02-14T12:00:00
+76,MCH-0076,Conveyor Drive #076,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,99.08,159.24,7.53,6814.6,414.1,Critical,30.17,2026-12-13T12:00:00,2026-02-06T12:00:00
+77,MCH-0077,Robotic Welder #077,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,95.96,143.98,5.4,507.7,50.6,Critical,44.06,2026-10-05T12:00:00,2026-03-15T12:00:00
+78,MCH-0078,Hydraulic Press #078,Packaging Unit,Line-E,Kakinada Unit - Bay 4,70.76,107.71,1.66,7738.5,93.9,Running,90.51,2026-10-14T12:00:00,2026-03-09T12:00:00
+79,MCH-0079,Conveyor Drive #079,Hydraulic Press,Line-E,Sri City SEZ - Bay 2,67.0,105.32,1.03,5519.7,96.4,Maintenance,90.63,2026-10-11T12:00:00,2026-08-29T12:00:00
+80,MCH-0080,CNC Mill #080,Packaging Unit,Line-B,Kakinada Unit - Bay 4,65.12,113.33,0.85,8464.3,159.6,Maintenance,86.88,2026-10-11T12:00:00,2025-10-25T12:00:00
+81,MCH-0081,Injection Molder #081,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,72.09,108.88,1.44,6237.4,86.2,Running,89.15,2026-09-26T12:00:00,2025-11-30T12:00:00
+82,MCH-0082,Hydraulic Press #082,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,63.57,108.04,2.42,824.3,20.4,Running,91.31,2026-11-22T12:00:00,2026-08-04T12:00:00
+83,MCH-0083,CNC Mill #083,Injection Molder,Line-E,Sri City SEZ - Bay 2,69.03,108.54,1.6,1219.2,44.5,Maintenance,89.9,2026-10-15T12:00:00,2026-06-27T12:00:00
+84,MCH-0084,Conveyor Drive #084,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,91.33,157.25,4.7,5319.0,569.2,Warning,51.86,2026-09-23T12:00:00,2025-11-09T12:00:00
+85,MCH-0085,Conveyor Drive #085,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,69.07,96.86,1.65,3192.7,75.0,Running,86.96,2026-11-20T12:00:00,2026-07-22T12:00:00
+86,MCH-0086,Packaging Unit #086,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,61.97,96.84,1.73,5897.3,91.1,Running,86.0,2026-11-16T12:00:00,2026-08-31T12:00:00
+87,MCH-0087,Packaging Unit #087,Conveyor Drive,Line-E,Sri City SEZ - Bay 2,64.33,100.29,0.96,1705.8,45.5,Running,96.09,2026-11-07T12:00:00,2026-05-26T12:00:00
+88,MCH-0088,Hydraulic Press #088,CNC Mill,Line-E,Sri City SEZ - Bay 2,62.65,113.06,1.49,1667.9,35.9,Running,85.95,2026-10-03T12:00:00,2025-09-23T12:00:00
+89,MCH-0089,CNC Mill #089,Robotic Welder,Line-B,Kakinada Unit - Bay 4,67.57,98.96,2.04,4447.5,140.3,Running,81.79,2026-11-06T12:00:00,2026-05-23T12:00:00
+90,MCH-0090,Robotic Welder #090,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,63.82,113.64,1.57,1486.1,23.2,Running,86.81,2026-11-03T12:00:00,2026-02-05T12:00:00
+91,MCH-0091,Conveyor Drive #091,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,71.79,105.65,0.8,2551.8,98.9,Running,84.36,2026-10-10T12:00:00,2025-09-15T12:00:00
+92,MCH-0092,Packaging Unit #092,Conveyor Drive,Line-D,Sri City SEZ - Bay 2,59.74,93.81,1.36,6977.9,235.8,Running,93.52,2026-12-11T12:00:00,2025-11-07T12:00:00
+93,MCH-0093,Injection Molder #093,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,61.15,96.03,0.92,597.0,13.2,Running,88.45,2026-09-21T12:00:00,2025-09-28T12:00:00
+94,MCH-0094,CNC Mill #094,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,72.62,102.63,0.76,1320.5,48.7,Running,99.8,2026-09-21T12:00:00,2026-07-05T12:00:00
+95,MCH-0095,Injection Molder #095,Packaging Unit,Line-B,Sri City SEZ - Bay 2,62.0,118.97,1.85,788.5,9.7,Running,95.11,2026-10-07T12:00:00,2026-01-13T12:00:00
+96,MCH-0096,Robotic Welder #096,Conveyor Drive,Line-D,Kakinada Unit - Bay 4,67.56,88.88,0.48,5926.5,143.1,Running,92.59,2026-11-21T12:00:00,2025-11-24T12:00:00
+97,MCH-0097,Hydraulic Press #097,Conveyor Drive,Line-A,Tirupati Cleanroom,73.64,99.94,1.4,3090.1,118.0,Running,95.44,2026-12-12T12:00:00,2025-12-29T12:00:00
+98,MCH-0098,Injection Molder #098,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,69.05,100.94,1.35,7961.7,267.8,Running,97.9,2026-12-12T12:00:00,2025-09-29T12:00:00
+99,MCH-0099,CNC Mill #099,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,74.93,106.34,2.87,1912.8,50.7,Running,85.04,2026-11-15T12:00:00,2026-08-13T12:00:00
+100,MCH-0100,Conveyor Drive #100,CNC Mill,Line-E,Vijayawada Hub - Bay 3,62.32,109.24,1.92,807.9,19.6,Running,94.52,2026-12-11T12:00:00,2025-10-04T12:00:00
+101,MCH-0101,Conveyor Drive #101,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,86.47,126.0,6.6,6945.7,184.5,Warning,46.36,2026-12-12T12:00:00,2026-07-18T12:00:00
+102,MCH-0102,Packaging Unit #102,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,61.33,93.61,1.06,7486.7,191.6,Running,92.11,2026-11-04T12:00:00,2025-10-08T12:00:00
+103,MCH-0103,Hydraulic Press #103,Packaging Unit,Line-D,Kakinada Unit - Bay 4,74.06,99.86,1.2,5955.3,229.7,Running,93.41,2026-10-29T12:00:00,2026-05-03T12:00:00
+104,MCH-0104,Packaging Unit #104,CNC Mill,Line-A,Vijayawada Hub - Bay 3,72.15,114.09,1.23,8325.2,269.2,Running,92.46,2026-10-21T12:00:00,2026-07-20T12:00:00
+105,MCH-0105,Injection Molder #105,Robotic Welder,Line-C,Tirupati Cleanroom,62.31,98.18,1.04,1230.3,31.2,Running,92.71,2026-12-06T12:00:00,2026-07-01T12:00:00
+106,MCH-0106,Injection Molder #106,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,68.17,116.75,1.58,466.2,12.0,Running,89.07,2026-10-05T12:00:00,2026-04-30T12:00:00
+107,MCH-0107,Hydraulic Press #107,Hydraulic Press,Line-A,Kakinada Unit - Bay 4,73.75,81.69,1.76,1522.5,48.1,Maintenance,88.68,2026-11-30T12:00:00,2026-01-16T12:00:00
+108,MCH-0108,CNC Mill #108,Hydraulic Press,Line-D,Tirupati Cleanroom,65.28,105.31,1.2,3872.6,59.7,Running,83.13,2026-11-04T12:00:00,2025-11-07T12:00:00
+109,MCH-0109,Conveyor Drive #109,Robotic Welder,Line-D,Sri City SEZ - Bay 2,106.24,156.92,7.71,410.2,18.7,Critical,22.79,2026-10-06T12:00:00,2026-03-02T12:00:00
+110,MCH-0110,Robotic Welder #110,Hydraulic Press,Line-A,Vijayawada Hub - Bay 3,62.73,102.08,1.4,3313.1,38.3,Running,92.3,2026-10-11T12:00:00,2025-11-13T12:00:00
+111,MCH-0111,Hydraulic Press #111,CNC Mill,Line-B,Kakinada Unit - Bay 4,92.68,156.01,6.71,365.3,3.8,Critical,40.2,2026-10-14T12:00:00,2026-02-13T12:00:00
+112,MCH-0112,Injection Molder #112,Hydraulic Press,Line-A,Kakinada Unit - Bay 4,63.02,94.42,2.76,3378.9,52.7,Running,87.42,2026-10-24T12:00:00,2026-07-12T12:00:00
+113,MCH-0113,CNC Mill #113,Injection Molder,Line-B,Sri City SEZ - Bay 2,63.57,110.36,1.61,3319.0,90.5,Running,93.84,2026-12-13T12:00:00,2026-01-22T12:00:00
+114,MCH-0114,Injection Molder #114,Hydraulic Press,Line-D,Vijayawada Hub - Bay 3,71.62,106.62,1.02,2846.2,103.4,Maintenance,91.76,2026-10-14T12:00:00,2025-09-06T12:00:00
+115,MCH-0115,Hydraulic Press #115,Injection Molder,Line-B,Vijayawada Hub - Bay 3,97.91,140.25,6.5,4826.4,61.0,Critical,36.58,2026-12-02T12:00:00,2025-10-04T12:00:00
+116,MCH-0116,Hydraulic Press #116,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,68.24,106.15,1.31,1479.1,40.7,Offline,85.26,2026-11-16T12:00:00,2026-08-19T12:00:00
+117,MCH-0117,CNC Mill #117,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,70.64,99.1,1.2,1693.1,24.6,Running,99.8,2026-10-22T12:00:00,2026-07-01T12:00:00
+118,MCH-0118,Injection Molder #118,Injection Molder,Line-B,Vijayawada Hub - Bay 3,53.97,109.75,1.6,5595.2,62.7,Running,90.1,2026-09-21T12:00:00,2026-02-19T12:00:00
+119,MCH-0119,Robotic Welder #119,Conveyor Drive,Line-B,Tirupati Cleanroom,59.75,116.17,1.79,4038.4,117.4,Running,79.99,2026-09-27T12:00:00,2025-10-24T12:00:00
+120,MCH-0120,Conveyor Drive #120,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,76.7,104.5,1.61,2629.2,68.4,Maintenance,87.54,2026-09-16T12:00:00,2026-02-08T12:00:00
+121,MCH-0121,Conveyor Drive #121,Injection Molder,Line-B,Tirupati Cleanroom,57.04,114.78,1.48,4201.1,104.3,Running,97.4,2026-11-24T12:00:00,2025-09-28T12:00:00
+122,MCH-0122,Injection Molder #122,Robotic Welder,Line-A,Kakinada Unit - Bay 4,66.36,98.28,0.94,1327.8,29.1,Running,84.67,2026-10-04T12:00:00,2026-03-25T12:00:00
+123,MCH-0123,Hydraulic Press #123,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,65.55,112.16,1.16,7488.8,102.3,Running,92.22,2026-10-22T12:00:00,2026-07-22T12:00:00
+124,MCH-0124,Conveyor Drive #124,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,70.11,95.98,1.33,949.4,21.3,Running,86.67,2026-09-19T12:00:00,2025-10-31T12:00:00
+125,MCH-0125,CNC Mill #125,CNC Mill,Line-D,Tirupati Cleanroom,72.36,108.12,0.76,2183.5,57.9,Running,87.52,2026-10-14T12:00:00,2025-11-01T12:00:00
+126,MCH-0126,Conveyor Drive #126,Injection Molder,Line-D,Visakhapatnam Plant - Bay 1,64.96,90.05,1.38,5746.3,206.7,Running,82.72,2026-10-12T12:00:00,2026-07-11T12:00:00
+127,MCH-0127,Hydraulic Press #127,CNC Mill,Line-E,Visakhapatnam Plant - Bay 1,70.66,98.62,1.77,3183.0,58.1,Running,84.01,2026-10-12T12:00:00,2025-08-09T12:00:00
+128,MCH-0128,Injection Molder #128,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,60.39,102.81,0.92,263.5,8.0,Running,93.12,2026-11-13T12:00:00,2026-05-28T12:00:00
+129,MCH-0129,Packaging Unit #129,CNC Mill,Line-A,Kakinada Unit - Bay 4,64.64,91.25,1.58,8418.7,145.5,Running,93.95,2026-12-13T12:00:00,2026-05-19T12:00:00
+130,MCH-0130,Hydraulic Press #130,Packaging Unit,Line-D,Tirupati Cleanroom,67.17,105.05,1.38,4818.5,131.4,Running,96.43,2026-10-30T12:00:00,2026-05-07T12:00:00
+131,MCH-0131,CNC Mill #131,Injection Molder,Line-D,Sri City SEZ - Bay 2,64.27,121.41,1.03,7026.3,86.9,Running,92.49,2026-09-30T12:00:00,2026-02-22T12:00:00
+132,MCH-0132,Packaging Unit #132,Injection Molder,Line-B,Vijayawada Hub - Bay 3,103.63,156.62,8.19,8345.4,812.5,Critical,22.65,2026-10-26T12:00:00,2025-11-02T12:00:00
+133,MCH-0133,Packaging Unit #133,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,68.37,103.84,1.43,4348.1,138.7,Running,87.79,2026-12-10T12:00:00,2026-06-16T12:00:00
+134,MCH-0134,Packaging Unit #134,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,75.68,94.77,1.07,3528.4,101.2,Running,86.15,2026-11-13T12:00:00,2025-09-01T12:00:00
+135,MCH-0135,Robotic Welder #135,Packaging Unit,Line-E,Tirupati Cleanroom,67.32,98.0,0.73,2046.8,27.0,Running,96.43,2026-12-04T12:00:00,2025-08-12T12:00:00
+136,MCH-0136,Hydraulic Press #136,Packaging Unit,Line-A,Tirupati Cleanroom,70.12,93.94,0.99,2615.9,36.8,Running,94.03,2026-11-01T12:00:00,2026-01-29T12:00:00
+137,MCH-0137,Packaging Unit #137,CNC Mill,Line-E,Vijayawada Hub - Bay 3,66.5,109.64,1.76,7671.7,101.9,Running,90.2,2026-10-18T12:00:00,2025-12-30T12:00:00
+138,MCH-0138,CNC Mill #138,Injection Molder,Line-C,Kakinada Unit - Bay 4,60.19,104.55,1.34,3939.4,77.9,Running,91.37,2026-10-27T12:00:00,2026-05-20T12:00:00
+139,MCH-0139,Robotic Welder #139,Robotic Welder,Line-B,Tirupati Cleanroom,62.13,113.45,1.81,2072.7,33.2,Running,92.45,2026-12-02T12:00:00,2026-09-05T12:00:00
+140,MCH-0140,Conveyor Drive #140,Packaging Unit,Line-B,Sri City SEZ - Bay 2,60.97,104.41,0.9,2024.4,39.1,Running,94.45,2026-09-29T12:00:00,2026-03-04T12:00:00
+141,MCH-0141,Hydraulic Press #141,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,69.11,102.17,0.3,7527.2,99.5,Offline,97.21,2026-09-16T12:00:00,2026-01-19T12:00:00
+142,MCH-0142,Packaging Unit #142,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,103.84,161.66,6.34,935.4,79.8,Critical,32.08,2026-12-04T12:00:00,2026-03-26T12:00:00
+143,MCH-0143,Robotic Welder #143,Conveyor Drive,Line-D,Vijayawada Hub - Bay 3,59.09,107.15,1.07,2570.3,76.6,Running,92.59,2026-10-14T12:00:00,2026-07-11T12:00:00
+144,MCH-0144,CNC Mill #144,CNC Mill,Line-C,Vijayawada Hub - Bay 3,89.44,128.1,8.31,8038.9,129.0,Critical,34.79,2026-11-13T12:00:00,2025-11-05T12:00:00
+145,MCH-0145,Conveyor Drive #145,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,67.71,105.5,1.87,4140.9,71.8,Running,92.81,2026-11-06T12:00:00,2025-11-19T12:00:00
+146,MCH-0146,Packaging Unit #146,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,64.06,108.41,1.47,4580.5,152.4,Running,97.44,2026-11-01T12:00:00,2025-08-10T12:00:00
+147,MCH-0147,Packaging Unit #147,Packaging Unit,Line-A,Sri City SEZ - Bay 2,56.61,98.33,1.78,3780.1,56.8,Running,98.73,2026-12-07T12:00:00,2026-04-20T12:00:00
+148,MCH-0148,Injection Molder #148,CNC Mill,Line-A,Kakinada Unit - Bay 4,70.16,108.95,1.24,1848.8,37.6,Running,92.65,2026-11-06T12:00:00,2026-01-12T12:00:00
+149,MCH-0149,Robotic Welder #149,CNC Mill,Line-A,Sri City SEZ - Bay 2,65.7,106.46,1.35,5302.7,64.2,Running,91.95,2026-10-06T12:00:00,2026-04-24T12:00:00
+150,MCH-0150,Packaging Unit #150,Hydraulic Press,Line-D,Sri City SEZ - Bay 2,66.54,117.93,1.21,7808.1,158.5,Running,87.67,2026-10-18T12:00:00,2026-06-03T12:00:00
+151,MCH-0151,Conveyor Drive #151,Packaging Unit,Line-A,Vijayawada Hub - Bay 3,81.02,106.73,0.9,5516.3,89.8,Running,90.79,2026-12-12T12:00:00,2026-06-07T12:00:00
+152,MCH-0152,Packaging Unit #152,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,63.03,108.3,1.09,5341.3,192.6,Running,85.83,2026-09-23T12:00:00,2026-07-23T12:00:00
+153,MCH-0153,Injection Molder #153,Packaging Unit,Line-A,Vijayawada Hub - Bay 3,67.72,92.4,0.3,4745.4,106.6,Running,85.78,2026-10-18T12:00:00,2025-08-06T12:00:00
+154,MCH-0154,Hydraulic Press #154,CNC Mill,Line-A,Sri City SEZ - Bay 2,110.23,145.07,6.57,7856.2,596.7,Critical,25.13,2026-11-29T12:00:00,2026-03-14T12:00:00
+155,MCH-0155,Conveyor Drive #155,Packaging Unit,Line-C,Kakinada Unit - Bay 4,64.7,94.44,1.85,5563.7,122.0,Running,93.13,2026-10-17T12:00:00,2026-09-04T12:00:00
+156,MCH-0156,Packaging Unit #156,Packaging Unit,Line-C,Kakinada Unit - Bay 4,66.39,97.03,0.97,2524.2,74.9,Running,82.89,2026-10-25T12:00:00,2026-05-05T12:00:00
+157,MCH-0157,Packaging Unit #157,Conveyor Drive,Line-E,Kakinada Unit - Bay 4,70.87,112.43,1.76,2880.9,93.6,Running,99.8,2026-11-12T12:00:00,2026-07-13T12:00:00
+158,MCH-0158,Conveyor Drive #158,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,69.07,103.21,1.52,2855.6,44.1,Running,97.6,2026-09-16T12:00:00,2026-06-22T12:00:00
+159,MCH-0159,Hydraulic Press #159,Injection Molder,Line-C,Vijayawada Hub - Bay 3,74.88,102.81,1.12,630.0,15.0,Running,87.89,2026-11-01T12:00:00,2025-10-15T12:00:00
+160,MCH-0160,CNC Mill #160,Hydraulic Press,Line-C,Vijayawada Hub - Bay 3,64.93,97.26,1.9,4519.4,137.5,Running,92.47,2026-09-28T12:00:00,2026-02-14T12:00:00
+161,MCH-0161,Hydraulic Press #161,Conveyor Drive,Line-B,Tirupati Cleanroom,69.94,101.25,1.89,4709.7,125.1,Running,91.04,2026-11-12T12:00:00,2025-11-24T12:00:00
+162,MCH-0162,Hydraulic Press #162,Packaging Unit,Line-B,Sri City SEZ - Bay 2,69.99,106.6,1.59,1726.1,38.7,Running,89.26,2026-09-30T12:00:00,2025-10-26T12:00:00
+163,MCH-0163,CNC Mill #163,Robotic Welder,Line-E,Sri City SEZ - Bay 2,72.1,94.94,1.14,2990.8,104.1,Running,99.18,2026-09-26T12:00:00,2026-08-07T12:00:00
+164,MCH-0164,Injection Molder #164,Robotic Welder,Line-C,Sri City SEZ - Bay 2,89.2,131.24,8.33,3756.1,171.8,Critical,34.9,2026-10-13T12:00:00,2026-03-18T12:00:00
+165,MCH-0165,Packaging Unit #165,CNC Mill,Line-C,Vijayawada Hub - Bay 3,60.18,104.6,1.25,6647.3,106.7,Running,90.22,2026-11-11T12:00:00,2025-11-17T12:00:00
+166,MCH-0166,Injection Molder #166,Conveyor Drive,Line-B,Tirupati Cleanroom,65.98,95.75,1.8,5449.4,58.3,Running,95.07,2026-10-25T12:00:00,2026-05-17T12:00:00
+167,MCH-0167,CNC Mill #167,Injection Molder,Line-D,Sri City SEZ - Bay 2,65.57,100.5,1.51,1201.0,22.6,Running,94.77,2026-11-08T12:00:00,2026-06-02T12:00:00
+168,MCH-0168,Robotic Welder #168,Hydraulic Press,Line-A,Tirupati Cleanroom,67.38,106.04,0.76,5071.9,129.7,Maintenance,99.8,2026-11-18T12:00:00,2026-01-27T12:00:00
+169,MCH-0169,Robotic Welder #169,Packaging Unit,Line-C,Kakinada Unit - Bay 4,63.0,103.43,2.69,5173.9,145.3,Offline,92.51,2026-11-12T12:00:00,2026-04-22T12:00:00
+170,MCH-0170,Conveyor Drive #170,Packaging Unit,Line-B,Tirupati Cleanroom,71.83,90.02,2.12,8497.6,142.3,Running,92.0,2026-09-16T12:00:00,2026-05-16T12:00:00
+171,MCH-0171,Injection Molder #171,Robotic Welder,Line-A,Kakinada Unit - Bay 4,64.7,107.72,1.02,4427.6,162.3,Running,84.47,2026-10-11T12:00:00,2025-10-24T12:00:00
+172,MCH-0172,Hydraulic Press #172,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,61.32,104.51,1.43,4970.3,180.8,Maintenance,83.22,2026-10-29T12:00:00,2026-07-19T12:00:00
+173,MCH-0173,Injection Molder #173,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,56.51,77.12,1.73,8014.7,158.0,Running,90.52,2026-12-08T12:00:00,2025-10-15T12:00:00
+174,MCH-0174,Robotic Welder #174,CNC Mill,Line-E,Sri City SEZ - Bay 2,68.48,98.42,1.21,2525.0,91.9,Running,91.13,2026-10-16T12:00:00,2026-02-28T12:00:00
+175,MCH-0175,Hydraulic Press #175,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,58.69,117.82,1.13,6501.2,187.8,Running,88.16,2026-10-16T12:00:00,2025-10-25T12:00:00
+176,MCH-0176,Injection Molder #176,Packaging Unit,Line-A,Tirupati Cleanroom,65.78,103.4,0.34,5461.3,85.4,Running,99.8,2026-11-08T12:00:00,2025-09-27T12:00:00
+177,MCH-0177,Injection Molder #177,Hydraulic Press,Line-D,Vijayawada Hub - Bay 3,101.48,164.35,6.7,6855.5,599.0,Critical,32.33,2026-11-01T12:00:00,2025-10-27T12:00:00
+178,MCH-0178,Conveyor Drive #178,CNC Mill,Line-C,Kakinada Unit - Bay 4,73.06,86.88,0.81,8340.3,140.4,Running,81.26,2026-09-21T12:00:00,2026-06-03T12:00:00
+179,MCH-0179,Injection Molder #179,Robotic Welder,Line-D,Vijayawada Hub - Bay 3,54.92,93.86,1.94,1562.3,38.4,Running,93.02,2026-10-24T12:00:00,2026-05-31T12:00:00
+180,MCH-0180,Robotic Welder #180,Robotic Welder,Line-C,Kakinada Unit - Bay 4,65.76,108.95,1.81,5375.2,154.8,Running,94.15,2026-10-02T12:00:00,2026-08-08T12:00:00
+181,MCH-0181,CNC Mill #181,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,77.2,87.9,1.29,1968.3,67.6,Running,97.06,2026-11-17T12:00:00,2025-09-05T12:00:00
+182,MCH-0182,Robotic Welder #182,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,57.22,106.76,1.7,2995.6,86.9,Running,93.54,2026-10-25T12:00:00,2026-06-22T12:00:00
+183,MCH-0183,Conveyor Drive #183,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,77.84,102.77,0.87,3181.7,88.7,Running,91.9,2026-11-15T12:00:00,2026-06-08T12:00:00
+184,MCH-0184,Hydraulic Press #184,Robotic Welder,Line-D,Tirupati Cleanroom,98.25,139.13,7.09,2049.7,197.1,Critical,33.21,2026-11-20T12:00:00,2025-11-03T12:00:00
+185,MCH-0185,Robotic Welder #185,CNC Mill,Line-E,Kakinada Unit - Bay 4,87.14,142.58,7.84,5618.9,568.9,Critical,39.31,2026-10-02T12:00:00,2026-03-28T12:00:00
+186,MCH-0186,Injection Molder #186,Packaging Unit,Line-C,Kakinada Unit - Bay 4,69.08,90.26,0.9,2652.9,66.8,Running,86.83,2026-10-05T12:00:00,2026-02-23T12:00:00
+187,MCH-0187,Injection Molder #187,Packaging Unit,Line-E,Sri City SEZ - Bay 2,67.69,98.43,0.46,5443.5,158.1,Running,91.35,2026-11-14T12:00:00,2026-01-05T12:00:00
+188,MCH-0188,Injection Molder #188,Robotic Welder,Line-E,Kakinada Unit - Bay 4,70.32,94.3,1.17,7276.0,82.9,Running,90.53,2026-10-05T12:00:00,2026-02-08T12:00:00
+189,MCH-0189,Robotic Welder #189,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,72.58,102.82,0.62,6544.7,112.7,Running,90.74,2026-11-24T12:00:00,2026-07-07T12:00:00
+190,MCH-0190,Injection Molder #190,Hydraulic Press,Line-A,Visakhapatnam Plant - Bay 1,67.03,91.48,0.76,7102.7,104.9,Running,96.61,2026-10-18T12:00:00,2025-08-09T12:00:00
+191,MCH-0191,Robotic Welder #191,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,69.76,94.71,2.18,2516.2,66.6,Running,93.68,2026-10-12T12:00:00,2026-01-29T12:00:00
+192,MCH-0192,Robotic Welder #192,Injection Molder,Line-B,Kakinada Unit - Bay 4,69.85,94.37,1.57,1445.5,54.4,Running,88.39,2026-11-18T12:00:00,2026-02-12T12:00:00
+193,MCH-0193,Packaging Unit #193,Hydraulic Press,Line-A,Visakhapatnam Plant - Bay 1,73.62,104.84,1.39,3085.1,72.8,Maintenance,95.22,2026-09-21T12:00:00,2026-02-15T12:00:00
+194,MCH-0194,Injection Molder #194,CNC Mill,Line-E,Vijayawada Hub - Bay 3,72.18,118.52,1.44,6167.8,94.0,Running,80.37,2026-11-07T12:00:00,2026-01-16T12:00:00
+195,MCH-0195,Conveyor Drive #195,Injection Molder,Line-C,Kakinada Unit - Bay 4,67.4,98.1,1.11,3684.6,140.5,Running,91.63,2026-10-01T12:00:00,2026-05-12T12:00:00
+196,MCH-0196,CNC Mill #196,Robotic Welder,Line-E,Tirupati Cleanroom,65.02,90.69,1.85,4833.8,148.3,Offline,77.31,2026-09-24T12:00:00,2025-12-22T12:00:00
+197,MCH-0197,Robotic Welder #197,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,72.2,96.3,1.66,5318.8,184.9,Running,91.98,2026-11-24T12:00:00,2026-03-09T12:00:00
+198,MCH-0198,Hydraulic Press #198,Robotic Welder,Line-D,Sri City SEZ - Bay 2,93.49,145.4,8.13,1667.0,149.3,Critical,32.08,2026-10-08T12:00:00,2025-11-08T12:00:00
+199,MCH-0199,CNC Mill #199,Robotic Welder,Line-C,Kakinada Unit - Bay 4,62.27,105.43,1.88,693.6,17.5,Running,89.28,2026-10-13T12:00:00,2025-12-30T12:00:00
+200,MCH-0200,Robotic Welder #200,CNC Mill,Line-C,Vijayawada Hub - Bay 3,64.35,96.43,1.59,3875.7,63.6,Running,92.17,2026-10-05T12:00:00,2025-09-04T12:00:00
+201,MCH-0201,CNC Mill #201,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,67.66,108.25,0.83,7464.7,186.6,Running,83.94,2026-10-28T12:00:00,2026-08-14T12:00:00
+202,MCH-0202,CNC Mill #202,Conveyor Drive,Line-B,Tirupati Cleanroom,91.91,158.71,7.12,4894.4,251.9,Critical,38.76,2026-10-08T12:00:00,2025-08-30T12:00:00
+203,MCH-0203,Robotic Welder #203,Packaging Unit,Line-C,Vijayawada Hub - Bay 3,60.26,98.59,0.3,2533.6,75.4,Running,90.4,2026-12-01T12:00:00,2026-08-01T12:00:00
+204,MCH-0204,Packaging Unit #204,Robotic Welder,Line-A,Tirupati Cleanroom,70.51,112.02,1.38,5113.6,121.0,Running,96.07,2026-12-07T12:00:00,2026-05-08T12:00:00
+205,MCH-0205,Hydraulic Press #205,CNC Mill,Line-B,Tirupati Cleanroom,59.82,102.04,1.03,6301.3,132.3,Running,92.88,2026-11-17T12:00:00,2025-11-11T12:00:00
+206,MCH-0206,Robotic Welder #206,Robotic Welder,Line-D,Kakinada Unit - Bay 4,94.63,153.66,7.14,7157.0,115.2,Critical,36.2,2026-10-08T12:00:00,2026-06-28T12:00:00
+207,MCH-0207,Robotic Welder #207,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,90.99,125.17,6.57,4608.6,440.2,Critical,42.45,2026-10-25T12:00:00,2026-04-05T12:00:00
+208,MCH-0208,Hydraulic Press #208,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,103.52,127.17,8.27,436.9,34.5,Critical,22.33,2026-11-03T12:00:00,2025-09-13T12:00:00
+209,MCH-0209,Conveyor Drive #209,Conveyor Drive,Line-E,Tirupati Cleanroom,70.9,96.58,1.95,7512.9,294.7,Running,88.61,2026-10-15T12:00:00,2026-03-12T12:00:00
+210,MCH-0210,Packaging Unit #210,CNC Mill,Line-D,Kakinada Unit - Bay 4,66.21,105.32,1.43,1654.4,39.3,Running,95.24,2026-11-11T12:00:00,2026-06-29T12:00:00
+211,MCH-0211,CNC Mill #211,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,87.35,162.2,4.54,853.7,58.6,Warning,56.28,2026-09-27T12:00:00,2026-05-30T12:00:00
+212,MCH-0212,Robotic Welder #212,Packaging Unit,Line-C,Sri City SEZ - Bay 2,67.68,105.84,0.8,562.4,10.6,Running,90.99,2026-12-07T12:00:00,2026-07-18T12:00:00
+213,MCH-0213,Injection Molder #213,Conveyor Drive,Line-E,Vijayawada Hub - Bay 3,100.58,128.95,4.68,4214.2,284.4,Critical,43.64,2026-09-21T12:00:00,2026-07-12T12:00:00
+214,MCH-0214,Hydraulic Press #214,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,91.02,134.44,7.96,7802.4,489.8,Critical,35.19,2026-11-14T12:00:00,2026-03-27T12:00:00
+215,MCH-0215,CNC Mill #215,Hydraulic Press,Line-B,Sri City SEZ - Bay 2,66.06,108.36,2.14,4909.8,69.5,Running,93.93,2026-09-18T12:00:00,2026-05-11T12:00:00
+216,MCH-0216,Robotic Welder #216,Hydraulic Press,Line-B,Sri City SEZ - Bay 2,66.94,90.62,1.25,1912.0,25.0,Running,90.59,2026-10-12T12:00:00,2025-10-12T12:00:00
+217,MCH-0217,Injection Molder #217,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,67.45,102.65,0.98,7475.5,209.8,Offline,91.06,2026-11-12T12:00:00,2026-03-20T12:00:00
+218,MCH-0218,Injection Molder #218,Injection Molder,Line-A,Sri City SEZ - Bay 2,68.27,105.69,1.14,7556.7,159.1,Running,93.34,2026-11-21T12:00:00,2026-08-17T12:00:00
+219,MCH-0219,Packaging Unit #219,Conveyor Drive,Line-E,Visakhapatnam Plant - Bay 1,56.75,102.9,2.11,7470.7,259.7,Running,87.2,2026-09-29T12:00:00,2025-09-27T12:00:00
+220,MCH-0220,Robotic Welder #220,CNC Mill,Line-A,Vijayawada Hub - Bay 3,66.26,112.83,1.7,6284.0,243.4,Running,86.62,2026-11-14T12:00:00,2026-05-07T12:00:00
+221,MCH-0221,CNC Mill #221,CNC Mill,Line-E,Sri City SEZ - Bay 2,65.71,90.16,2.13,4827.3,92.8,Running,91.88,2026-10-30T12:00:00,2026-01-05T12:00:00
+222,MCH-0222,Hydraulic Press #222,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,71.59,119.85,1.73,5063.8,201.2,Running,90.54,2026-10-17T12:00:00,2026-06-01T12:00:00
+223,MCH-0223,Packaging Unit #223,Robotic Welder,Line-E,Vijayawada Hub - Bay 3,77.64,113.15,0.62,3017.4,31.3,Running,87.67,2026-11-11T12:00:00,2025-12-27T12:00:00
+224,MCH-0224,Conveyor Drive #224,Packaging Unit,Line-E,Sri City SEZ - Bay 2,68.12,93.38,1.5,2320.0,47.3,Running,94.08,2026-11-18T12:00:00,2025-12-24T12:00:00
+225,MCH-0225,CNC Mill #225,CNC Mill,Line-E,Visakhapatnam Plant - Bay 1,66.59,106.09,1.55,2957.2,37.2,Running,93.85,2026-10-04T12:00:00,2025-12-26T12:00:00
+226,MCH-0226,Packaging Unit #226,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,62.7,100.24,1.51,7850.2,181.6,Running,88.61,2026-11-30T12:00:00,2026-04-21T12:00:00
+227,MCH-0227,Conveyor Drive #227,CNC Mill,Line-A,Sri City SEZ - Bay 2,57.92,94.0,1.22,6648.7,205.1,Maintenance,84.32,2026-10-10T12:00:00,2025-12-13T12:00:00
+228,MCH-0228,Packaging Unit #228,Injection Molder,Line-C,Tirupati Cleanroom,68.96,96.29,1.05,5055.0,95.8,Maintenance,96.98,2026-11-10T12:00:00,2026-08-09T12:00:00
+229,MCH-0229,Packaging Unit #229,CNC Mill,Line-B,Vijayawada Hub - Bay 3,73.45,105.14,1.85,6463.6,192.2,Running,92.94,2026-10-19T12:00:00,2025-12-19T12:00:00
+230,MCH-0230,Injection Molder #230,Hydraulic Press,Line-E,Sri City SEZ - Bay 2,70.77,89.31,1.16,7007.4,205.6,Offline,99.8,2026-12-11T12:00:00,2026-08-06T12:00:00
+231,MCH-0231,Injection Molder #231,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,109.4,160.38,8.67,3779.8,423.1,Critical,18.0,2026-12-10T12:00:00,2025-10-09T12:00:00
+232,MCH-0232,Conveyor Drive #232,Hydraulic Press,Line-D,Vijayawada Hub - Bay 3,66.77,127.93,1.87,5874.8,103.8,Running,92.62,2026-10-09T12:00:00,2025-11-21T12:00:00
+233,MCH-0233,Conveyor Drive #233,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,74.13,108.28,0.83,1808.8,31.0,Running,93.44,2026-12-09T12:00:00,2025-10-29T12:00:00
+234,MCH-0234,Robotic Welder #234,Injection Molder,Line-A,Kakinada Unit - Bay 4,90.96,143.22,8.57,4885.5,295.1,Critical,32.07,2026-10-01T12:00:00,2025-08-10T12:00:00
+235,MCH-0235,Conveyor Drive #235,Packaging Unit,Line-C,Kakinada Unit - Bay 4,70.07,95.98,1.79,5924.7,66.5,Running,96.54,2026-10-29T12:00:00,2025-12-07T12:00:00
+236,MCH-0236,Injection Molder #236,Robotic Welder,Line-D,Sri City SEZ - Bay 2,66.68,98.23,1.2,3175.9,47.3,Running,99.8,2026-10-07T12:00:00,2026-06-07T12:00:00
+237,MCH-0237,Injection Molder #237,Packaging Unit,Line-C,Sri City SEZ - Bay 2,67.64,105.03,0.97,6250.3,150.4,Running,87.17,2026-11-14T12:00:00,2026-08-24T12:00:00
+238,MCH-0238,Packaging Unit #238,Injection Molder,Line-A,Kakinada Unit - Bay 4,67.86,121.42,1.45,6729.9,68.5,Running,98.31,2026-09-22T12:00:00,2025-08-29T12:00:00
+239,MCH-0239,Packaging Unit #239,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,61.78,95.52,1.84,3197.8,74.5,Running,96.96,2026-10-02T12:00:00,2025-12-16T12:00:00
+240,MCH-0240,Injection Molder #240,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,73.43,107.7,0.96,8037.6,117.9,Running,85.83,2026-12-07T12:00:00,2026-07-16T12:00:00
+241,MCH-0241,Hydraulic Press #241,CNC Mill,Line-C,Sri City SEZ - Bay 2,70.17,112.64,0.53,7069.9,145.4,Running,92.27,2026-10-09T12:00:00,2026-02-03T12:00:00
+242,MCH-0242,Conveyor Drive #242,Injection Molder,Line-A,Sri City SEZ - Bay 2,66.12,115.02,2.31,7936.2,205.6,Running,86.93,2026-11-28T12:00:00,2026-06-26T12:00:00
+243,MCH-0243,Packaging Unit #243,Injection Molder,Line-C,Tirupati Cleanroom,67.67,115.5,1.9,1126.3,36.3,Running,85.7,2026-11-17T12:00:00,2026-08-14T12:00:00
+244,MCH-0244,Packaging Unit #244,Injection Molder,Line-C,Kakinada Unit - Bay 4,67.03,103.6,1.45,5468.7,65.0,Running,80.91,2026-10-21T12:00:00,2025-08-24T12:00:00
+245,MCH-0245,Injection Molder #245,Injection Molder,Line-E,Vijayawada Hub - Bay 3,68.77,101.76,1.15,4978.0,199.0,Running,92.48,2026-10-07T12:00:00,2026-08-26T12:00:00
+246,MCH-0246,Hydraulic Press #246,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,95.11,139.65,8.35,7778.8,968.2,Critical,29.48,2026-10-02T12:00:00,2026-07-10T12:00:00
+247,MCH-0247,Injection Molder #247,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,76.58,99.41,1.53,2918.2,104.5,Running,99.8,2026-11-12T12:00:00,2026-05-28T12:00:00
+248,MCH-0248,CNC Mill #248,CNC Mill,Line-D,Visakhapatnam Plant - Bay 1,70.13,104.46,1.37,4431.3,59.3,Running,87.88,2026-11-02T12:00:00,2025-12-29T12:00:00
+249,MCH-0249,Injection Molder #249,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,73.63,99.47,1.29,5129.8,66.9,Offline,95.96,2026-10-15T12:00:00,2026-02-03T12:00:00
+250,MCH-0250,Conveyor Drive #250,CNC Mill,Line-A,Tirupati Cleanroom,74.4,111.17,0.84,1840.1,26.4,Running,89.68,2026-10-19T12:00:00,2026-01-20T12:00:00
+251,MCH-0251,Injection Molder #251,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,57.1,95.37,1.53,2777.4,44.3,Running,94.1,2026-12-02T12:00:00,2025-08-20T12:00:00
+252,MCH-0252,Robotic Welder #252,Conveyor Drive,Line-C,Tirupati Cleanroom,56.3,111.51,1.26,7176.8,233.7,Running,94.66,2026-11-03T12:00:00,2026-05-09T12:00:00
+253,MCH-0253,CNC Mill #253,Injection Molder,Line-A,Kakinada Unit - Bay 4,57.28,102.25,0.91,5187.1,145.2,Running,93.53,2026-12-10T12:00:00,2026-01-28T12:00:00
+254,MCH-0254,Injection Molder #254,Injection Molder,Line-D,Visakhapatnam Plant - Bay 1,73.48,88.85,1.68,2624.9,31.3,Running,95.79,2026-11-14T12:00:00,2026-04-18T12:00:00
+255,MCH-0255,CNC Mill #255,Hydraulic Press,Line-E,Vijayawada Hub - Bay 3,103.21,160.16,5.62,2996.3,291.1,Critical,36.39,2026-11-17T12:00:00,2026-07-08T12:00:00
+256,MCH-0256,Hydraulic Press #256,Injection Molder,Line-D,Sri City SEZ - Bay 2,78.58,89.94,1.54,2288.7,68.4,Running,85.57,2026-09-27T12:00:00,2026-07-05T12:00:00
+257,MCH-0257,Injection Molder #257,Injection Molder,Line-A,Tirupati Cleanroom,65.58,104.59,1.62,7367.5,145.7,Running,90.97,2026-12-13T12:00:00,2026-07-16T12:00:00
+258,MCH-0258,Packaging Unit #258,Conveyor Drive,Line-E,Tirupati Cleanroom,62.11,89.18,1.38,3422.7,67.5,Running,97.48,2026-09-20T12:00:00,2025-11-23T12:00:00
+259,MCH-0259,Conveyor Drive #259,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,60.34,96.2,1.66,5313.1,121.1,Running,81.72,2026-10-20T12:00:00,2025-10-24T12:00:00
+260,MCH-0260,Injection Molder #260,Conveyor Drive,Line-D,Tirupati Cleanroom,65.11,93.49,1.34,3663.2,99.8,Running,86.12,2026-10-30T12:00:00,2026-02-28T12:00:00
+261,MCH-0261,Robotic Welder #261,Robotic Welder,Line-A,Visakhapatnam Plant - Bay 1,71.09,99.62,1.18,4841.6,56.8,Running,93.37,2026-11-01T12:00:00,2026-01-09T12:00:00
+262,MCH-0262,Hydraulic Press #262,Robotic Welder,Line-C,Tirupati Cleanroom,69.49,109.09,0.96,5626.6,162.1,Running,94.35,2026-09-27T12:00:00,2026-06-07T12:00:00
+263,MCH-0263,Packaging Unit #263,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,70.38,117.27,1.08,2822.1,82.5,Running,86.07,2026-11-29T12:00:00,2026-01-03T12:00:00
+264,MCH-0264,Injection Molder #264,Robotic Welder,Line-C,Kakinada Unit - Bay 4,101.8,154.39,7.81,736.6,36.4,Critical,26.27,2026-11-22T12:00:00,2026-03-21T12:00:00
+265,MCH-0265,Robotic Welder #265,CNC Mill,Line-B,Sri City SEZ - Bay 2,96.94,127.85,4.73,5766.7,254.5,Warning,46.66,2026-12-04T12:00:00,2025-11-25T12:00:00
+266,MCH-0266,Hydraulic Press #266,Packaging Unit,Line-C,Tirupati Cleanroom,100.63,140.66,7.95,6717.6,395.1,Critical,26.59,2026-11-20T12:00:00,2025-12-30T12:00:00
+267,MCH-0267,Packaging Unit #267,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,57.52,97.04,1.22,7537.9,176.0,Running,88.98,2026-10-09T12:00:00,2026-01-12T12:00:00
+268,MCH-0268,CNC Mill #268,Conveyor Drive,Line-C,Visakhapatnam Plant - Bay 1,69.73,107.12,1.04,1349.4,43.7,Running,95.24,2026-10-08T12:00:00,2026-03-22T12:00:00
+269,MCH-0269,Injection Molder #269,Packaging Unit,Line-D,Tirupati Cleanroom,99.74,130.2,5.19,5992.3,260.2,Critical,41.75,2026-10-21T12:00:00,2025-09-14T12:00:00
+270,MCH-0270,Injection Molder #270,Robotic Welder,Line-A,Kakinada Unit - Bay 4,59.65,94.85,0.41,4780.4,121.8,Running,93.82,2026-10-19T12:00:00,2025-09-09T12:00:00
+271,MCH-0271,Conveyor Drive #271,CNC Mill,Line-C,Kakinada Unit - Bay 4,101.03,155.18,5.94,7407.5,433.3,Critical,36.69,2026-09-28T12:00:00,2026-06-28T12:00:00
+272,MCH-0272,Robotic Welder #272,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,69.95,100.74,1.65,6597.0,242.5,Running,87.84,2026-11-21T12:00:00,2026-01-30T12:00:00
+273,MCH-0273,CNC Mill #273,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,99.89,159.22,7.72,2651.6,69.2,Critical,28.46,2026-10-22T12:00:00,2025-09-10T12:00:00
+274,MCH-0274,Packaging Unit #274,Robotic Welder,Line-B,Tirupati Cleanroom,61.75,106.07,2.0,6508.5,169.8,Running,84.94,2026-12-06T12:00:00,2026-03-24T12:00:00
+275,MCH-0275,Injection Molder #275,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,57.4,106.97,1.91,4791.5,189.2,Running,90.59,2026-09-19T12:00:00,2025-12-05T12:00:00
+276,MCH-0276,Conveyor Drive #276,Hydraulic Press,Line-C,Vijayawada Hub - Bay 3,91.16,158.05,8.88,1061.3,24.5,Critical,30.28,2026-10-09T12:00:00,2025-11-04T12:00:00
+277,MCH-0277,CNC Mill #277,Robotic Welder,Line-E,Kakinada Unit - Bay 4,87.78,160.55,7.96,7522.9,711.4,Critical,38.11,2026-09-16T12:00:00,2026-04-29T12:00:00
+278,MCH-0278,Conveyor Drive #278,Packaging Unit,Line-A,Tirupati Cleanroom,68.54,104.56,1.32,7639.3,112.1,Running,87.42,2026-10-31T12:00:00,2025-08-21T12:00:00
+279,MCH-0279,Robotic Welder #279,Robotic Welder,Line-A,Tirupati Cleanroom,69.48,105.03,1.36,5532.8,186.1,Running,84.69,2026-11-16T12:00:00,2025-09-12T12:00:00
+280,MCH-0280,Injection Molder #280,Injection Molder,Line-B,Vijayawada Hub - Bay 3,71.07,96.46,1.09,8231.2,91.4,Running,98.25,2026-10-07T12:00:00,2026-04-06T12:00:00
+281,MCH-0281,Packaging Unit #281,Robotic Welder,Line-E,Vijayawada Hub - Bay 3,66.17,105.78,2.54,4319.0,74.2,Running,91.95,2026-12-12T12:00:00,2026-08-15T12:00:00
+282,MCH-0282,Injection Molder #282,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,109.68,154.79,8.58,4127.4,263.0,Critical,18.0,2026-09-20T12:00:00,2026-04-15T12:00:00
+283,MCH-0283,Injection Molder #283,Robotic Welder,Line-E,Tirupati Cleanroom,74.36,79.82,1.82,2253.1,58.2,Running,90.96,2026-11-15T12:00:00,2026-06-08T12:00:00
+284,MCH-0284,Injection Molder #284,Packaging Unit,Line-E,Sri City SEZ - Bay 2,104.4,146.96,7.6,972.9,135.6,Critical,25.02,2026-09-28T12:00:00,2025-08-04T12:00:00
+285,MCH-0285,Packaging Unit #285,Packaging Unit,Line-E,Sri City SEZ - Bay 2,57.67,95.23,0.68,6971.0,239.5,Running,91.22,2026-09-16T12:00:00,2026-03-04T12:00:00
+286,MCH-0286,Hydraulic Press #286,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,62.99,100.62,0.52,5410.1,138.4,Running,89.34,2026-10-21T12:00:00,2025-09-08T12:00:00
+287,MCH-0287,Conveyor Drive #287,Conveyor Drive,Line-D,Tirupati Cleanroom,64.55,104.29,1.85,4905.9,123.9,Maintenance,90.52,2026-11-13T12:00:00,2025-11-19T12:00:00
+288,MCH-0288,CNC Mill #288,Conveyor Drive,Line-B,Vijayawada Hub - Bay 3,62.95,105.09,1.41,866.2,26.3,Running,89.48,2026-10-29T12:00:00,2025-11-23T12:00:00
+289,MCH-0289,Hydraulic Press #289,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,67.27,108.8,1.16,3632.9,112.2,Running,99.8,2026-11-17T12:00:00,2025-10-02T12:00:00
+290,MCH-0290,CNC Mill #290,Packaging Unit,Line-B,Kakinada Unit - Bay 4,74.43,112.97,1.67,2297.4,59.2,Running,86.52,2026-10-28T12:00:00,2025-10-24T12:00:00
+291,MCH-0291,Robotic Welder #291,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,69.62,119.61,1.51,1045.2,37.9,Running,89.01,2026-09-26T12:00:00,2026-02-12T12:00:00
+292,MCH-0292,Hydraulic Press #292,Injection Molder,Line-B,Visakhapatnam Plant - Bay 1,69.29,102.16,0.95,4931.1,117.7,Running,92.13,2026-12-04T12:00:00,2025-09-15T12:00:00
+293,MCH-0293,CNC Mill #293,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,70.77,76.94,1.57,7374.7,79.0,Running,99.8,2026-09-19T12:00:00,2026-05-28T12:00:00
+294,MCH-0294,Injection Molder #294,Conveyor Drive,Line-D,Kakinada Unit - Bay 4,107.34,148.26,6.61,4824.2,206.6,Critical,27.52,2026-11-02T12:00:00,2026-01-08T12:00:00
+295,MCH-0295,Packaging Unit #295,CNC Mill,Line-B,Sri City SEZ - Bay 2,102.8,154.38,7.36,2990.0,351.1,Critical,27.71,2026-11-02T12:00:00,2025-11-23T12:00:00
+296,MCH-0296,Robotic Welder #296,Hydraulic Press,Line-A,Vijayawada Hub - Bay 3,91.07,150.48,5.56,1235.3,37.2,Warning,47.63,2026-12-07T12:00:00,2026-07-01T12:00:00
+297,MCH-0297,Robotic Welder #297,Packaging Unit,Line-E,Sri City SEZ - Bay 2,72.24,108.13,1.91,2820.4,47.1,Running,93.92,2026-10-30T12:00:00,2025-10-26T12:00:00
+298,MCH-0298,CNC Mill #298,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,57.74,96.11,1.34,7202.8,90.4,Running,92.94,2026-12-03T12:00:00,2025-08-15T12:00:00
+299,MCH-0299,CNC Mill #299,Robotic Welder,Line-E,Vijayawada Hub - Bay 3,67.31,95.22,1.32,1212.0,42.7,Running,92.61,2026-11-04T12:00:00,2026-02-06T12:00:00
+300,MCH-0300,CNC Mill #300,Injection Molder,Line-C,Visakhapatnam Plant - Bay 1,107.66,126.09,4.85,6832.1,481.2,Critical,36.39,2026-11-20T12:00:00,2025-09-18T12:00:00
+301,MCH-0301,Packaging Unit #301,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,72.62,106.68,1.38,1114.6,28.8,Running,96.55,2026-10-25T12:00:00,2026-05-19T12:00:00
+302,MCH-0302,Conveyor Drive #302,CNC Mill,Line-E,Tirupati Cleanroom,73.21,97.21,1.27,2666.4,63.9,Running,83.31,2026-10-12T12:00:00,2026-09-02T12:00:00
+303,MCH-0303,Conveyor Drive #303,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,68.95,94.7,1.07,6992.5,254.0,Maintenance,97.87,2026-11-21T12:00:00,2026-08-18T12:00:00
+304,MCH-0304,CNC Mill #304,Robotic Welder,Line-C,Tirupati Cleanroom,60.54,105.14,2.42,2228.4,48.6,Running,92.03,2026-10-18T12:00:00,2025-12-17T12:00:00
+305,MCH-0305,Packaging Unit #305,Packaging Unit,Line-B,Kakinada Unit - Bay 4,69.86,110.94,1.26,557.5,10.0,Running,89.11,2026-11-29T12:00:00,2026-08-14T12:00:00
+306,MCH-0306,CNC Mill #306,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,76.41,105.73,1.66,4028.2,45.8,Running,95.42,2026-10-28T12:00:00,2026-03-17T12:00:00
+307,MCH-0307,Robotic Welder #307,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,68.41,104.73,1.23,369.1,5.4,Running,84.35,2026-09-17T12:00:00,2026-02-18T12:00:00
+308,MCH-0308,Packaging Unit #308,CNC Mill,Line-C,Tirupati Cleanroom,71.31,122.23,1.22,5372.1,182.5,Running,88.31,2026-11-17T12:00:00,2026-04-04T12:00:00
+309,MCH-0309,Injection Molder #309,Injection Molder,Line-B,Vijayawada Hub - Bay 3,99.92,164.82,8.75,2073.4,224.4,Critical,23.07,2026-11-11T12:00:00,2026-04-21T12:00:00
+310,MCH-0310,Hydraulic Press #310,Robotic Welder,Line-D,Vijayawada Hub - Bay 3,103.31,145.03,6.73,7076.0,380.3,Critical,30.52,2026-10-19T12:00:00,2025-12-13T12:00:00
+311,MCH-0311,CNC Mill #311,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,69.13,101.71,1.85,1142.9,35.0,Running,96.37,2026-10-14T12:00:00,2025-08-16T12:00:00
+312,MCH-0312,Packaging Unit #312,CNC Mill,Line-B,Vijayawada Hub - Bay 3,70.29,101.83,1.91,7355.2,254.2,Running,97.58,2026-10-29T12:00:00,2026-03-07T12:00:00
+313,MCH-0313,Conveyor Drive #313,Injection Molder,Line-C,Vijayawada Hub - Bay 3,100.8,131.26,4.49,4364.0,415.4,Critical,44.43,2026-09-17T12:00:00,2025-09-29T12:00:00
+314,MCH-0314,Packaging Unit #314,CNC Mill,Line-E,Sri City SEZ - Bay 2,77.1,103.42,2.5,5415.3,73.7,Maintenance,91.89,2026-10-11T12:00:00,2026-08-13T12:00:00
+315,MCH-0315,Injection Molder #315,Injection Molder,Line-A,Kakinada Unit - Bay 4,107.41,154.75,8.66,8326.6,1050.2,Critical,18.0,2026-10-09T12:00:00,2026-07-14T12:00:00
+316,MCH-0316,Robotic Welder #316,Robotic Welder,Line-A,Sri City SEZ - Bay 2,70.3,114.43,1.57,7871.4,119.8,Maintenance,99.8,2026-11-06T12:00:00,2026-04-11T12:00:00
+317,MCH-0317,Hydraulic Press #317,Injection Molder,Line-C,Kakinada Unit - Bay 4,76.99,111.5,1.41,2597.6,43.1,Running,89.92,2026-10-01T12:00:00,2026-03-19T12:00:00
+318,MCH-0318,Robotic Welder #318,CNC Mill,Line-D,Kakinada Unit - Bay 4,66.28,99.38,1.33,1042.6,18.8,Running,91.68,2026-11-05T12:00:00,2026-02-17T12:00:00
+319,MCH-0319,Robotic Welder #319,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,69.94,112.93,2.13,565.4,7.9,Running,92.02,2026-10-16T12:00:00,2026-01-20T12:00:00
+320,MCH-0320,Packaging Unit #320,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,66.32,103.1,1.6,3561.7,71.1,Running,89.53,2026-09-20T12:00:00,2025-09-22T12:00:00
+321,MCH-0321,Conveyor Drive #321,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,59.07,94.34,1.35,665.4,6.9,Running,95.48,2026-12-11T12:00:00,2026-06-24T12:00:00
+322,MCH-0322,CNC Mill #322,CNC Mill,Line-B,Kakinada Unit - Bay 4,64.66,101.84,0.69,7313.3,115.2,Running,85.19,2026-11-28T12:00:00,2026-08-23T12:00:00
+323,MCH-0323,Hydraulic Press #323,CNC Mill,Line-D,Sri City SEZ - Bay 2,55.88,90.13,1.7,2242.4,45.9,Running,77.11,2026-12-10T12:00:00,2025-11-18T12:00:00
+324,MCH-0324,Packaging Unit #324,Robotic Welder,Line-C,Tirupati Cleanroom,89.03,149.65,7.05,8272.8,485.5,Critical,41.71,2026-11-05T12:00:00,2026-08-10T12:00:00
+325,MCH-0325,Hydraulic Press #325,Hydraulic Press,Line-E,Sri City SEZ - Bay 2,64.86,103.04,0.99,7219.0,253.1,Running,94.9,2026-10-10T12:00:00,2026-03-18T12:00:00
+326,MCH-0326,Packaging Unit #326,Injection Molder,Line-C,Kakinada Unit - Bay 4,74.77,101.46,2.26,949.9,20.4,Running,97.11,2026-11-01T12:00:00,2026-05-24T12:00:00
+327,MCH-0327,Packaging Unit #327,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,68.41,103.41,1.31,7371.0,73.8,Running,90.75,2026-11-23T12:00:00,2026-08-14T12:00:00
+328,MCH-0328,Robotic Welder #328,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,62.95,90.78,1.06,2271.1,23.1,Running,98.49,2026-09-20T12:00:00,2026-02-04T12:00:00
+329,MCH-0329,Injection Molder #329,Robotic Welder,Line-B,Kakinada Unit - Bay 4,93.47,150.65,7.61,2423.5,127.9,Critical,34.8,2026-09-30T12:00:00,2026-05-30T12:00:00
+330,MCH-0330,Conveyor Drive #330,Hydraulic Press,Line-A,Visakhapatnam Plant - Bay 1,67.34,99.49,0.97,1542.8,19.9,Running,83.65,2026-11-02T12:00:00,2025-12-23T12:00:00
+331,MCH-0331,Packaging Unit #331,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,67.24,101.57,1.79,6298.9,215.1,Maintenance,94.03,2026-11-18T12:00:00,2025-11-21T12:00:00
+332,MCH-0332,Hydraulic Press #332,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,64.96,105.29,0.66,605.9,6.1,Offline,94.52,2026-11-17T12:00:00,2025-08-29T12:00:00
+333,MCH-0333,Injection Molder #333,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,71.64,89.91,1.88,5632.1,158.1,Running,90.17,2026-10-09T12:00:00,2026-03-05T12:00:00
+334,MCH-0334,Robotic Welder #334,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,69.37,91.31,1.62,3781.9,86.1,Running,91.45,2026-11-23T12:00:00,2025-08-05T12:00:00
+335,MCH-0335,Conveyor Drive #335,Injection Molder,Line-D,Kakinada Unit - Bay 4,74.91,113.52,1.58,4604.5,158.1,Running,89.49,2026-10-20T12:00:00,2025-12-15T12:00:00
+336,MCH-0336,Packaging Unit #336,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,70.17,119.07,1.37,5290.3,186.2,Running,84.28,2026-11-24T12:00:00,2026-07-13T12:00:00
+337,MCH-0337,Injection Molder #337,Injection Molder,Line-B,Kakinada Unit - Bay 4,63.07,108.64,1.33,1476.9,35.1,Running,87.34,2026-09-19T12:00:00,2025-08-06T12:00:00
+338,MCH-0338,Conveyor Drive #338,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,69.54,97.71,0.93,2641.7,28.9,Running,89.83,2026-11-30T12:00:00,2025-10-02T12:00:00
+339,MCH-0339,Injection Molder #339,Hydraulic Press,Line-D,Sri City SEZ - Bay 2,105.5,140.28,7.01,2293.3,69.3,Critical,27.1,2026-10-15T12:00:00,2026-02-04T12:00:00
+340,MCH-0340,Robotic Welder #340,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,59.66,94.29,0.91,4911.7,70.6,Running,84.34,2026-10-24T12:00:00,2026-02-14T12:00:00
+341,MCH-0341,Hydraulic Press #341,Robotic Welder,Line-E,Kakinada Unit - Bay 4,98.62,137.46,6.33,3828.4,490.2,Critical,36.83,2026-09-19T12:00:00,2026-02-22T12:00:00
+342,MCH-0342,Injection Molder #342,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,59.94,93.42,0.78,5766.8,202.7,Running,94.89,2026-10-30T12:00:00,2026-01-22T12:00:00
+343,MCH-0343,Packaging Unit #343,Injection Molder,Line-D,Tirupati Cleanroom,58.91,99.32,1.17,1002.1,38.2,Running,93.32,2026-10-18T12:00:00,2025-08-16T12:00:00
+344,MCH-0344,CNC Mill #344,Conveyor Drive,Line-A,Visakhapatnam Plant - Bay 1,65.76,99.4,1.08,3195.4,119.4,Running,88.2,2026-10-23T12:00:00,2025-09-03T12:00:00
+345,MCH-0345,Hydraulic Press #345,Injection Molder,Line-C,Tirupati Cleanroom,79.45,112.44,1.08,1391.8,16.2,Running,89.63,2026-11-03T12:00:00,2025-11-28T12:00:00
+346,MCH-0346,Conveyor Drive #346,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,73.99,91.49,0.89,481.6,11.5,Maintenance,88.58,2026-12-07T12:00:00,2026-06-09T12:00:00
+347,MCH-0347,Conveyor Drive #347,Injection Molder,Line-C,Kakinada Unit - Bay 4,64.55,99.71,0.75,5665.4,184.1,Running,94.91,2026-11-06T12:00:00,2026-08-13T12:00:00
+348,MCH-0348,Hydraulic Press #348,Conveyor Drive,Line-A,Tirupati Cleanroom,65.22,103.36,1.8,4876.0,122.6,Running,83.65,2026-11-25T12:00:00,2025-08-14T12:00:00
+349,MCH-0349,Hydraulic Press #349,Conveyor Drive,Line-D,Vijayawada Hub - Bay 3,65.25,113.58,2.15,8426.0,117.5,Running,92.78,2026-12-03T12:00:00,2025-10-22T12:00:00
+350,MCH-0350,Hydraulic Press #350,CNC Mill,Line-C,Tirupati Cleanroom,63.17,96.58,0.47,4371.5,112.1,Running,97.44,2026-10-21T12:00:00,2026-07-03T12:00:00
+351,MCH-0351,Robotic Welder #351,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,59.51,100.37,2.19,6102.7,89.7,Running,99.8,2026-11-15T12:00:00,2025-10-02T12:00:00
+352,MCH-0352,Injection Molder #352,Robotic Welder,Line-C,Kakinada Unit - Bay 4,67.58,96.91,1.43,6078.5,149.9,Offline,88.61,2026-10-17T12:00:00,2026-01-08T12:00:00
+353,MCH-0353,Robotic Welder #353,Conveyor Drive,Line-C,Tirupati Cleanroom,65.63,118.67,2.0,1770.4,62.7,Running,81.76,2026-10-08T12:00:00,2026-01-17T12:00:00
+354,MCH-0354,Hydraulic Press #354,Robotic Welder,Line-D,Sri City SEZ - Bay 2,61.78,102.27,0.3,3377.1,77.1,Running,85.58,2026-10-25T12:00:00,2026-04-24T12:00:00
+355,MCH-0355,Conveyor Drive #355,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,104.56,159.92,8.46,7516.6,516.6,Critical,20.4,2026-11-07T12:00:00,2026-05-15T12:00:00
+356,MCH-0356,CNC Mill #356,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,70.7,91.39,1.3,6546.5,150.5,Running,88.72,2026-10-05T12:00:00,2026-05-19T12:00:00
+357,MCH-0357,Hydraulic Press #357,Packaging Unit,Line-D,Kakinada Unit - Bay 4,60.58,96.01,1.46,3122.6,91.1,Running,98.45,2026-09-23T12:00:00,2026-02-09T12:00:00
+358,MCH-0358,CNC Mill #358,Injection Molder,Line-A,Kakinada Unit - Bay 4,108.6,139.36,6.23,1946.8,159.5,Critical,28.36,2026-12-03T12:00:00,2025-11-29T12:00:00
+359,MCH-0359,Packaging Unit #359,Conveyor Drive,Line-D,Kakinada Unit - Bay 4,62.56,111.7,1.85,1936.9,36.6,Running,92.04,2026-10-15T12:00:00,2025-09-20T12:00:00
+360,MCH-0360,Packaging Unit #360,Hydraulic Press,Line-A,Vijayawada Hub - Bay 3,70.97,96.45,2.07,6463.2,98.2,Running,89.42,2026-11-27T12:00:00,2025-09-20T12:00:00
+361,MCH-0361,Robotic Welder #361,Hydraulic Press,Line-B,Tirupati Cleanroom,65.83,109.15,1.1,5414.7,105.9,Running,90.37,2026-11-26T12:00:00,2026-07-14T12:00:00
+362,MCH-0362,Conveyor Drive #362,Packaging Unit,Line-E,Sri City SEZ - Bay 2,65.14,100.1,1.32,6962.8,103.3,Running,84.42,2026-11-15T12:00:00,2026-06-14T12:00:00
+363,MCH-0363,Conveyor Drive #363,CNC Mill,Line-E,Tirupati Cleanroom,99.64,132.79,7.6,8188.3,304.1,Critical,29.3,2026-11-03T12:00:00,2025-12-20T12:00:00
+364,MCH-0364,CNC Mill #364,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,67.33,99.86,1.72,4657.9,68.6,Running,96.04,2026-12-05T12:00:00,2026-03-10T12:00:00
+365,MCH-0365,CNC Mill #365,Robotic Welder,Line-A,Kakinada Unit - Bay 4,66.07,93.08,0.96,5773.2,193.3,Running,88.18,2026-11-20T12:00:00,2026-08-04T12:00:00
+366,MCH-0366,Robotic Welder #366,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,88.98,140.8,6.39,1375.8,87.3,Warning,45.19,2026-10-22T12:00:00,2026-03-13T12:00:00
+367,MCH-0367,Hydraulic Press #367,CNC Mill,Line-A,Kakinada Unit - Bay 4,109.83,148.97,6.03,4432.0,225.3,Critical,28.3,2026-09-27T12:00:00,2025-09-29T12:00:00
+368,MCH-0368,Packaging Unit #368,Injection Molder,Line-D,Vijayawada Hub - Bay 3,54.14,106.51,2.56,2111.3,30.8,Running,94.11,2026-11-21T12:00:00,2025-12-03T12:00:00
+369,MCH-0369,CNC Mill #369,Robotic Welder,Line-A,Tirupati Cleanroom,60.74,102.59,1.01,4299.4,78.3,Running,88.27,2026-11-20T12:00:00,2025-12-13T12:00:00
+370,MCH-0370,Robotic Welder #370,Packaging Unit,Line-E,Sri City SEZ - Bay 2,55.71,91.99,1.45,2106.0,67.7,Maintenance,95.9,2026-11-14T12:00:00,2025-11-23T12:00:00
+371,MCH-0371,CNC Mill #371,Packaging Unit,Line-C,Vijayawada Hub - Bay 3,60.06,109.93,2.34,3562.5,100.5,Running,82.19,2026-10-06T12:00:00,2025-08-05T12:00:00
+372,MCH-0372,Packaging Unit #372,CNC Mill,Line-E,Tirupati Cleanroom,72.72,102.63,1.65,3118.3,102.0,Running,99.8,2026-12-05T12:00:00,2026-03-03T12:00:00
+373,MCH-0373,Injection Molder #373,Robotic Welder,Line-B,Sri City SEZ - Bay 2,71.37,91.03,1.29,5687.2,60.4,Running,91.51,2026-11-19T12:00:00,2025-08-05T12:00:00
+374,MCH-0374,Injection Molder #374,CNC Mill,Line-A,Sri City SEZ - Bay 2,63.61,110.12,1.51,351.0,8.2,Maintenance,98.2,2026-11-21T12:00:00,2026-03-01T12:00:00
+375,MCH-0375,Injection Molder #375,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,55.9,105.03,0.79,7489.1,248.6,Running,97.28,2026-11-26T12:00:00,2026-08-20T12:00:00
+376,MCH-0376,Injection Molder #376,Packaging Unit,Line-C,Tirupati Cleanroom,61.58,94.12,1.93,1474.7,22.7,Running,92.77,2026-11-25T12:00:00,2025-11-09T12:00:00
+377,MCH-0377,Hydraulic Press #377,Robotic Welder,Line-A,Vijayawada Hub - Bay 3,98.21,154.27,7.26,1987.5,98.4,Critical,32.36,2026-12-08T12:00:00,2025-08-14T12:00:00
+378,MCH-0378,Injection Molder #378,Injection Molder,Line-D,Kakinada Unit - Bay 4,72.31,95.28,1.88,467.8,11.9,Running,99.8,2026-11-23T12:00:00,2026-08-03T12:00:00
+379,MCH-0379,Conveyor Drive #379,Injection Molder,Line-A,Kakinada Unit - Bay 4,75.41,93.97,0.98,1666.0,22.8,Running,99.05,2026-09-20T12:00:00,2026-01-14T12:00:00
+380,MCH-0380,Conveyor Drive #380,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,62.37,103.15,0.6,4523.4,80.4,Running,94.42,2026-12-07T12:00:00,2025-10-02T12:00:00
+381,MCH-0381,CNC Mill #381,CNC Mill,Line-E,Vijayawada Hub - Bay 3,100.55,153.86,5.52,7373.8,304.1,Critical,39.3,2026-12-06T12:00:00,2025-10-05T12:00:00
+382,MCH-0382,Injection Molder #382,Packaging Unit,Line-B,Sri City SEZ - Bay 2,90.16,140.24,8.21,1442.8,178.6,Critical,34.66,2026-10-16T12:00:00,2026-06-06T12:00:00
+383,MCH-0383,Conveyor Drive #383,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,72.42,91.86,0.94,5945.2,162.1,Maintenance,94.61,2026-10-07T12:00:00,2026-02-17T12:00:00
+384,MCH-0384,Injection Molder #384,CNC Mill,Line-D,Vijayawada Hub - Bay 3,65.0,108.7,1.2,5252.8,120.8,Running,89.75,2026-11-23T12:00:00,2025-12-30T12:00:00
+385,MCH-0385,Hydraulic Press #385,Packaging Unit,Line-C,Sri City SEZ - Bay 2,66.4,93.98,1.26,5214.5,169.4,Running,83.01,2026-11-22T12:00:00,2026-06-26T12:00:00
+386,MCH-0386,Robotic Welder #386,Conveyor Drive,Line-A,Tirupati Cleanroom,65.48,101.71,1.69,4488.0,79.1,Running,77.64,2026-10-08T12:00:00,2025-12-02T12:00:00
+387,MCH-0387,CNC Mill #387,Conveyor Drive,Line-A,Tirupati Cleanroom,59.76,111.94,1.28,3500.9,36.8,Running,86.48,2026-09-29T12:00:00,2026-07-22T12:00:00
+388,MCH-0388,CNC Mill #388,Injection Molder,Line-E,Vijayawada Hub - Bay 3,67.13,109.21,1.89,2074.2,27.5,Running,94.92,2026-11-16T12:00:00,2026-09-01T12:00:00
+389,MCH-0389,Conveyor Drive #389,CNC Mill,Line-E,Visakhapatnam Plant - Bay 1,65.5,102.27,2.17,1284.4,28.7,Running,99.11,2026-11-27T12:00:00,2025-09-30T12:00:00
+390,MCH-0390,Packaging Unit #390,Injection Molder,Line-B,Sri City SEZ - Bay 2,67.74,99.43,1.55,3780.3,39.2,Running,90.89,2026-11-26T12:00:00,2025-09-07T12:00:00
+391,MCH-0391,CNC Mill #391,CNC Mill,Line-D,Vijayawada Hub - Bay 3,70.97,112.31,1.84,748.8,27.3,Running,89.62,2026-10-17T12:00:00,2026-01-17T12:00:00
+392,MCH-0392,Packaging Unit #392,Injection Molder,Line-D,Tirupati Cleanroom,66.8,122.75,2.06,3434.8,36.8,Running,94.56,2026-10-11T12:00:00,2025-10-13T12:00:00
+393,MCH-0393,Robotic Welder #393,Hydraulic Press,Line-B,Sri City SEZ - Bay 2,61.2,101.62,0.45,462.1,17.3,Running,88.28,2026-11-28T12:00:00,2026-05-04T12:00:00
+394,MCH-0394,Conveyor Drive #394,Robotic Welder,Line-A,Kakinada Unit - Bay 4,75.48,107.3,1.15,3359.6,94.0,Running,90.66,2026-10-05T12:00:00,2025-08-18T12:00:00
+395,MCH-0395,CNC Mill #395,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,63.69,93.24,1.38,7259.1,128.1,Running,91.59,2026-10-11T12:00:00,2025-11-23T12:00:00
+396,MCH-0396,Injection Molder #396,Injection Molder,Line-D,Tirupati Cleanroom,78.26,112.01,2.05,2895.6,73.3,Running,99.8,2026-11-01T12:00:00,2026-03-15T12:00:00
+397,MCH-0397,Robotic Welder #397,Conveyor Drive,Line-E,Vijayawada Hub - Bay 3,66.59,96.82,1.58,4023.0,119.9,Running,87.74,2026-12-01T12:00:00,2025-09-15T12:00:00
+398,MCH-0398,Packaging Unit #398,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,57.99,92.82,1.0,7559.3,202.1,Running,93.07,2026-11-03T12:00:00,2026-02-27T12:00:00
+399,MCH-0399,Hydraulic Press #399,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,69.35,103.68,1.89,2555.4,51.8,Running,95.6,2026-11-01T12:00:00,2026-07-18T12:00:00
+400,MCH-0400,Packaging Unit #400,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,64.32,111.22,2.11,1259.8,29.9,Running,83.75,2026-09-25T12:00:00,2026-02-20T12:00:00
+401,MCH-0401,Injection Molder #401,Packaging Unit,Line-B,Sri City SEZ - Bay 2,99.82,149.24,4.94,1526.5,185.2,Critical,42.97,2026-09-26T12:00:00,2026-05-04T12:00:00
+402,MCH-0402,Packaging Unit #402,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,65.83,115.5,0.3,5408.0,127.0,Running,86.22,2026-09-30T12:00:00,2026-04-01T12:00:00
+403,MCH-0403,Injection Molder #403,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,62.38,102.52,1.68,535.2,9.8,Running,89.82,2026-12-01T12:00:00,2025-11-09T12:00:00
+404,MCH-0404,Hydraulic Press #404,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,68.54,98.39,1.97,1060.8,41.7,Running,93.96,2026-12-01T12:00:00,2026-08-31T12:00:00
+405,MCH-0405,Injection Molder #405,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,62.12,112.02,2.07,750.1,7.7,Running,85.26,2026-09-19T12:00:00,2026-07-30T12:00:00
+406,MCH-0406,Robotic Welder #406,Conveyor Drive,Line-D,Visakhapatnam Plant - Bay 1,101.88,146.03,6.34,5958.4,72.6,Critical,33.84,2026-11-05T12:00:00,2026-05-20T12:00:00
+407,MCH-0407,CNC Mill #407,Packaging Unit,Line-D,Kakinada Unit - Bay 4,63.99,108.76,1.53,7552.7,169.3,Running,87.76,2026-09-25T12:00:00,2026-05-31T12:00:00
+408,MCH-0408,Injection Molder #408,Packaging Unit,Line-E,Tirupati Cleanroom,101.37,161.39,7.39,2867.3,268.3,Critical,28.84,2026-12-11T12:00:00,2025-10-08T12:00:00
+409,MCH-0409,Robotic Welder #409,CNC Mill,Line-D,Kakinada Unit - Bay 4,70.86,99.55,1.69,4083.7,160.5,Running,92.11,2026-12-09T12:00:00,2026-02-11T12:00:00
+410,MCH-0410,Conveyor Drive #410,Packaging Unit,Line-E,Kakinada Unit - Bay 4,69.43,96.97,0.3,3390.5,73.0,Running,85.59,2026-10-23T12:00:00,2026-01-02T12:00:00
+411,MCH-0411,Hydraulic Press #411,Packaging Unit,Line-A,Tirupati Cleanroom,103.04,145.2,6.33,6183.8,671.4,Critical,32.85,2026-11-22T12:00:00,2025-10-02T12:00:00
+412,MCH-0412,Conveyor Drive #412,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,79.26,105.14,1.08,4833.1,160.4,Running,90.43,2026-09-18T12:00:00,2026-06-21T12:00:00
+413,MCH-0413,Packaging Unit #413,Injection Molder,Line-D,Visakhapatnam Plant - Bay 1,67.86,99.14,1.2,3381.6,123.6,Running,84.32,2026-11-19T12:00:00,2025-10-31T12:00:00
+414,MCH-0414,Packaging Unit #414,Robotic Welder,Line-D,Kakinada Unit - Bay 4,70.11,107.61,1.65,2607.8,52.5,Running,89.8,2026-12-04T12:00:00,2026-07-25T12:00:00
+415,MCH-0415,Robotic Welder #415,Packaging Unit,Line-B,Kakinada Unit - Bay 4,61.68,102.77,0.97,8245.0,245.3,Running,82.7,2026-09-17T12:00:00,2025-08-27T12:00:00
+416,MCH-0416,Hydraulic Press #416,Conveyor Drive,Line-B,Tirupati Cleanroom,68.33,113.0,1.22,7355.2,210.4,Running,89.92,2026-12-05T12:00:00,2025-11-12T12:00:00
+417,MCH-0417,Robotic Welder #417,Conveyor Drive,Line-D,Sri City SEZ - Bay 2,51.12,101.22,1.08,1589.2,18.6,Maintenance,89.68,2026-11-23T12:00:00,2025-12-25T12:00:00
+418,MCH-0418,Packaging Unit #418,Packaging Unit,Line-D,Kakinada Unit - Bay 4,65.05,106.12,0.87,3048.8,85.5,Running,82.77,2026-10-04T12:00:00,2026-08-05T12:00:00
+419,MCH-0419,Packaging Unit #419,Packaging Unit,Line-C,Kakinada Unit - Bay 4,63.81,106.38,2.2,3310.2,103.5,Running,93.9,2026-11-02T12:00:00,2026-03-26T12:00:00
+420,MCH-0420,Hydraulic Press #420,Conveyor Drive,Line-B,Vijayawada Hub - Bay 3,94.76,134.33,5.74,2023.9,49.8,Critical,43.37,2026-11-14T12:00:00,2026-06-11T12:00:00
+421,MCH-0421,CNC Mill #421,Packaging Unit,Line-D,Sri City SEZ - Bay 2,59.22,106.99,1.18,4520.3,51.1,Running,85.56,2026-11-01T12:00:00,2025-12-20T12:00:00
+422,MCH-0422,Hydraulic Press #422,Conveyor Drive,Line-D,Visakhapatnam Plant - Bay 1,61.68,115.88,0.8,2118.1,53.0,Running,99.08,2026-09-21T12:00:00,2026-08-26T12:00:00
+423,MCH-0423,Injection Molder #423,Robotic Welder,Line-B,Sri City SEZ - Bay 2,70.41,114.0,1.94,3531.6,120.3,Running,88.98,2026-10-10T12:00:00,2025-08-27T12:00:00
+424,MCH-0424,CNC Mill #424,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,63.59,104.0,0.54,5384.3,105.8,Running,90.77,2026-09-18T12:00:00,2026-08-11T12:00:00
+425,MCH-0425,Hydraulic Press #425,Conveyor Drive,Line-A,Visakhapatnam Plant - Bay 1,68.53,83.46,1.9,5215.3,200.4,Running,89.93,2026-11-07T12:00:00,2026-04-14T12:00:00
+426,MCH-0426,CNC Mill #426,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,64.18,91.04,1.67,6399.2,219.2,Running,94.38,2026-10-03T12:00:00,2025-08-07T12:00:00
+427,MCH-0427,Injection Molder #427,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,58.47,113.79,1.05,6435.3,235.4,Running,98.4,2026-09-22T12:00:00,2026-04-19T12:00:00
+428,MCH-0428,Conveyor Drive #428,Robotic Welder,Line-B,Tirupati Cleanroom,64.31,107.29,1.39,3716.0,93.9,Running,89.15,2026-10-26T12:00:00,2026-04-25T12:00:00
+429,MCH-0429,Conveyor Drive #429,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,92.77,161.49,5.65,8291.8,343.2,Warning,45.63,2026-11-07T12:00:00,2025-11-20T12:00:00
+430,MCH-0430,Injection Molder #430,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,63.87,99.6,2.02,4898.6,59.0,Maintenance,89.23,2026-09-27T12:00:00,2026-05-20T12:00:00
+431,MCH-0431,Conveyor Drive #431,CNC Mill,Line-E,Visakhapatnam Plant - Bay 1,58.31,106.15,2.33,6634.6,210.4,Running,91.15,2026-09-22T12:00:00,2025-11-24T12:00:00
+432,MCH-0432,Hydraulic Press #432,Packaging Unit,Line-A,Sri City SEZ - Bay 2,65.48,92.12,2.1,5463.7,172.1,Running,96.77,2026-12-11T12:00:00,2026-02-27T12:00:00
+433,MCH-0433,Hydraulic Press #433,Packaging Unit,Line-C,Kakinada Unit - Bay 4,59.92,87.9,1.11,1699.6,46.4,Maintenance,83.73,2026-11-05T12:00:00,2026-03-31T12:00:00
+434,MCH-0434,Conveyor Drive #434,Injection Molder,Line-A,Sri City SEZ - Bay 2,100.69,146.51,5.01,5180.5,433.9,Critical,41.83,2026-10-09T12:00:00,2025-10-31T12:00:00
+435,MCH-0435,Robotic Welder #435,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,74.36,98.18,1.87,7020.9,111.7,Running,90.38,2026-10-07T12:00:00,2025-10-26T12:00:00
+436,MCH-0436,Injection Molder #436,CNC Mill,Line-B,Kakinada Unit - Bay 4,61.83,108.22,1.22,2864.1,82.7,Running,92.75,2026-11-26T12:00:00,2026-01-09T12:00:00
+437,MCH-0437,Robotic Welder #437,Robotic Welder,Line-E,Sri City SEZ - Bay 2,86.13,127.31,4.8,2375.6,303.8,Warning,56.02,2026-11-21T12:00:00,2026-02-10T12:00:00
+438,MCH-0438,Robotic Welder #438,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,78.9,110.47,1.52,6371.9,205.8,Running,96.86,2026-12-06T12:00:00,2025-09-10T12:00:00
+439,MCH-0439,Hydraulic Press #439,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,64.7,103.65,1.81,694.2,7.0,Running,85.31,2026-10-23T12:00:00,2026-02-06T12:00:00
+440,MCH-0440,Hydraulic Press #440,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,111.39,125.22,7.58,2257.9,306.6,Critical,18.83,2026-10-29T12:00:00,2026-04-06T12:00:00
+441,MCH-0441,Injection Molder #441,Injection Molder,Line-E,Vijayawada Hub - Bay 3,86.7,147.13,8.84,8333.1,448.7,Critical,34.5,2026-09-22T12:00:00,2026-02-24T12:00:00
+442,MCH-0442,CNC Mill #442,Injection Molder,Line-B,Visakhapatnam Plant - Bay 1,99.58,148.99,5.38,5299.9,672.9,Critical,40.9,2026-10-02T12:00:00,2026-09-05T12:00:00
+443,MCH-0443,Conveyor Drive #443,CNC Mill,Line-A,Vijayawada Hub - Bay 3,75.07,119.92,1.62,1097.2,35.3,Running,90.95,2026-11-20T12:00:00,2025-09-16T12:00:00
+444,MCH-0444,Hydraulic Press #444,Injection Molder,Line-A,Kakinada Unit - Bay 4,68.65,97.31,1.47,8189.3,175.7,Running,83.79,2026-11-14T12:00:00,2026-04-28T12:00:00
+445,MCH-0445,Packaging Unit #445,Packaging Unit,Line-B,Tirupati Cleanroom,65.25,92.3,1.74,3792.3,52.2,Running,86.62,2026-12-07T12:00:00,2026-04-05T12:00:00
+446,MCH-0446,Packaging Unit #446,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,64.73,108.36,1.23,351.8,6.4,Running,89.88,2026-12-01T12:00:00,2026-08-12T12:00:00
+447,MCH-0447,Packaging Unit #447,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,71.47,93.59,1.23,6089.4,182.4,Running,84.09,2026-10-05T12:00:00,2026-06-11T12:00:00
+448,MCH-0448,Robotic Welder #448,Robotic Welder,Line-A,Vijayawada Hub - Bay 3,63.92,92.37,0.93,8446.1,113.7,Running,83.7,2026-11-18T12:00:00,2025-08-19T12:00:00
+449,MCH-0449,Conveyor Drive #449,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,61.4,108.08,0.94,6493.2,210.2,Maintenance,91.2,2026-11-25T12:00:00,2026-05-20T12:00:00
+450,MCH-0450,Conveyor Drive #450,Conveyor Drive,Line-E,Kakinada Unit - Bay 4,69.77,119.11,0.67,6594.5,199.7,Running,86.79,2026-12-10T12:00:00,2026-05-23T12:00:00
+451,MCH-0451,Packaging Unit #451,Injection Molder,Line-B,Vijayawada Hub - Bay 3,73.72,90.62,1.31,2363.0,64.2,Running,96.23,2026-09-29T12:00:00,2026-08-12T12:00:00
+452,MCH-0452,Conveyor Drive #452,Robotic Welder,Line-D,Sri City SEZ - Bay 2,61.84,103.64,0.77,1465.5,56.8,Running,95.07,2026-10-24T12:00:00,2026-01-15T12:00:00
+453,MCH-0453,Conveyor Drive #453,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,62.01,97.62,1.31,5942.7,100.4,Running,90.55,2026-11-17T12:00:00,2025-12-19T12:00:00
+454,MCH-0454,Robotic Welder #454,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,66.75,111.6,2.28,8481.5,165.5,Running,94.8,2026-10-03T12:00:00,2026-03-06T12:00:00
+455,MCH-0455,Conveyor Drive #455,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,71.23,107.65,1.31,3734.4,72.0,Running,90.79,2026-11-02T12:00:00,2025-12-09T12:00:00
+456,MCH-0456,Robotic Welder #456,Packaging Unit,Line-D,Tirupati Cleanroom,92.05,153.46,4.93,3731.7,383.2,Warning,50.02,2026-11-21T12:00:00,2025-11-03T12:00:00
+457,MCH-0457,CNC Mill #457,Packaging Unit,Line-A,Vijayawada Hub - Bay 3,108.15,153.96,5.79,6551.4,685.8,Critical,31.06,2026-11-16T12:00:00,2026-01-08T12:00:00
+458,MCH-0458,Conveyor Drive #458,Robotic Welder,Line-A,Visakhapatnam Plant - Bay 1,73.94,87.06,1.65,6390.3,228.0,Running,93.66,2026-09-28T12:00:00,2025-08-20T12:00:00
+459,MCH-0459,CNC Mill #459,Injection Molder,Line-C,Tirupati Cleanroom,63.54,92.22,0.91,6833.9,259.4,Running,93.02,2026-12-08T12:00:00,2026-03-23T12:00:00
+460,MCH-0460,Injection Molder #460,Robotic Welder,Line-B,Tirupati Cleanroom,63.1,104.69,1.28,4749.0,152.3,Running,91.17,2026-11-27T12:00:00,2025-12-20T12:00:00
+461,MCH-0461,Packaging Unit #461,Packaging Unit,Line-E,Tirupati Cleanroom,66.42,105.77,0.74,2932.0,52.1,Running,86.55,2026-09-30T12:00:00,2026-03-15T12:00:00
+462,MCH-0462,Robotic Welder #462,Robotic Welder,Line-E,Sri City SEZ - Bay 2,57.17,89.36,1.25,2930.7,43.6,Running,90.12,2026-10-24T12:00:00,2025-12-16T12:00:00
+463,MCH-0463,Conveyor Drive #463,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,66.84,96.71,2.07,8136.9,113.3,Running,93.44,2026-11-08T12:00:00,2025-09-17T12:00:00
+464,MCH-0464,Conveyor Drive #464,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,62.7,108.14,1.42,5253.7,115.9,Running,98.46,2026-10-20T12:00:00,2026-01-31T12:00:00
+465,MCH-0465,CNC Mill #465,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,90.51,149.93,6.62,6743.4,644.9,Critical,42.62,2026-09-17T12:00:00,2026-01-08T12:00:00
+466,MCH-0466,CNC Mill #466,Injection Molder,Line-B,Kakinada Unit - Bay 4,61.49,110.79,0.82,1864.1,30.6,Running,91.64,2026-11-04T12:00:00,2026-06-18T12:00:00
+467,MCH-0467,CNC Mill #467,Robotic Welder,Line-E,Kakinada Unit - Bay 4,66.78,106.57,1.73,2884.1,45.4,Running,92.37,2026-10-05T12:00:00,2025-08-06T12:00:00
+468,MCH-0468,Conveyor Drive #468,Injection Molder,Line-C,Tirupati Cleanroom,76.81,109.21,0.59,6701.0,140.3,Running,99.8,2026-10-27T12:00:00,2025-12-29T12:00:00
+469,MCH-0469,Injection Molder #469,Injection Molder,Line-D,Kakinada Unit - Bay 4,62.21,107.01,1.29,7015.5,168.1,Running,98.9,2026-10-12T12:00:00,2025-08-07T12:00:00
+470,MCH-0470,Hydraulic Press #470,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,68.26,103.79,1.83,4490.0,159.9,Running,89.17,2026-11-12T12:00:00,2026-01-04T12:00:00
+471,MCH-0471,Hydraulic Press #471,Packaging Unit,Line-E,Tirupati Cleanroom,64.16,94.7,1.55,670.4,24.5,Running,97.14,2026-10-31T12:00:00,2025-10-10T12:00:00
+472,MCH-0472,Hydraulic Press #472,Injection Molder,Line-D,Visakhapatnam Plant - Bay 1,65.52,96.46,1.11,5438.5,203.3,Running,95.19,2026-10-14T12:00:00,2026-04-15T12:00:00
+473,MCH-0473,Conveyor Drive #473,Robotic Welder,Line-A,Tirupati Cleanroom,62.99,104.64,1.96,6494.0,141.4,Running,84.46,2026-11-12T12:00:00,2025-12-17T12:00:00
+474,MCH-0474,CNC Mill #474,CNC Mill,Line-C,Tirupati Cleanroom,58.69,106.56,1.86,1345.0,51.1,Running,90.07,2026-11-28T12:00:00,2025-09-05T12:00:00
+475,MCH-0475,Conveyor Drive #475,Hydraulic Press,Line-A,Vijayawada Hub - Bay 3,69.09,94.14,1.85,2453.5,85.5,Running,96.83,2026-10-04T12:00:00,2026-07-10T12:00:00
+476,MCH-0476,Robotic Welder #476,Robotic Welder,Line-C,Kakinada Unit - Bay 4,59.7,99.12,0.77,5555.4,131.6,Running,94.04,2026-10-08T12:00:00,2025-12-16T12:00:00
+477,MCH-0477,Hydraulic Press #477,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,68.84,98.87,1.04,6743.3,93.0,Running,87.15,2026-11-28T12:00:00,2026-04-01T12:00:00
+478,MCH-0478,Robotic Welder #478,Robotic Welder,Line-B,Sri City SEZ - Bay 2,63.67,99.19,2.53,1673.2,60.4,Running,87.15,2026-12-11T12:00:00,2025-08-13T12:00:00
+479,MCH-0479,Injection Molder #479,CNC Mill,Line-A,Tirupati Cleanroom,70.63,94.72,1.81,7924.5,253.0,Running,89.95,2026-10-26T12:00:00,2026-04-19T12:00:00
+480,MCH-0480,CNC Mill #480,Injection Molder,Line-D,Tirupati Cleanroom,68.39,98.44,1.68,7556.5,157.4,Running,97.05,2026-11-18T12:00:00,2025-12-16T12:00:00
+481,MCH-0481,Injection Molder #481,Robotic Welder,Line-D,Kakinada Unit - Bay 4,67.38,103.1,0.84,7690.8,203.1,Running,90.55,2026-10-30T12:00:00,2026-05-14T12:00:00
+482,MCH-0482,Conveyor Drive #482,Hydraulic Press,Line-B,Tirupati Cleanroom,70.26,107.3,1.48,4183.1,75.0,Running,84.16,2026-11-15T12:00:00,2026-07-15T12:00:00
+483,MCH-0483,Packaging Unit #483,Injection Molder,Line-D,Kakinada Unit - Bay 4,90.1,163.12,6.9,4283.9,256.9,Critical,41.53,2026-10-01T12:00:00,2025-11-26T12:00:00
+484,MCH-0484,Hydraulic Press #484,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,93.18,151.24,6.45,6603.3,836.1,Critical,41.1,2026-11-11T12:00:00,2025-10-11T12:00:00
+485,MCH-0485,Packaging Unit #485,Conveyor Drive,Line-D,Kakinada Unit - Bay 4,69.91,94.75,1.14,7885.0,149.4,Running,88.36,2026-12-10T12:00:00,2025-10-04T12:00:00
+486,MCH-0486,Injection Molder #486,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,72.9,97.44,1.32,8147.1,185.5,Running,85.94,2026-11-07T12:00:00,2026-04-18T12:00:00
+487,MCH-0487,Injection Molder #487,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,66.4,97.8,1.03,6764.6,179.1,Maintenance,97.45,2026-10-05T12:00:00,2026-07-16T12:00:00
+488,MCH-0488,Hydraulic Press #488,Packaging Unit,Line-A,Tirupati Cleanroom,91.83,135.43,4.27,2032.7,215.4,Warning,53.65,2026-09-26T12:00:00,2025-09-28T12:00:00
+489,MCH-0489,Packaging Unit #489,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,65.53,95.0,1.69,2900.8,73.9,Running,90.67,2026-11-24T12:00:00,2026-02-01T12:00:00
+490,MCH-0490,Packaging Unit #490,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,110.94,148.02,6.97,1994.6,218.3,Critical,22.41,2026-11-17T12:00:00,2025-11-15T12:00:00
+491,MCH-0491,Conveyor Drive #491,Conveyor Drive,Line-E,Visakhapatnam Plant - Bay 1,101.47,151.33,8.13,1950.3,242.0,Critical,24.9,2026-10-12T12:00:00,2026-03-05T12:00:00
+492,MCH-0492,Conveyor Drive #492,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,88.75,132.91,5.53,4345.3,466.4,Warning,49.87,2026-10-31T12:00:00,2026-06-23T12:00:00
+493,MCH-0493,CNC Mill #493,CNC Mill,Line-E,Sri City SEZ - Bay 2,68.35,109.25,1.17,5595.1,176.0,Running,86.16,2026-10-18T12:00:00,2026-07-14T12:00:00
+494,MCH-0494,CNC Mill #494,Robotic Welder,Line-B,Sri City SEZ - Bay 2,97.29,128.58,5.88,2095.9,270.6,Critical,40.36,2026-11-09T12:00:00,2025-09-18T12:00:00
+495,MCH-0495,Conveyor Drive #495,Injection Molder,Line-A,Tirupati Cleanroom,72.22,98.64,1.65,5548.6,117.0,Running,93.11,2026-10-21T12:00:00,2026-02-28T12:00:00
+496,MCH-0496,Injection Molder #496,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,76.24,105.77,1.65,8135.5,212.8,Running,94.36,2026-10-30T12:00:00,2025-11-17T12:00:00
+497,MCH-0497,CNC Mill #497,Robotic Welder,Line-D,Sri City SEZ - Bay 2,77.89,99.97,1.07,566.9,21.1,Running,96.76,2026-10-23T12:00:00,2025-08-20T12:00:00
+498,MCH-0498,Injection Molder #498,CNC Mill,Line-E,Vijayawada Hub - Bay 3,91.53,132.21,7.87,5184.2,171.4,Critical,35.2,2026-09-17T12:00:00,2025-10-15T12:00:00
+499,MCH-0499,CNC Mill #499,CNC Mill,Line-A,Tirupati Cleanroom,61.32,100.45,1.57,2515.3,57.2,Running,86.71,2026-11-11T12:00:00,2025-09-07T12:00:00
+500,MCH-0500,Hydraulic Press #500,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,66.39,103.31,1.13,2430.7,25.7,Running,88.22,2026-11-02T12:00:00,2026-07-03T12:00:00
+501,MCH-0501,Hydraulic Press #501,Robotic Welder,Line-D,Sri City SEZ - Bay 2,110.62,165.0,7.78,1142.1,144.9,Critical,18.49,2026-10-15T12:00:00,2025-11-12T12:00:00
+502,MCH-0502,Robotic Welder #502,Hydraulic Press,Line-A,Visakhapatnam Plant - Bay 1,66.1,103.41,1.18,6292.3,98.5,Running,90.92,2026-11-11T12:00:00,2026-03-12T12:00:00
+503,MCH-0503,CNC Mill #503,Robotic Welder,Line-B,Kakinada Unit - Bay 4,51.92,92.98,2.06,5065.0,142.3,Running,95.15,2026-10-12T12:00:00,2026-01-30T12:00:00
+504,MCH-0504,Robotic Welder #504,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,104.16,153.65,6.61,7430.7,723.9,Critical,30.38,2026-09-23T12:00:00,2026-04-13T12:00:00
+505,MCH-0505,CNC Mill #505,Hydraulic Press,Line-B,Tirupati Cleanroom,87.54,139.07,6.37,1626.7,56.3,Warning,46.59,2026-12-02T12:00:00,2026-06-05T12:00:00
+506,MCH-0506,Injection Molder #506,Conveyor Drive,Line-E,Kakinada Unit - Bay 4,64.92,102.42,1.65,968.8,21.1,Running,81.71,2026-10-13T12:00:00,2026-08-18T12:00:00
+507,MCH-0507,Robotic Welder #507,CNC Mill,Line-C,Kakinada Unit - Bay 4,73.54,101.16,0.44,2461.6,94.5,Maintenance,91.29,2026-10-17T12:00:00,2026-04-05T12:00:00
+508,MCH-0508,CNC Mill #508,Injection Molder,Line-A,Kakinada Unit - Bay 4,58.61,107.37,1.15,700.8,9.4,Running,88.97,2026-10-14T12:00:00,2026-09-03T12:00:00
+509,MCH-0509,CNC Mill #509,Robotic Welder,Line-E,Tirupati Cleanroom,63.58,105.7,2.01,7836.1,148.7,Running,94.24,2026-10-26T12:00:00,2026-04-30T12:00:00
+510,MCH-0510,Hydraulic Press #510,Conveyor Drive,Line-B,Vijayawada Hub - Bay 3,64.87,96.19,0.92,3880.0,73.2,Running,81.64,2026-09-17T12:00:00,2025-09-17T12:00:00
+511,MCH-0511,Conveyor Drive #511,Injection Molder,Line-D,Visakhapatnam Plant - Bay 1,102.48,161.25,8.79,5613.6,749.4,Critical,20.56,2026-10-20T12:00:00,2026-08-06T12:00:00
+512,MCH-0512,Conveyor Drive #512,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,65.5,92.12,1.35,399.6,8.4,Running,87.27,2026-12-01T12:00:00,2026-05-25T12:00:00
+513,MCH-0513,Hydraulic Press #513,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,69.15,109.26,1.06,1452.2,58.0,Running,91.09,2026-10-09T12:00:00,2026-01-01T12:00:00
+514,MCH-0514,Conveyor Drive #514,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,81.42,99.82,0.55,5333.6,195.4,Maintenance,88.09,2026-10-15T12:00:00,2026-05-09T12:00:00
+515,MCH-0515,Conveyor Drive #515,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,63.41,109.39,0.61,4479.1,121.9,Running,84.39,2026-11-05T12:00:00,2025-09-12T12:00:00
+516,MCH-0516,Injection Molder #516,Robotic Welder,Line-E,Vijayawada Hub - Bay 3,67.18,100.81,1.65,6588.9,212.6,Running,92.0,2026-12-05T12:00:00,2025-12-12T12:00:00
+517,MCH-0517,Injection Molder #517,Robotic Welder,Line-B,Tirupati Cleanroom,65.08,110.39,1.08,6241.2,220.5,Running,97.76,2026-10-26T12:00:00,2026-05-01T12:00:00
+518,MCH-0518,Robotic Welder #518,CNC Mill,Line-B,Tirupati Cleanroom,71.93,102.89,1.06,8068.5,299.0,Running,96.87,2026-09-19T12:00:00,2026-08-17T12:00:00
+519,MCH-0519,Robotic Welder #519,CNC Mill,Line-D,Visakhapatnam Plant - Bay 1,65.4,110.71,1.49,1209.7,12.2,Running,97.24,2026-10-12T12:00:00,2026-02-19T12:00:00
+520,MCH-0520,Packaging Unit #520,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,70.2,89.6,1.25,2949.0,91.8,Running,92.69,2026-10-09T12:00:00,2025-12-02T12:00:00
+521,MCH-0521,Conveyor Drive #521,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,67.93,100.77,1.87,7013.2,116.9,Running,87.0,2026-11-06T12:00:00,2026-02-06T12:00:00
+522,MCH-0522,Packaging Unit #522,Injection Molder,Line-C,Sri City SEZ - Bay 2,91.57,155.47,7.93,6655.3,189.7,Critical,34.85,2026-11-05T12:00:00,2026-01-28T12:00:00
+523,MCH-0523,Robotic Welder #523,Robotic Welder,Line-B,Kakinada Unit - Bay 4,72.73,107.08,0.94,3969.7,131.6,Running,91.9,2026-11-02T12:00:00,2026-04-11T12:00:00
+524,MCH-0524,Robotic Welder #524,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,66.65,77.87,1.22,3563.0,85.7,Maintenance,92.69,2026-12-09T12:00:00,2026-02-06T12:00:00
+525,MCH-0525,CNC Mill #525,CNC Mill,Line-B,Kakinada Unit - Bay 4,58.67,100.36,0.83,5775.9,136.0,Running,81.76,2026-10-28T12:00:00,2025-09-30T12:00:00
+526,MCH-0526,Conveyor Drive #526,Packaging Unit,Line-D,Kakinada Unit - Bay 4,107.69,144.89,7.36,3335.9,193.2,Critical,23.31,2026-12-09T12:00:00,2026-08-24T12:00:00
+527,MCH-0527,Packaging Unit #527,Packaging Unit,Line-A,Tirupati Cleanroom,67.27,96.19,0.57,2871.6,100.2,Running,86.99,2026-11-25T12:00:00,2026-07-23T12:00:00
+528,MCH-0528,Packaging Unit #528,Injection Molder,Line-A,Vijayawada Hub - Bay 3,67.66,103.27,1.83,3776.3,95.5,Running,90.33,2026-11-26T12:00:00,2026-06-25T12:00:00
+529,MCH-0529,Injection Molder #529,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,51.49,105.02,1.59,3764.4,64.3,Offline,93.38,2026-11-25T12:00:00,2026-05-19T12:00:00
+530,MCH-0530,Hydraulic Press #530,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,100.04,158.24,7.81,3861.8,137.1,Critical,27.85,2026-10-24T12:00:00,2025-09-25T12:00:00
+531,MCH-0531,Injection Molder #531,Robotic Welder,Line-B,Kakinada Unit - Bay 4,96.38,159.26,6.05,1222.5,54.5,Critical,40.3,2026-09-22T12:00:00,2026-01-08T12:00:00
+532,MCH-0532,CNC Mill #532,Hydraulic Press,Line-A,Vijayawada Hub - Bay 3,103.03,142.53,5.77,2237.6,261.9,Critical,35.77,2026-10-27T12:00:00,2026-03-31T12:00:00
+533,MCH-0533,Packaging Unit #533,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,68.59,104.21,1.71,4027.2,138.9,Running,91.67,2026-10-16T12:00:00,2025-09-06T12:00:00
+534,MCH-0534,Packaging Unit #534,Robotic Welder,Line-B,Sri City SEZ - Bay 2,74.42,98.18,1.58,6947.7,248.1,Running,93.07,2026-10-04T12:00:00,2026-05-22T12:00:00
+535,MCH-0535,Robotic Welder #535,CNC Mill,Line-C,Kakinada Unit - Bay 4,57.98,96.79,1.52,480.9,9.8,Offline,97.33,2026-11-03T12:00:00,2026-01-22T12:00:00
+536,MCH-0536,Packaging Unit #536,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,68.49,101.89,1.31,281.9,9.0,Maintenance,90.49,2026-12-03T12:00:00,2026-04-08T12:00:00
+537,MCH-0537,Packaging Unit #537,Injection Molder,Line-A,Vijayawada Hub - Bay 3,71.17,107.34,0.6,8109.1,247.5,Running,96.58,2026-09-26T12:00:00,2026-03-18T12:00:00
+538,MCH-0538,Injection Molder #538,Hydraulic Press,Line-E,Sri City SEZ - Bay 2,76.87,94.34,1.92,2680.9,67.4,Running,91.59,2026-09-23T12:00:00,2026-06-08T12:00:00
+539,MCH-0539,Conveyor Drive #539,Packaging Unit,Line-E,Tirupati Cleanroom,60.04,98.84,1.82,2222.1,69.7,Running,92.27,2026-12-12T12:00:00,2026-02-17T12:00:00
+540,MCH-0540,Hydraulic Press #540,CNC Mill,Line-E,Sri City SEZ - Bay 2,96.72,150.39,7.66,2256.6,279.5,Critical,31.62,2026-12-09T12:00:00,2026-04-07T12:00:00
+541,MCH-0541,Hydraulic Press #541,Robotic Welder,Line-E,Sri City SEZ - Bay 2,72.49,97.8,0.7,2088.3,63.9,Running,87.61,2026-10-28T12:00:00,2025-10-28T12:00:00
+542,MCH-0542,Packaging Unit #542,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,70.11,99.87,1.33,6036.6,105.8,Running,92.65,2026-10-03T12:00:00,2026-01-27T12:00:00
+543,MCH-0543,Packaging Unit #543,Packaging Unit,Line-E,Tirupati Cleanroom,64.96,99.58,1.86,5597.8,153.1,Offline,81.78,2026-09-22T12:00:00,2026-05-01T12:00:00
+544,MCH-0544,Conveyor Drive #544,Injection Molder,Line-A,Kakinada Unit - Bay 4,75.88,107.3,1.22,6885.9,107.2,Running,92.2,2026-11-29T12:00:00,2025-08-15T12:00:00
+545,MCH-0545,Packaging Unit #545,CNC Mill,Line-C,Kakinada Unit - Bay 4,68.51,111.81,0.41,2401.1,75.8,Running,97.87,2026-11-13T12:00:00,2025-11-13T12:00:00
+546,MCH-0546,Injection Molder #546,Robotic Welder,Line-A,Tirupati Cleanroom,65.89,101.47,1.68,1133.3,20.7,Running,88.25,2026-12-03T12:00:00,2026-02-15T12:00:00
+547,MCH-0547,Robotic Welder #547,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,61.66,109.21,1.12,5045.2,123.6,Running,86.65,2026-12-10T12:00:00,2026-05-24T12:00:00
+548,MCH-0548,Injection Molder #548,Conveyor Drive,Line-D,Vijayawada Hub - Bay 3,71.09,119.14,1.49,5306.2,59.3,Running,97.17,2026-10-12T12:00:00,2026-07-17T12:00:00
+549,MCH-0549,Hydraulic Press #549,Robotic Welder,Line-A,Tirupati Cleanroom,83.73,91.74,1.31,5107.3,157.4,Running,87.87,2026-09-28T12:00:00,2026-08-23T12:00:00
+550,MCH-0550,CNC Mill #550,Packaging Unit,Line-B,Kakinada Unit - Bay 4,92.79,128.34,6.75,1270.5,119.8,Critical,39.89,2026-12-09T12:00:00,2025-10-30T12:00:00
+551,MCH-0551,Hydraulic Press #551,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,61.67,103.97,1.19,6095.0,71.9,Maintenance,85.31,2026-10-16T12:00:00,2026-04-15T12:00:00
+552,MCH-0552,Packaging Unit #552,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,72.49,98.05,1.69,7763.9,101.7,Running,88.45,2026-10-12T12:00:00,2026-07-08T12:00:00
+553,MCH-0553,CNC Mill #553,Conveyor Drive,Line-C,Vijayawada Hub - Bay 3,63.74,116.05,0.88,2766.8,57.5,Running,88.18,2026-10-12T12:00:00,2025-12-30T12:00:00
+554,MCH-0554,Injection Molder #554,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,62.15,96.22,0.88,7088.3,179.1,Running,97.53,2026-11-29T12:00:00,2026-04-14T12:00:00
+555,MCH-0555,Conveyor Drive #555,Hydraulic Press,Line-A,Tirupati Cleanroom,66.94,106.39,0.47,8338.2,304.7,Running,89.39,2026-10-26T12:00:00,2026-08-16T12:00:00
+556,MCH-0556,CNC Mill #556,Packaging Unit,Line-D,Tirupati Cleanroom,60.04,99.66,1.34,5001.3,176.9,Running,86.24,2026-12-06T12:00:00,2026-06-20T12:00:00
+557,MCH-0557,CNC Mill #557,CNC Mill,Line-D,Vijayawada Hub - Bay 3,63.6,101.79,1.65,4847.7,58.7,Running,88.01,2026-10-04T12:00:00,2026-06-29T12:00:00
+558,MCH-0558,Packaging Unit #558,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,64.75,108.83,1.68,5388.5,81.0,Running,84.51,2026-10-10T12:00:00,2026-04-13T12:00:00
+559,MCH-0559,Injection Molder #559,CNC Mill,Line-C,Tirupati Cleanroom,67.02,85.74,1.39,3664.5,68.2,Maintenance,92.56,2026-11-04T12:00:00,2025-09-09T12:00:00
+560,MCH-0560,CNC Mill #560,CNC Mill,Line-A,Tirupati Cleanroom,55.35,103.07,0.97,5842.4,121.5,Running,88.11,2026-11-06T12:00:00,2026-05-26T12:00:00
+561,MCH-0561,CNC Mill #561,Robotic Welder,Line-D,Kakinada Unit - Bay 4,110.47,130.68,5.42,5951.6,609.0,Critical,30.89,2026-10-31T12:00:00,2026-07-03T12:00:00
+562,MCH-0562,Injection Molder #562,Hydraulic Press,Line-E,Tirupati Cleanroom,65.49,93.13,2.55,5505.2,79.8,Running,85.61,2026-10-31T12:00:00,2026-02-08T12:00:00
+563,MCH-0563,CNC Mill #563,Injection Molder,Line-D,Kakinada Unit - Bay 4,106.28,160.98,8.14,8156.4,1039.1,Critical,20.52,2026-11-09T12:00:00,2026-03-12T12:00:00
+564,MCH-0564,Conveyor Drive #564,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,64.05,98.36,0.7,1916.4,73.5,Running,90.2,2026-10-16T12:00:00,2025-08-23T12:00:00
+565,MCH-0565,Packaging Unit #565,CNC Mill,Line-D,Tirupati Cleanroom,61.06,113.54,1.01,3047.6,42.8,Running,93.81,2026-10-31T12:00:00,2026-02-26T12:00:00
+566,MCH-0566,Hydraulic Press #566,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,70.73,91.92,1.58,464.3,15.4,Running,91.57,2026-12-12T12:00:00,2025-11-29T12:00:00
+567,MCH-0567,CNC Mill #567,Conveyor Drive,Line-B,Tirupati Cleanroom,69.93,96.97,0.3,6187.6,187.5,Running,94.24,2026-12-05T12:00:00,2026-04-14T12:00:00
+568,MCH-0568,Hydraulic Press #568,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,92.26,155.56,7.54,2980.9,272.2,Critical,36.26,2026-10-16T12:00:00,2026-06-19T12:00:00
+569,MCH-0569,Injection Molder #569,Packaging Unit,Line-E,Kakinada Unit - Bay 4,72.34,98.54,2.33,3442.9,109.8,Running,99.8,2026-11-14T12:00:00,2025-08-17T12:00:00
+570,MCH-0570,Hydraulic Press #570,CNC Mill,Line-A,Sri City SEZ - Bay 2,58.78,112.05,1.52,259.0,9.3,Running,89.87,2026-10-05T12:00:00,2026-03-18T12:00:00
+571,MCH-0571,Injection Molder #571,Conveyor Drive,Line-C,Vijayawada Hub - Bay 3,71.05,109.96,1.66,7182.2,170.5,Running,92.98,2026-11-06T12:00:00,2025-08-29T12:00:00
+572,MCH-0572,Conveyor Drive #572,Hydraulic Press,Line-B,Kakinada Unit - Bay 4,77.65,88.46,1.23,3494.1,113.7,Running,87.29,2026-09-20T12:00:00,2025-09-07T12:00:00
+573,MCH-0573,Robotic Welder #573,Robotic Welder,Line-C,Visakhapatnam Plant - Bay 1,59.94,93.67,0.94,6104.4,222.6,Running,89.2,2026-12-05T12:00:00,2025-12-21T12:00:00
+574,MCH-0574,Packaging Unit #574,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,70.81,101.52,1.88,1301.9,29.1,Running,90.02,2026-09-28T12:00:00,2026-07-17T12:00:00
+575,MCH-0575,Conveyor Drive #575,CNC Mill,Line-D,Vijayawada Hub - Bay 3,63.74,106.15,1.03,8373.7,206.5,Running,94.8,2026-10-08T12:00:00,2026-09-02T12:00:00
+576,MCH-0576,Hydraulic Press #576,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,59.65,90.19,1.12,884.5,24.2,Running,84.08,2026-10-06T12:00:00,2026-07-17T12:00:00
+577,MCH-0577,Packaging Unit #577,Injection Molder,Line-D,Tirupati Cleanroom,63.87,97.22,2.14,3047.9,36.4,Running,87.32,2026-12-04T12:00:00,2026-05-23T12:00:00
+578,MCH-0578,Conveyor Drive #578,Conveyor Drive,Line-C,Tirupati Cleanroom,63.11,108.77,1.89,3980.0,151.0,Running,88.39,2026-10-04T12:00:00,2026-06-18T12:00:00
+579,MCH-0579,Robotic Welder #579,Injection Molder,Line-C,Sri City SEZ - Bay 2,105.47,154.03,7.49,465.5,20.4,Critical,24.63,2026-09-20T12:00:00,2025-10-05T12:00:00
+580,MCH-0580,CNC Mill #580,Injection Molder,Line-B,Visakhapatnam Plant - Bay 1,63.37,96.62,1.45,6254.0,86.3,Running,93.92,2026-10-09T12:00:00,2025-08-26T12:00:00
+581,MCH-0581,Packaging Unit #581,Hydraulic Press,Line-D,Tirupati Cleanroom,56.79,99.18,0.68,5024.6,157.3,Running,91.07,2026-09-26T12:00:00,2026-06-19T12:00:00
+582,MCH-0582,Injection Molder #582,Packaging Unit,Line-C,Kakinada Unit - Bay 4,56.99,109.19,1.07,3881.0,114.5,Running,96.45,2026-09-22T12:00:00,2025-09-09T12:00:00
+583,MCH-0583,Hydraulic Press #583,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,70.23,101.28,1.64,614.6,20.3,Running,94.73,2026-11-15T12:00:00,2026-04-29T12:00:00
+584,MCH-0584,CNC Mill #584,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,66.23,98.69,1.97,5064.4,89.5,Running,83.86,2026-09-17T12:00:00,2026-06-15T12:00:00
+585,MCH-0585,Hydraulic Press #585,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,56.83,100.88,1.55,7556.6,217.0,Running,94.38,2026-11-15T12:00:00,2025-08-12T12:00:00
+586,MCH-0586,CNC Mill #586,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,59.99,113.42,0.98,4812.2,81.7,Running,90.09,2026-11-16T12:00:00,2026-06-09T12:00:00
+587,MCH-0587,Robotic Welder #587,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,68.53,99.86,1.7,3491.1,135.9,Running,98.89,2026-10-12T12:00:00,2025-12-03T12:00:00
+588,MCH-0588,Hydraulic Press #588,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,68.69,93.45,1.5,4966.3,130.0,Running,91.04,2026-11-18T12:00:00,2026-04-02T12:00:00
+589,MCH-0589,Robotic Welder #589,CNC Mill,Line-A,Sri City SEZ - Bay 2,65.62,101.28,1.23,7911.0,167.8,Running,91.7,2026-10-15T12:00:00,2026-03-24T12:00:00
+590,MCH-0590,CNC Mill #590,Robotic Welder,Line-B,Vijayawada Hub - Bay 3,62.78,97.95,2.32,7877.9,292.4,Running,84.4,2026-11-30T12:00:00,2026-02-10T12:00:00
+591,MCH-0591,Robotic Welder #591,Robotic Welder,Line-B,Tirupati Cleanroom,64.7,111.73,1.2,8342.5,148.3,Running,91.97,2026-10-12T12:00:00,2026-01-11T12:00:00
+592,MCH-0592,Conveyor Drive #592,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,56.73,105.24,0.64,8177.7,186.9,Offline,91.74,2026-12-01T12:00:00,2025-08-12T12:00:00
+593,MCH-0593,Hydraulic Press #593,Hydraulic Press,Line-B,Tirupati Cleanroom,72.32,114.48,1.05,4985.3,111.8,Running,98.49,2026-10-04T12:00:00,2025-10-16T12:00:00
+594,MCH-0594,Robotic Welder #594,Robotic Welder,Line-E,Kakinada Unit - Bay 4,69.38,109.56,1.81,1384.8,42.8,Running,92.07,2026-11-30T12:00:00,2026-07-02T12:00:00
+595,MCH-0595,Hydraulic Press #595,CNC Mill,Line-E,Tirupati Cleanroom,67.12,108.74,0.67,5264.8,193.8,Offline,90.34,2026-12-13T12:00:00,2026-07-23T12:00:00
+596,MCH-0596,Conveyor Drive #596,Robotic Welder,Line-B,Vijayawada Hub - Bay 3,66.7,108.05,0.47,8153.3,324.8,Running,88.39,2026-11-18T12:00:00,2026-04-13T12:00:00
+597,MCH-0597,Packaging Unit #597,Robotic Welder,Line-B,Tirupati Cleanroom,71.52,104.99,1.8,681.5,14.9,Running,92.08,2026-12-02T12:00:00,2026-07-12T12:00:00
+598,MCH-0598,Injection Molder #598,Hydraulic Press,Line-A,Kakinada Unit - Bay 4,72.95,114.17,2.02,2308.4,75.7,Maintenance,88.96,2026-12-13T12:00:00,2026-01-22T12:00:00
+599,MCH-0599,Conveyor Drive #599,CNC Mill,Line-B,Tirupati Cleanroom,68.99,104.63,1.11,8207.5,312.1,Running,93.13,2026-09-17T12:00:00,2026-06-20T12:00:00
+600,MCH-0600,Packaging Unit #600,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,69.9,90.94,1.49,6240.6,112.4,Running,99.8,2026-10-16T12:00:00,2026-04-10T12:00:00
+601,MCH-0601,Hydraulic Press #601,Robotic Welder,Line-C,Tirupati Cleanroom,79.64,96.14,0.95,5144.0,112.1,Running,97.12,2026-12-04T12:00:00,2026-02-16T12:00:00
+602,MCH-0602,Packaging Unit #602,Injection Molder,Line-D,Kakinada Unit - Bay 4,90.36,141.04,8.5,3132.2,133.0,Critical,32.98,2026-09-17T12:00:00,2025-11-12T12:00:00
+603,MCH-0603,Injection Molder #603,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,69.8,102.8,0.82,5807.6,106.5,Running,87.81,2026-09-21T12:00:00,2026-09-05T12:00:00
+604,MCH-0604,Hydraulic Press #604,Injection Molder,Line-B,Kakinada Unit - Bay 4,72.86,100.73,0.86,6456.9,87.7,Running,97.69,2026-11-03T12:00:00,2025-12-03T12:00:00
+605,MCH-0605,Injection Molder #605,Injection Molder,Line-E,Sri City SEZ - Bay 2,52.66,95.4,1.35,506.5,9.7,Running,94.67,2026-09-17T12:00:00,2026-06-16T12:00:00
+606,MCH-0606,Robotic Welder #606,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,68.98,93.11,0.79,551.5,14.5,Maintenance,94.78,2026-09-22T12:00:00,2026-08-11T12:00:00
+607,MCH-0607,CNC Mill #607,Robotic Welder,Line-D,Tirupati Cleanroom,73.48,89.82,1.96,6861.2,166.5,Running,97.6,2026-11-17T12:00:00,2026-06-21T12:00:00
+608,MCH-0608,Conveyor Drive #608,CNC Mill,Line-D,Tirupati Cleanroom,58.88,94.31,1.69,7081.4,94.1,Running,94.25,2026-12-05T12:00:00,2026-03-29T12:00:00
+609,MCH-0609,Injection Molder #609,Injection Molder,Line-D,Kakinada Unit - Bay 4,69.13,110.47,1.61,7113.9,180.1,Running,95.9,2026-11-16T12:00:00,2025-12-29T12:00:00
+610,MCH-0610,Injection Molder #610,Robotic Welder,Line-D,Vijayawada Hub - Bay 3,86.6,127.03,8.45,7531.8,866.1,Critical,36.62,2026-10-09T12:00:00,2026-06-18T12:00:00
+611,MCH-0611,CNC Mill #611,Hydraulic Press,Line-D,Sri City SEZ - Bay 2,60.4,100.45,0.62,1667.3,61.7,Running,91.18,2026-10-30T12:00:00,2026-02-24T12:00:00
+612,MCH-0612,CNC Mill #612,Robotic Welder,Line-A,Vijayawada Hub - Bay 3,69.89,119.49,1.88,3008.2,40.6,Running,90.84,2026-11-14T12:00:00,2026-03-21T12:00:00
+613,MCH-0613,Conveyor Drive #613,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,62.04,99.39,1.35,6216.1,218.1,Running,93.43,2026-11-06T12:00:00,2026-03-26T12:00:00
+614,MCH-0614,CNC Mill #614,CNC Mill,Line-A,Vijayawada Hub - Bay 3,76.1,103.86,0.67,1668.1,36.0,Maintenance,93.09,2026-12-02T12:00:00,2025-08-12T12:00:00
+615,MCH-0615,Hydraulic Press #615,Robotic Welder,Line-B,Vijayawada Hub - Bay 3,60.12,107.29,1.49,3943.6,122.4,Running,94.0,2026-11-06T12:00:00,2026-08-12T12:00:00
+616,MCH-0616,Packaging Unit #616,Packaging Unit,Line-C,Sri City SEZ - Bay 2,62.53,103.31,0.82,4406.3,66.5,Running,85.83,2026-10-14T12:00:00,2026-01-13T12:00:00
+617,MCH-0617,Hydraulic Press #617,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,61.49,112.24,1.24,7511.3,228.6,Running,85.38,2026-09-20T12:00:00,2025-12-05T12:00:00
+618,MCH-0618,Robotic Welder #618,Robotic Welder,Line-C,Kakinada Unit - Bay 4,65.17,106.73,0.95,8030.9,286.7,Running,84.55,2026-11-28T12:00:00,2026-04-25T12:00:00
+619,MCH-0619,Injection Molder #619,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,93.28,158.71,7.28,8225.2,448.7,Critical,36.69,2026-11-16T12:00:00,2026-01-28T12:00:00
+620,MCH-0620,Hydraulic Press #620,Injection Molder,Line-B,Sri City SEZ - Bay 2,69.17,91.15,1.1,457.5,16.7,Running,91.52,2026-11-04T12:00:00,2025-12-21T12:00:00
+621,MCH-0621,Hydraulic Press #621,Injection Molder,Line-B,Tirupati Cleanroom,65.1,99.63,1.21,1670.4,55.0,Running,92.16,2026-10-14T12:00:00,2026-05-05T12:00:00
+622,MCH-0622,Conveyor Drive #622,Injection Molder,Line-D,Vijayawada Hub - Bay 3,68.19,113.77,1.47,5860.4,78.0,Running,88.94,2026-11-14T12:00:00,2025-10-24T12:00:00
+623,MCH-0623,Robotic Welder #623,Hydraulic Press,Line-D,Kakinada Unit - Bay 4,73.2,103.49,1.1,901.3,34.8,Running,90.17,2026-11-17T12:00:00,2025-09-13T12:00:00
+624,MCH-0624,Injection Molder #624,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,69.16,96.07,1.49,7210.4,213.4,Running,92.37,2026-10-23T12:00:00,2026-02-16T12:00:00
+625,MCH-0625,Hydraulic Press #625,Robotic Welder,Line-A,Kakinada Unit - Bay 4,66.2,104.07,2.0,6865.4,154.4,Running,85.1,2026-10-04T12:00:00,2026-08-26T12:00:00
+626,MCH-0626,Robotic Welder #626,Robotic Welder,Line-B,Kakinada Unit - Bay 4,81.14,106.91,1.91,6938.3,73.4,Running,89.46,2026-10-01T12:00:00,2026-06-28T12:00:00
+627,MCH-0627,Injection Molder #627,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,68.22,100.29,1.23,773.3,26.3,Running,90.1,2026-12-03T12:00:00,2025-11-26T12:00:00
+628,MCH-0628,CNC Mill #628,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,62.42,105.75,1.31,4595.7,68.0,Running,98.83,2026-12-01T12:00:00,2025-09-05T12:00:00
+629,MCH-0629,Robotic Welder #629,Conveyor Drive,Line-E,Tirupati Cleanroom,65.6,99.87,1.17,5189.6,157.9,Running,88.8,2026-11-13T12:00:00,2026-05-17T12:00:00
+630,MCH-0630,Injection Molder #630,Injection Molder,Line-B,Kakinada Unit - Bay 4,58.32,106.15,0.76,4612.7,115.4,Running,94.14,2026-11-17T12:00:00,2025-08-17T12:00:00
+631,MCH-0631,Injection Molder #631,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,71.1,95.54,1.13,1121.8,32.0,Running,93.27,2026-11-22T12:00:00,2026-04-12T12:00:00
+632,MCH-0632,Injection Molder #632,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,69.83,100.85,0.57,5982.6,194.2,Running,94.37,2026-10-10T12:00:00,2026-05-23T12:00:00
+633,MCH-0633,Packaging Unit #633,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,67.31,95.8,1.79,2153.0,28.7,Running,85.06,2026-11-21T12:00:00,2025-08-22T12:00:00
+634,MCH-0634,Packaging Unit #634,Conveyor Drive,Line-D,Visakhapatnam Plant - Bay 1,92.68,132.31,4.24,2841.6,388.3,Warning,53.04,2026-09-29T12:00:00,2026-04-22T12:00:00
+635,MCH-0635,CNC Mill #635,Injection Molder,Line-C,Sri City SEZ - Bay 2,59.26,97.31,0.58,5270.6,155.4,Running,95.73,2026-11-21T12:00:00,2025-10-21T12:00:00
+636,MCH-0636,Packaging Unit #636,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,67.31,99.33,1.78,2724.7,98.7,Running,84.66,2026-09-25T12:00:00,2026-05-07T12:00:00
+637,MCH-0637,Conveyor Drive #637,CNC Mill,Line-B,Vijayawada Hub - Bay 3,75.89,118.67,1.44,7659.0,181.2,Running,86.88,2026-10-01T12:00:00,2025-12-02T12:00:00
+638,MCH-0638,Injection Molder #638,Injection Molder,Line-B,Visakhapatnam Plant - Bay 1,65.93,97.45,1.16,8094.2,208.3,Running,92.47,2026-10-14T12:00:00,2026-08-27T12:00:00
+639,MCH-0639,Injection Molder #639,Injection Molder,Line-A,Kakinada Unit - Bay 4,73.61,100.65,1.81,4658.7,46.8,Running,82.04,2026-10-27T12:00:00,2025-10-01T12:00:00
+640,MCH-0640,Hydraulic Press #640,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,65.47,113.65,1.05,4577.6,51.8,Maintenance,89.94,2026-11-09T12:00:00,2025-09-22T12:00:00
+641,MCH-0641,Packaging Unit #641,Packaging Unit,Line-D,Sri City SEZ - Bay 2,73.3,99.12,1.07,3772.0,84.2,Running,89.87,2026-09-28T12:00:00,2026-02-03T12:00:00
+642,MCH-0642,Conveyor Drive #642,Conveyor Drive,Line-C,Tirupati Cleanroom,93.77,164.52,7.31,3706.2,144.2,Critical,36.09,2026-12-10T12:00:00,2025-11-11T12:00:00
+643,MCH-0643,Packaging Unit #643,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,69.48,103.44,1.73,825.9,11.1,Running,91.55,2026-09-19T12:00:00,2025-12-26T12:00:00
+644,MCH-0644,Hydraulic Press #644,Injection Molder,Line-A,Kakinada Unit - Bay 4,69.8,95.81,0.99,5208.7,82.7,Running,94.28,2026-10-17T12:00:00,2025-12-08T12:00:00
+645,MCH-0645,Hydraulic Press #645,Conveyor Drive,Line-C,Tirupati Cleanroom,68.33,104.3,1.23,7383.5,186.5,Running,92.16,2026-11-14T12:00:00,2026-02-11T12:00:00
+646,MCH-0646,Injection Molder #646,Injection Molder,Line-D,Tirupati Cleanroom,102.56,129.31,6.45,2397.6,146.3,Critical,32.66,2026-12-13T12:00:00,2026-02-03T12:00:00
+647,MCH-0647,CNC Mill #647,Packaging Unit,Line-A,Vijayawada Hub - Bay 3,93.4,164.58,4.47,2885.0,149.4,Warning,51.2,2026-09-18T12:00:00,2026-04-07T12:00:00
+648,MCH-0648,Injection Molder #648,Robotic Welder,Line-C,Kakinada Unit - Bay 4,73.35,113.71,1.52,8077.4,318.2,Running,94.54,2026-11-07T12:00:00,2026-07-20T12:00:00
+649,MCH-0649,Hydraulic Press #649,Injection Molder,Line-B,Sri City SEZ - Bay 2,77.05,110.53,1.17,3761.6,68.4,Running,85.85,2026-11-10T12:00:00,2026-05-17T12:00:00
+650,MCH-0650,Packaging Unit #650,Injection Molder,Line-D,Kakinada Unit - Bay 4,62.88,93.07,1.57,5932.7,165.6,Running,88.33,2026-11-22T12:00:00,2025-09-15T12:00:00
+651,MCH-0651,Packaging Unit #651,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,95.09,164.42,5.06,1300.5,136.2,Warning,46.61,2026-12-10T12:00:00,2025-10-30T12:00:00
+652,MCH-0652,CNC Mill #652,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,67.64,114.02,1.49,6659.2,239.5,Running,82.83,2026-11-04T12:00:00,2026-05-30T12:00:00
+653,MCH-0653,Packaging Unit #653,Conveyor Drive,Line-C,Visakhapatnam Plant - Bay 1,106.31,135.26,4.35,7058.0,534.8,Critical,40.2,2026-10-24T12:00:00,2026-04-28T12:00:00
+654,MCH-0654,Packaging Unit #654,Packaging Unit,Line-B,Kakinada Unit - Bay 4,86.92,156.7,6.5,1485.2,84.1,Warning,46.47,2026-10-27T12:00:00,2026-07-01T12:00:00
+655,MCH-0655,Injection Molder #655,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,93.18,146.98,5.19,3085.3,222.5,Warning,47.65,2026-12-01T12:00:00,2026-03-21T12:00:00
+656,MCH-0656,CNC Mill #656,CNC Mill,Line-E,Vijayawada Hub - Bay 3,87.01,126.42,5.85,6180.1,167.3,Warning,49.77,2026-11-09T12:00:00,2025-10-26T12:00:00
+657,MCH-0657,Hydraulic Press #657,Robotic Welder,Line-B,Tirupati Cleanroom,65.79,99.45,0.87,4633.6,51.8,Running,89.15,2026-11-02T12:00:00,2025-10-19T12:00:00
+658,MCH-0658,CNC Mill #658,CNC Mill,Line-D,Kakinada Unit - Bay 4,55.08,102.03,1.44,8419.5,174.9,Running,93.02,2026-12-04T12:00:00,2026-07-17T12:00:00
+659,MCH-0659,Injection Molder #659,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,74.53,99.41,1.38,6546.3,119.3,Running,99.8,2026-10-07T12:00:00,2026-02-03T12:00:00
+660,MCH-0660,CNC Mill #660,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,67.59,103.55,1.45,1653.8,52.5,Running,88.12,2026-09-28T12:00:00,2026-01-22T12:00:00
+661,MCH-0661,Injection Molder #661,Injection Molder,Line-D,Visakhapatnam Plant - Bay 1,70.71,95.05,1.28,6212.2,139.3,Running,95.74,2026-10-03T12:00:00,2025-10-25T12:00:00
+662,MCH-0662,Packaging Unit #662,Hydraulic Press,Line-D,Sri City SEZ - Bay 2,66.53,116.59,1.49,3488.4,55.1,Running,92.23,2026-09-23T12:00:00,2026-01-10T12:00:00
+663,MCH-0663,Injection Molder #663,Robotic Welder,Line-B,Sri City SEZ - Bay 2,93.02,151.62,6.07,3727.1,423.9,Critical,43.22,2026-09-23T12:00:00,2025-08-08T12:00:00
+664,MCH-0664,Conveyor Drive #664,CNC Mill,Line-B,Vijayawada Hub - Bay 3,67.17,92.33,1.0,6457.9,195.5,Running,91.62,2026-12-08T12:00:00,2026-06-26T12:00:00
+665,MCH-0665,Packaging Unit #665,Injection Molder,Line-B,Visakhapatnam Plant - Bay 1,68.5,86.26,0.94,1546.1,59.9,Running,81.69,2026-12-02T12:00:00,2026-05-28T12:00:00
+666,MCH-0666,CNC Mill #666,Packaging Unit,Line-C,Sri City SEZ - Bay 2,75.2,87.55,1.53,7005.4,256.1,Running,86.06,2026-11-23T12:00:00,2025-09-28T12:00:00
+667,MCH-0667,Hydraulic Press #667,Hydraulic Press,Line-A,Tirupati Cleanroom,62.07,107.64,0.39,5202.2,73.2,Running,87.24,2026-11-17T12:00:00,2026-03-26T12:00:00
+668,MCH-0668,Hydraulic Press #668,Injection Molder,Line-A,Tirupati Cleanroom,93.28,130.11,5.2,6700.9,546.0,Warning,47.51,2026-10-05T12:00:00,2026-08-27T12:00:00
+669,MCH-0669,Packaging Unit #669,Packaging Unit,Line-A,Kakinada Unit - Bay 4,62.94,101.52,1.92,5087.8,197.8,Running,85.49,2026-10-22T12:00:00,2025-08-22T12:00:00
+670,MCH-0670,Injection Molder #670,CNC Mill,Line-E,Visakhapatnam Plant - Bay 1,78.03,97.97,1.17,3419.6,75.2,Running,89.15,2026-10-07T12:00:00,2025-12-23T12:00:00
+671,MCH-0671,Injection Molder #671,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,66.31,102.14,1.87,1723.7,66.4,Running,97.55,2026-12-12T12:00:00,2026-08-11T12:00:00
+672,MCH-0672,Hydraulic Press #672,CNC Mill,Line-A,Kakinada Unit - Bay 4,62.85,92.52,1.32,5597.0,178.7,Maintenance,98.0,2026-09-21T12:00:00,2026-06-28T12:00:00
+673,MCH-0673,CNC Mill #673,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,62.41,103.8,1.5,6675.0,186.3,Running,94.31,2026-10-14T12:00:00,2025-10-17T12:00:00
+674,MCH-0674,CNC Mill #674,Packaging Unit,Line-B,Sri City SEZ - Bay 2,62.79,87.32,1.62,1367.0,38.2,Running,89.34,2026-11-09T12:00:00,2026-01-30T12:00:00
+675,MCH-0675,Conveyor Drive #675,CNC Mill,Line-C,Vijayawada Hub - Bay 3,65.45,113.76,1.41,2014.9,43.6,Running,84.82,2026-09-18T12:00:00,2025-09-29T12:00:00
+676,MCH-0676,Hydraulic Press #676,Conveyor Drive,Line-B,Tirupati Cleanroom,69.5,107.48,1.23,3579.0,105.4,Running,92.47,2026-10-07T12:00:00,2026-01-29T12:00:00
+677,MCH-0677,Injection Molder #677,CNC Mill,Line-B,Sri City SEZ - Bay 2,65.48,100.08,1.63,7507.2,230.6,Running,88.95,2026-10-21T12:00:00,2026-06-29T12:00:00
+678,MCH-0678,Robotic Welder #678,Hydraulic Press,Line-A,Kakinada Unit - Bay 4,74.29,111.02,1.35,4372.5,63.8,Running,90.01,2026-10-12T12:00:00,2026-08-17T12:00:00
+679,MCH-0679,CNC Mill #679,Injection Molder,Line-B,Kakinada Unit - Bay 4,67.22,103.22,1.71,6453.9,111.9,Running,97.98,2026-11-26T12:00:00,2026-04-01T12:00:00
+680,MCH-0680,Hydraulic Press #680,CNC Mill,Line-C,Tirupati Cleanroom,92.21,137.11,5.7,1694.1,58.5,Warning,45.87,2026-11-06T12:00:00,2025-09-10T12:00:00
+681,MCH-0681,CNC Mill #681,Hydraulic Press,Line-D,Vijayawada Hub - Bay 3,70.46,107.13,1.92,6961.6,162.1,Running,89.34,2026-10-12T12:00:00,2026-06-04T12:00:00
+682,MCH-0682,Injection Molder #682,CNC Mill,Line-E,Tirupati Cleanroom,66.05,111.62,1.13,2427.5,63.3,Running,88.62,2026-09-21T12:00:00,2026-06-10T12:00:00
+683,MCH-0683,CNC Mill #683,Conveyor Drive,Line-C,Kakinada Unit - Bay 4,58.6,97.43,1.93,3092.0,71.8,Running,91.45,2026-10-19T12:00:00,2026-03-02T12:00:00
+684,MCH-0684,Packaging Unit #684,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,73.72,102.45,0.73,2570.3,36.6,Running,99.8,2026-10-27T12:00:00,2025-08-17T12:00:00
+685,MCH-0685,Packaging Unit #685,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,73.21,96.7,1.54,7952.3,112.5,Running,85.07,2026-12-01T12:00:00,2026-07-21T12:00:00
+686,MCH-0686,Robotic Welder #686,CNC Mill,Line-E,Tirupati Cleanroom,105.89,156.44,7.47,689.7,71.7,Critical,24.35,2026-11-09T12:00:00,2026-03-10T12:00:00
+687,MCH-0687,Injection Molder #687,Injection Molder,Line-E,Sri City SEZ - Bay 2,93.67,145.05,5.75,8250.4,591.7,Critical,44.3,2026-10-10T12:00:00,2026-04-10T12:00:00
+688,MCH-0688,Packaging Unit #688,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,68.02,101.76,0.41,3345.7,104.4,Running,81.88,2026-11-01T12:00:00,2026-01-26T12:00:00
+689,MCH-0689,CNC Mill #689,Robotic Welder,Line-B,Kakinada Unit - Bay 4,63.36,102.44,1.95,4658.4,167.6,Running,89.27,2026-09-28T12:00:00,2026-04-02T12:00:00
+690,MCH-0690,Conveyor Drive #690,CNC Mill,Line-A,Sri City SEZ - Bay 2,62.23,113.25,1.52,7830.6,246.7,Running,93.17,2026-11-17T12:00:00,2025-12-29T12:00:00
+691,MCH-0691,Robotic Welder #691,Hydraulic Press,Line-B,Kakinada Unit - Bay 4,71.28,100.38,0.73,6425.8,118.4,Running,82.6,2026-09-24T12:00:00,2025-08-11T12:00:00
+692,MCH-0692,Hydraulic Press #692,Packaging Unit,Line-A,Sri City SEZ - Bay 2,96.05,160.28,5.05,1416.0,81.4,Warning,45.8,2026-12-10T12:00:00,2026-03-18T12:00:00
+693,MCH-0693,Conveyor Drive #693,Injection Molder,Line-C,Sri City SEZ - Bay 2,75.02,115.49,0.79,7457.7,129.6,Maintenance,89.25,2026-12-10T12:00:00,2026-02-22T12:00:00
+694,MCH-0694,Robotic Welder #694,Robotic Welder,Line-A,Tirupati Cleanroom,86.23,153.22,4.76,4769.4,479.2,Warning,56.14,2026-10-16T12:00:00,2026-08-24T12:00:00
+695,MCH-0695,Injection Molder #695,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,70.49,100.47,1.24,7217.5,213.1,Running,96.67,2026-12-05T12:00:00,2026-04-02T12:00:00
+696,MCH-0696,Packaging Unit #696,Robotic Welder,Line-C,Sri City SEZ - Bay 2,68.68,97.82,2.25,4255.4,134.8,Running,93.11,2026-11-26T12:00:00,2026-02-08T12:00:00
+697,MCH-0697,CNC Mill #697,Packaging Unit,Line-B,Sri City SEZ - Bay 2,59.11,100.62,0.73,7820.3,171.6,Running,94.74,2026-12-05T12:00:00,2025-09-15T12:00:00
+698,MCH-0698,Injection Molder #698,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,59.75,103.63,1.71,616.4,8.2,Running,82.09,2026-11-24T12:00:00,2026-07-12T12:00:00
+699,MCH-0699,CNC Mill #699,CNC Mill,Line-D,Visakhapatnam Plant - Bay 1,73.87,92.74,0.66,3621.6,144.0,Running,91.67,2026-10-16T12:00:00,2026-04-01T12:00:00
+700,MCH-0700,Hydraulic Press #700,CNC Mill,Line-B,Sri City SEZ - Bay 2,101.11,161.79,7.9,7148.8,934.1,Critical,26.42,2026-10-28T12:00:00,2025-12-25T12:00:00
+701,MCH-0701,Hydraulic Press #701,Conveyor Drive,Line-E,Sri City SEZ - Bay 2,68.15,113.76,1.96,4194.9,141.1,Running,93.31,2026-11-15T12:00:00,2026-06-19T12:00:00
+702,MCH-0702,CNC Mill #702,Injection Molder,Line-D,Vijayawada Hub - Bay 3,59.69,109.54,1.21,2034.0,40.0,Running,85.09,2026-10-14T12:00:00,2025-12-14T12:00:00
+703,MCH-0703,Hydraulic Press #703,Hydraulic Press,Line-D,Sri City SEZ - Bay 2,77.26,101.8,2.03,501.7,10.1,Running,95.47,2026-10-04T12:00:00,2026-03-03T12:00:00
+704,MCH-0704,Robotic Welder #704,Robotic Welder,Line-E,Kakinada Unit - Bay 4,55.68,106.4,1.35,2447.0,84.7,Running,85.83,2026-12-11T12:00:00,2026-02-07T12:00:00
+705,MCH-0705,Hydraulic Press #705,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,63.25,101.43,0.94,5199.6,124.0,Maintenance,98.87,2026-12-03T12:00:00,2026-04-03T12:00:00
+706,MCH-0706,Robotic Welder #706,Injection Molder,Line-D,Sri City SEZ - Bay 2,75.67,97.38,1.32,6162.3,196.6,Maintenance,94.6,2026-09-21T12:00:00,2025-11-18T12:00:00
+707,MCH-0707,Injection Molder #707,Conveyor Drive,Line-E,Kakinada Unit - Bay 4,70.9,112.4,1.35,3259.5,81.3,Running,86.69,2026-10-04T12:00:00,2026-02-28T12:00:00
+708,MCH-0708,Injection Molder #708,CNC Mill,Line-D,Kakinada Unit - Bay 4,74.94,103.52,1.85,7272.6,205.6,Running,81.02,2026-11-22T12:00:00,2025-08-17T12:00:00
+709,MCH-0709,Robotic Welder #709,Conveyor Drive,Line-E,Sri City SEZ - Bay 2,58.97,106.11,1.88,5284.2,97.5,Running,90.21,2026-11-25T12:00:00,2025-12-20T12:00:00
+710,MCH-0710,Conveyor Drive #710,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,105.09,141.79,6.96,463.4,46.5,Critical,27.73,2026-12-04T12:00:00,2026-02-19T12:00:00
+711,MCH-0711,Robotic Welder #711,Injection Molder,Line-C,Kakinada Unit - Bay 4,63.34,99.64,1.09,2129.3,64.5,Running,95.44,2026-10-26T12:00:00,2026-08-17T12:00:00
+712,MCH-0712,Injection Molder #712,CNC Mill,Line-C,Sri City SEZ - Bay 2,71.8,88.87,2.01,3101.1,63.6,Running,97.75,2026-10-13T12:00:00,2026-02-09T12:00:00
+713,MCH-0713,Hydraulic Press #713,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,74.75,95.03,2.19,2148.8,47.8,Running,79.86,2026-12-09T12:00:00,2026-04-28T12:00:00
+714,MCH-0714,Conveyor Drive #714,Packaging Unit,Line-C,Kakinada Unit - Bay 4,71.25,91.2,1.79,5300.6,72.8,Running,93.55,2026-09-24T12:00:00,2026-07-02T12:00:00
+715,MCH-0715,Injection Molder #715,Injection Molder,Line-C,Kakinada Unit - Bay 4,65.01,91.72,1.31,7696.5,307.3,Running,92.82,2026-12-03T12:00:00,2026-02-22T12:00:00
+716,MCH-0716,Packaging Unit #716,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,64.16,99.64,1.56,3557.6,140.6,Running,85.35,2026-11-23T12:00:00,2025-11-08T12:00:00
+717,MCH-0717,CNC Mill #717,Injection Molder,Line-E,Sri City SEZ - Bay 2,59.85,115.17,1.43,4078.5,76.6,Running,92.04,2026-09-21T12:00:00,2026-02-09T12:00:00
+718,MCH-0718,Injection Molder #718,Robotic Welder,Line-C,Tirupati Cleanroom,54.15,103.66,1.56,2672.3,66.7,Running,97.42,2026-11-02T12:00:00,2026-07-02T12:00:00
+719,MCH-0719,Packaging Unit #719,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,70.05,80.27,1.2,5413.1,121.8,Running,98.13,2026-11-21T12:00:00,2026-05-30T12:00:00
+720,MCH-0720,Injection Molder #720,Packaging Unit,Line-B,Sri City SEZ - Bay 2,73.9,102.81,1.45,302.5,9.8,Running,85.41,2026-09-25T12:00:00,2025-08-09T12:00:00
+721,MCH-0721,Robotic Welder #721,Packaging Unit,Line-A,Sri City SEZ - Bay 2,68.66,96.92,0.3,3002.4,91.9,Running,82.58,2026-11-10T12:00:00,2026-08-17T12:00:00
+722,MCH-0722,Injection Molder #722,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,74.15,100.4,1.22,793.9,26.8,Running,91.36,2026-10-03T12:00:00,2026-01-10T12:00:00
+723,MCH-0723,Conveyor Drive #723,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,77.72,105.51,1.92,6748.9,262.1,Running,85.64,2026-12-13T12:00:00,2026-05-10T12:00:00
+724,MCH-0724,CNC Mill #724,Packaging Unit,Line-D,Kakinada Unit - Bay 4,66.27,121.26,2.04,3256.9,93.5,Running,96.89,2026-11-28T12:00:00,2025-10-09T12:00:00
+725,MCH-0725,CNC Mill #725,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,60.55,97.49,1.65,1977.0,51.8,Running,97.17,2026-11-25T12:00:00,2025-09-10T12:00:00
+726,MCH-0726,Injection Molder #726,Robotic Welder,Line-C,Tirupati Cleanroom,70.7,129.49,1.59,7264.0,105.5,Running,87.32,2026-11-28T12:00:00,2025-11-24T12:00:00
+727,MCH-0727,Packaging Unit #727,Injection Molder,Line-E,Vijayawada Hub - Bay 3,68.49,98.29,2.29,6494.1,244.5,Maintenance,87.32,2026-12-04T12:00:00,2025-12-31T12:00:00
+728,MCH-0728,Packaging Unit #728,CNC Mill,Line-A,Tirupati Cleanroom,68.36,110.41,1.1,7888.4,303.6,Running,95.59,2026-11-23T12:00:00,2025-08-05T12:00:00
+729,MCH-0729,Robotic Welder #729,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,70.53,80.79,1.62,4874.4,107.9,Running,96.3,2026-11-27T12:00:00,2026-08-05T12:00:00
+730,MCH-0730,Injection Molder #730,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,63.29,96.54,1.07,3486.5,45.5,Maintenance,89.64,2026-10-10T12:00:00,2025-08-28T12:00:00
+731,MCH-0731,Injection Molder #731,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,62.83,97.28,0.63,4952.4,51.5,Offline,83.14,2026-10-05T12:00:00,2026-03-03T12:00:00
+732,MCH-0732,Injection Molder #732,Conveyor Drive,Line-D,Vijayawada Hub - Bay 3,62.98,91.06,1.28,4871.8,85.8,Running,96.38,2026-09-23T12:00:00,2026-01-20T12:00:00
+733,MCH-0733,Packaging Unit #733,Injection Molder,Line-B,Sri City SEZ - Bay 2,110.47,160.48,5.78,6657.5,149.2,Critical,29.02,2026-12-02T12:00:00,2025-11-13T12:00:00
+734,MCH-0734,Packaging Unit #734,Hydraulic Press,Line-B,Kakinada Unit - Bay 4,65.35,106.36,1.77,4544.4,53.5,Running,93.39,2026-10-29T12:00:00,2026-08-16T12:00:00
+735,MCH-0735,CNC Mill #735,Injection Molder,Line-E,Sri City SEZ - Bay 2,48.43,101.44,1.03,7083.3,160.2,Running,92.99,2026-10-03T12:00:00,2026-01-29T12:00:00
+736,MCH-0736,CNC Mill #736,Packaging Unit,Line-B,Sri City SEZ - Bay 2,68.25,97.54,1.39,1901.9,55.0,Running,93.98,2026-12-12T12:00:00,2026-01-18T12:00:00
+737,MCH-0737,Injection Molder #737,Injection Molder,Line-E,Visakhapatnam Plant - Bay 1,69.5,93.83,1.32,4432.7,90.5,Running,89.07,2026-10-14T12:00:00,2025-11-19T12:00:00
+738,MCH-0738,Hydraulic Press #738,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,71.3,87.66,1.57,826.5,15.2,Running,96.42,2026-11-30T12:00:00,2026-03-11T12:00:00
+739,MCH-0739,Robotic Welder #739,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,67.36,102.77,1.32,6986.9,230.2,Running,85.59,2026-12-10T12:00:00,2025-11-01T12:00:00
+740,MCH-0740,Injection Molder #740,Injection Molder,Line-A,Visakhapatnam Plant - Bay 1,75.24,97.0,1.98,2042.9,81.6,Running,87.33,2026-12-12T12:00:00,2026-06-28T12:00:00
+741,MCH-0741,CNC Mill #741,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,68.58,94.98,1.23,7905.9,192.5,Running,96.66,2026-10-08T12:00:00,2026-02-12T12:00:00
+742,MCH-0742,Conveyor Drive #742,CNC Mill,Line-D,Tirupati Cleanroom,63.21,120.86,1.51,7220.0,191.9,Running,90.69,2026-12-02T12:00:00,2026-06-13T12:00:00
+743,MCH-0743,Robotic Welder #743,Injection Molder,Line-D,Vijayawada Hub - Bay 3,63.5,110.39,2.11,5760.6,172.5,Running,87.13,2026-10-18T12:00:00,2025-12-15T12:00:00
+744,MCH-0744,Robotic Welder #744,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,70.82,97.65,0.52,1295.0,40.2,Running,84.49,2026-09-25T12:00:00,2025-12-21T12:00:00
+745,MCH-0745,Robotic Welder #745,Packaging Unit,Line-D,Kakinada Unit - Bay 4,75.02,119.32,0.92,6328.8,163.5,Running,92.28,2026-11-05T12:00:00,2025-08-11T12:00:00
+746,MCH-0746,Conveyor Drive #746,CNC Mill,Line-C,Vijayawada Hub - Bay 3,86.89,147.74,5.16,5235.5,584.2,Warning,53.47,2026-10-26T12:00:00,2026-07-12T12:00:00
+747,MCH-0747,CNC Mill #747,Injection Molder,Line-D,Sri City SEZ - Bay 2,70.75,111.62,0.76,5082.8,120.1,Running,99.8,2026-09-21T12:00:00,2025-11-01T12:00:00
+748,MCH-0748,CNC Mill #748,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,63.75,101.73,1.49,4895.3,188.2,Running,86.4,2026-10-28T12:00:00,2025-11-27T12:00:00
+749,MCH-0749,Conveyor Drive #749,Packaging Unit,Line-D,Tirupati Cleanroom,59.68,98.64,1.59,2291.0,46.8,Running,91.6,2026-11-25T12:00:00,2025-08-25T12:00:00
+750,MCH-0750,Hydraulic Press #750,CNC Mill,Line-C,Visakhapatnam Plant - Bay 1,70.49,107.73,1.33,1937.7,29.8,Running,91.86,2026-10-06T12:00:00,2026-01-14T12:00:00
+751,MCH-0751,CNC Mill #751,Packaging Unit,Line-C,Kakinada Unit - Bay 4,65.87,98.1,1.3,8299.3,141.7,Running,90.2,2026-09-16T12:00:00,2026-06-17T12:00:00
+752,MCH-0752,Injection Molder #752,Injection Molder,Line-E,Visakhapatnam Plant - Bay 1,69.46,107.39,0.98,409.8,5.1,Running,84.7,2026-09-23T12:00:00,2026-04-13T12:00:00
+753,MCH-0753,Injection Molder #753,Packaging Unit,Line-A,Kakinada Unit - Bay 4,69.15,102.33,2.04,8221.0,170.4,Running,83.94,2026-09-20T12:00:00,2025-08-02T12:00:00
+754,MCH-0754,Hydraulic Press #754,Packaging Unit,Line-B,Tirupati Cleanroom,59.76,101.69,1.37,8140.3,302.3,Running,90.02,2026-10-21T12:00:00,2026-03-31T12:00:00
+755,MCH-0755,Packaging Unit #755,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,65.01,94.28,0.64,884.2,11.7,Running,90.14,2026-10-06T12:00:00,2025-08-11T12:00:00
+756,MCH-0756,CNC Mill #756,Robotic Welder,Line-E,Kakinada Unit - Bay 4,73.77,103.28,1.38,5029.6,144.7,Running,85.83,2026-11-03T12:00:00,2026-01-20T12:00:00
+757,MCH-0757,Injection Molder #757,CNC Mill,Line-D,Tirupati Cleanroom,56.74,88.92,0.9,2314.9,79.2,Running,92.75,2026-11-02T12:00:00,2026-06-27T12:00:00
+758,MCH-0758,Hydraulic Press #758,Hydraulic Press,Line-A,Visakhapatnam Plant - Bay 1,65.37,94.46,1.57,7809.7,225.1,Running,90.67,2026-09-28T12:00:00,2026-08-24T12:00:00
+759,MCH-0759,Packaging Unit #759,CNC Mill,Line-B,Vijayawada Hub - Bay 3,63.73,91.56,1.43,6980.8,124.7,Running,86.99,2026-11-09T12:00:00,2026-02-01T12:00:00
+760,MCH-0760,Robotic Welder #760,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,63.08,97.43,1.69,7323.9,125.1,Maintenance,79.02,2026-11-22T12:00:00,2025-11-27T12:00:00
+761,MCH-0761,Packaging Unit #761,CNC Mill,Line-B,Tirupati Cleanroom,111.64,163.16,6.28,4572.5,401.1,Critical,25.37,2026-12-10T12:00:00,2026-05-18T12:00:00
+762,MCH-0762,Injection Molder #762,CNC Mill,Line-C,Sri City SEZ - Bay 2,61.51,103.24,1.19,1199.1,34.6,Running,95.35,2026-12-11T12:00:00,2026-07-26T12:00:00
+763,MCH-0763,Conveyor Drive #763,Conveyor Drive,Line-A,Vijayawada Hub - Bay 3,86.53,139.53,7.21,4552.7,444.8,Critical,43.13,2026-10-19T12:00:00,2025-12-09T12:00:00
+764,MCH-0764,Injection Molder #764,Packaging Unit,Line-D,Tirupati Cleanroom,87.49,150.01,7.27,4842.8,203.2,Critical,41.95,2026-10-15T12:00:00,2025-10-16T12:00:00
+765,MCH-0765,Injection Molder #765,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,102.44,129.82,7.28,3696.2,382.0,Critical,28.45,2026-10-08T12:00:00,2026-08-16T12:00:00
+766,MCH-0766,CNC Mill #766,CNC Mill,Line-A,Vijayawada Hub - Bay 3,64.04,97.45,2.73,6133.3,73.0,Running,87.69,2026-09-19T12:00:00,2026-06-08T12:00:00
+767,MCH-0767,Hydraulic Press #767,Packaging Unit,Line-A,Tirupati Cleanroom,62.25,112.23,1.73,6630.1,93.5,Running,90.05,2026-10-08T12:00:00,2025-11-20T12:00:00
+768,MCH-0768,Robotic Welder #768,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,109.74,150.49,6.52,4249.0,142.7,Critical,25.83,2026-10-02T12:00:00,2026-04-20T12:00:00
+769,MCH-0769,CNC Mill #769,Robotic Welder,Line-A,Tirupati Cleanroom,67.5,102.87,1.8,3484.3,53.9,Running,94.59,2026-10-24T12:00:00,2025-08-24T12:00:00
+770,MCH-0770,Injection Molder #770,Injection Molder,Line-C,Vijayawada Hub - Bay 3,64.3,123.43,0.71,5983.1,173.5,Running,95.79,2026-11-06T12:00:00,2026-06-04T12:00:00
+771,MCH-0771,Packaging Unit #771,Hydraulic Press,Line-E,Tirupati Cleanroom,97.38,125.41,4.53,5161.4,537.7,Warning,47.3,2026-12-11T12:00:00,2026-06-30T12:00:00
+772,MCH-0772,CNC Mill #772,Injection Molder,Line-A,Tirupati Cleanroom,58.69,87.55,1.3,2104.1,43.8,Running,83.16,2026-11-20T12:00:00,2025-08-22T12:00:00
+773,MCH-0773,Robotic Welder #773,Hydraulic Press,Line-C,Sri City SEZ - Bay 2,62.77,89.85,2.32,5569.6,59.8,Running,85.99,2026-09-16T12:00:00,2026-01-20T12:00:00
+774,MCH-0774,Injection Molder #774,Hydraulic Press,Line-E,Vijayawada Hub - Bay 3,69.91,105.7,1.03,7631.9,99.4,Running,89.37,2026-09-25T12:00:00,2025-09-25T12:00:00
+775,MCH-0775,Packaging Unit #775,Packaging Unit,Line-A,Tirupati Cleanroom,61.82,101.93,0.88,7260.2,247.1,Running,84.51,2026-11-17T12:00:00,2026-07-02T12:00:00
+776,MCH-0776,Conveyor Drive #776,Packaging Unit,Line-A,Vijayawada Hub - Bay 3,59.51,94.17,1.71,7932.1,173.5,Running,87.09,2026-10-18T12:00:00,2026-04-14T12:00:00
+777,MCH-0777,Packaging Unit #777,Conveyor Drive,Line-D,Sri City SEZ - Bay 2,65.45,90.54,0.89,8217.8,327.7,Offline,84.61,2026-11-10T12:00:00,2025-09-01T12:00:00
+778,MCH-0778,Packaging Unit #778,Injection Molder,Line-A,Vijayawada Hub - Bay 3,62.9,95.4,1.0,3567.1,47.4,Running,93.3,2026-11-29T12:00:00,2026-01-12T12:00:00
+779,MCH-0779,Packaging Unit #779,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,69.69,98.62,1.67,8152.4,152.4,Running,89.26,2026-10-21T12:00:00,2026-07-11T12:00:00
+780,MCH-0780,Hydraulic Press #780,Injection Molder,Line-D,Vijayawada Hub - Bay 3,108.28,159.53,4.65,1506.0,102.8,Critical,36.87,2026-12-09T12:00:00,2026-06-23T12:00:00
+781,MCH-0781,Packaging Unit #781,Hydraulic Press,Line-A,Tirupati Cleanroom,69.6,93.69,1.48,3754.2,54.8,Offline,96.67,2026-11-16T12:00:00,2026-06-09T12:00:00
+782,MCH-0782,Injection Molder #782,Robotic Welder,Line-D,Kakinada Unit - Bay 4,89.0,164.12,5.51,2783.0,73.8,Warning,49.75,2026-11-06T12:00:00,2025-11-07T12:00:00
+783,MCH-0783,Injection Molder #783,Injection Molder,Line-A,Tirupati Cleanroom,68.92,94.37,0.97,7340.9,249.3,Offline,92.85,2026-10-14T12:00:00,2026-09-05T12:00:00
+784,MCH-0784,Robotic Welder #784,Packaging Unit,Line-B,Tirupati Cleanroom,66.6,88.52,1.71,6273.8,248.7,Running,89.76,2026-12-11T12:00:00,2026-02-25T12:00:00
+785,MCH-0785,Hydraulic Press #785,Robotic Welder,Line-E,Visakhapatnam Plant - Bay 1,61.85,92.23,2.22,5259.2,200.9,Running,90.95,2026-10-12T12:00:00,2026-05-09T12:00:00
+786,MCH-0786,Packaging Unit #786,Robotic Welder,Line-D,Sri City SEZ - Bay 2,72.09,104.49,0.92,450.2,6.9,Running,99.11,2026-11-14T12:00:00,2025-12-31T12:00:00
+787,MCH-0787,Injection Molder #787,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,66.56,102.8,1.22,6878.7,232.4,Running,88.12,2026-11-22T12:00:00,2025-12-14T12:00:00
+788,MCH-0788,Hydraulic Press #788,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,71.22,101.37,1.17,2897.6,30.7,Running,91.99,2026-09-25T12:00:00,2026-01-07T12:00:00
+789,MCH-0789,Conveyor Drive #789,CNC Mill,Line-B,Kakinada Unit - Bay 4,54.9,100.6,2.12,560.9,18.0,Running,90.41,2026-09-22T12:00:00,2026-05-12T12:00:00
+790,MCH-0790,Injection Molder #790,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,62.55,102.01,1.12,951.7,20.2,Maintenance,88.21,2026-10-24T12:00:00,2025-11-12T12:00:00
+791,MCH-0791,Injection Molder #791,Hydraulic Press,Line-A,Visakhapatnam Plant - Bay 1,63.45,106.79,1.91,5674.3,174.8,Running,99.8,2026-11-15T12:00:00,2025-10-15T12:00:00
+792,MCH-0792,Packaging Unit #792,Robotic Welder,Line-E,Kakinada Unit - Bay 4,65.22,98.68,0.3,5517.2,90.7,Offline,91.62,2026-10-21T12:00:00,2026-04-08T12:00:00
+793,MCH-0793,Packaging Unit #793,Packaging Unit,Line-D,Sri City SEZ - Bay 2,64.58,85.27,0.86,620.9,9.8,Maintenance,94.18,2026-11-25T12:00:00,2026-01-05T12:00:00
+794,MCH-0794,CNC Mill #794,CNC Mill,Line-B,Kakinada Unit - Bay 4,93.46,127.33,6.1,650.8,57.9,Critical,42.67,2026-11-28T12:00:00,2025-12-04T12:00:00
+795,MCH-0795,Packaging Unit #795,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,60.26,93.35,1.74,3886.3,128.4,Running,83.48,2026-10-04T12:00:00,2026-05-04T12:00:00
+796,MCH-0796,Packaging Unit #796,Packaging Unit,Line-A,Kakinada Unit - Bay 4,66.31,106.07,1.1,470.0,4.8,Running,87.47,2026-10-21T12:00:00,2026-03-30T12:00:00
+797,MCH-0797,Packaging Unit #797,Injection Molder,Line-C,Kakinada Unit - Bay 4,74.77,98.46,1.19,3433.4,39.1,Running,82.46,2026-09-29T12:00:00,2025-09-07T12:00:00
+798,MCH-0798,CNC Mill #798,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,74.49,102.87,1.83,6106.7,191.3,Running,94.66,2026-12-11T12:00:00,2025-10-01T12:00:00
+799,MCH-0799,Injection Molder #799,Packaging Unit,Line-E,Sri City SEZ - Bay 2,90.43,143.84,8.2,8212.2,717.2,Critical,34.47,2026-10-02T12:00:00,2026-06-13T12:00:00
+800,MCH-0800,Conveyor Drive #800,Conveyor Drive,Line-D,Vijayawada Hub - Bay 3,67.26,90.92,1.54,3466.0,74.0,Running,88.24,2026-12-12T12:00:00,2026-08-22T12:00:00
+801,MCH-0801,CNC Mill #801,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,71.14,80.21,1.49,1034.2,30.8,Running,97.01,2026-11-22T12:00:00,2026-01-03T12:00:00
+802,MCH-0802,Packaging Unit #802,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,66.02,106.24,1.4,7888.3,92.6,Running,87.09,2026-09-21T12:00:00,2026-03-20T12:00:00
+803,MCH-0803,Conveyor Drive #803,Hydraulic Press,Line-A,Vijayawada Hub - Bay 3,106.44,131.65,8.55,612.8,71.5,Critical,18.24,2026-11-11T12:00:00,2025-12-17T12:00:00
+804,MCH-0804,Conveyor Drive #804,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,57.73,91.7,1.83,1696.1,34.9,Running,84.12,2026-09-21T12:00:00,2026-06-03T12:00:00
+805,MCH-0805,Injection Molder #805,Conveyor Drive,Line-E,Tirupati Cleanroom,102.81,138.83,5.26,7394.5,793.3,Critical,38.62,2026-10-24T12:00:00,2025-10-31T12:00:00
+806,MCH-0806,Injection Molder #806,CNC Mill,Line-E,Tirupati Cleanroom,109.79,147.99,6.57,337.3,42.7,Critical,25.52,2026-11-13T12:00:00,2026-01-31T12:00:00
+807,MCH-0807,Packaging Unit #807,CNC Mill,Line-B,Visakhapatnam Plant - Bay 1,67.49,95.8,1.83,2110.2,33.9,Running,94.27,2026-10-22T12:00:00,2025-11-24T12:00:00
+808,MCH-0808,Conveyor Drive #808,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,81.94,112.13,1.15,2880.7,103.0,Running,93.12,2026-11-11T12:00:00,2026-07-24T12:00:00
+809,MCH-0809,Robotic Welder #809,CNC Mill,Line-A,Sri City SEZ - Bay 2,65.5,102.19,1.92,4905.2,109.8,Running,87.22,2026-11-12T12:00:00,2026-07-24T12:00:00
+810,MCH-0810,Packaging Unit #810,Hydraulic Press,Line-A,Tirupati Cleanroom,72.53,106.63,1.87,1039.6,40.7,Running,94.1,2026-10-10T12:00:00,2025-12-14T12:00:00
+811,MCH-0811,Robotic Welder #811,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,106.65,145.34,4.55,5866.2,439.5,Critical,38.85,2026-12-07T12:00:00,2026-06-16T12:00:00
+812,MCH-0812,Robotic Welder #812,Conveyor Drive,Line-B,Kakinada Unit - Bay 4,68.98,104.09,1.56,6075.5,225.4,Running,89.97,2026-10-03T12:00:00,2026-06-06T12:00:00
+813,MCH-0813,Packaging Unit #813,CNC Mill,Line-B,Vijayawada Hub - Bay 3,59.21,100.26,1.69,2238.8,64.8,Offline,95.2,2026-11-26T12:00:00,2026-01-29T12:00:00
+814,MCH-0814,CNC Mill #814,Conveyor Drive,Line-C,Tirupati Cleanroom,111.85,157.57,6.49,5862.8,421.9,Critical,24.09,2026-11-26T12:00:00,2025-11-12T12:00:00
+815,MCH-0815,Injection Molder #815,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,97.61,138.42,6.36,3966.4,113.4,Critical,37.58,2026-12-03T12:00:00,2025-08-11T12:00:00
+816,MCH-0816,Packaging Unit #816,Robotic Welder,Line-E,Vijayawada Hub - Bay 3,86.26,139.94,7.12,1732.1,137.4,Critical,43.84,2026-09-27T12:00:00,2025-11-20T12:00:00
+817,MCH-0817,Conveyor Drive #817,Conveyor Drive,Line-E,Sri City SEZ - Bay 2,111.59,138.47,7.22,1163.4,118.9,Critical,20.52,2026-11-12T12:00:00,2025-10-04T12:00:00
+818,MCH-0818,Packaging Unit #818,CNC Mill,Line-A,Sri City SEZ - Bay 2,89.27,136.24,4.26,8384.9,736.1,Warning,56.01,2026-09-17T12:00:00,2026-01-05T12:00:00
+819,MCH-0819,Hydraulic Press #819,Robotic Welder,Line-B,Sri City SEZ - Bay 2,75.35,95.58,2.18,2656.8,54.2,Running,99.8,2026-10-19T12:00:00,2026-04-11T12:00:00
+820,MCH-0820,Conveyor Drive #820,Conveyor Drive,Line-B,Tirupati Cleanroom,95.25,142.87,5.65,1614.1,94.5,Critical,43.4,2026-11-12T12:00:00,2026-02-25T12:00:00
+821,MCH-0821,Hydraulic Press #821,Packaging Unit,Line-E,Kakinada Unit - Bay 4,72.22,111.46,1.19,1546.4,33.8,Running,93.61,2026-11-23T12:00:00,2025-08-10T12:00:00
+822,MCH-0822,Robotic Welder #822,Robotic Welder,Line-D,Sri City SEZ - Bay 2,56.97,87.36,1.35,1583.9,60.3,Running,89.94,2026-09-24T12:00:00,2026-07-26T12:00:00
+823,MCH-0823,CNC Mill #823,Robotic Welder,Line-D,Sri City SEZ - Bay 2,67.28,103.58,1.85,2599.2,50.3,Running,93.88,2026-12-08T12:00:00,2025-08-03T12:00:00
+824,MCH-0824,CNC Mill #824,Packaging Unit,Line-C,Sri City SEZ - Bay 2,65.58,100.42,1.66,5616.3,153.4,Running,91.1,2026-11-16T12:00:00,2025-11-09T12:00:00
+825,MCH-0825,Conveyor Drive #825,Packaging Unit,Line-E,Tirupati Cleanroom,68.13,86.97,1.56,4563.0,119.0,Running,83.66,2026-09-19T12:00:00,2026-08-31T12:00:00
+826,MCH-0826,Hydraulic Press #826,Robotic Welder,Line-D,Kakinada Unit - Bay 4,57.74,88.44,1.45,8187.6,255.2,Running,93.8,2026-10-31T12:00:00,2026-09-05T12:00:00
+827,MCH-0827,CNC Mill #827,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,103.95,141.51,8.15,1677.4,19.8,Critical,22.56,2026-09-25T12:00:00,2026-04-03T12:00:00
+828,MCH-0828,Conveyor Drive #828,CNC Mill,Line-E,Kakinada Unit - Bay 4,58.6,101.0,0.76,830.2,22.6,Running,89.06,2026-10-17T12:00:00,2025-09-01T12:00:00
+829,MCH-0829,Packaging Unit #829,CNC Mill,Line-C,Vijayawada Hub - Bay 3,63.63,90.79,1.11,7734.8,149.6,Running,89.09,2026-11-10T12:00:00,2025-10-20T12:00:00
+830,MCH-0830,Robotic Welder #830,Hydraulic Press,Line-B,Vijayawada Hub - Bay 3,105.38,147.28,5.02,6174.2,634.6,Critical,37.55,2026-11-10T12:00:00,2026-02-11T12:00:00
+831,MCH-0831,Injection Molder #831,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,65.91,104.79,1.26,6000.0,209.3,Running,88.18,2026-10-10T12:00:00,2026-07-03T12:00:00
+832,MCH-0832,CNC Mill #832,Hydraulic Press,Line-E,Vijayawada Hub - Bay 3,68.51,95.86,1.5,7416.8,221.1,Running,91.76,2026-10-08T12:00:00,2026-08-22T12:00:00
+833,MCH-0833,Injection Molder #833,CNC Mill,Line-E,Vijayawada Hub - Bay 3,66.65,86.18,1.97,7976.8,272.8,Running,93.06,2026-10-02T12:00:00,2025-12-19T12:00:00
+834,MCH-0834,Robotic Welder #834,Conveyor Drive,Line-C,Tirupati Cleanroom,63.32,108.6,0.59,3329.5,63.0,Running,85.79,2026-10-02T12:00:00,2026-04-28T12:00:00
+835,MCH-0835,CNC Mill #835,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,67.29,96.89,1.3,3966.2,76.8,Running,93.37,2026-12-12T12:00:00,2026-08-07T12:00:00
+836,MCH-0836,Packaging Unit #836,Packaging Unit,Line-E,Tirupati Cleanroom,61.88,102.11,1.53,340.9,13.1,Running,87.87,2026-10-15T12:00:00,2026-07-18T12:00:00
+837,MCH-0837,Injection Molder #837,Injection Molder,Line-E,Sri City SEZ - Bay 2,65.77,114.22,1.15,4844.9,79.0,Running,84.38,2026-11-16T12:00:00,2025-11-15T12:00:00
+838,MCH-0838,Packaging Unit #838,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,81.22,90.41,1.37,2902.8,41.0,Running,97.17,2026-10-15T12:00:00,2026-02-10T12:00:00
+839,MCH-0839,Conveyor Drive #839,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,67.36,105.55,1.59,4177.8,154.3,Running,86.12,2026-11-17T12:00:00,2026-08-19T12:00:00
+840,MCH-0840,Packaging Unit #840,Robotic Welder,Line-B,Tirupati Cleanroom,76.36,117.93,0.98,2872.5,92.9,Maintenance,93.85,2026-12-01T12:00:00,2026-07-09T12:00:00
+841,MCH-0841,Injection Molder #841,Hydraulic Press,Line-D,Vijayawada Hub - Bay 3,66.0,103.02,0.71,7726.3,268.8,Running,94.22,2026-09-26T12:00:00,2025-09-13T12:00:00
+842,MCH-0842,Injection Molder #842,Conveyor Drive,Line-C,Vijayawada Hub - Bay 3,99.1,137.72,8.37,1812.9,70.0,Critical,25.79,2026-10-09T12:00:00,2025-12-05T12:00:00
+843,MCH-0843,Injection Molder #843,Conveyor Drive,Line-B,Vijayawada Hub - Bay 3,105.04,135.73,7.31,7452.6,665.1,Critical,25.95,2026-09-28T12:00:00,2026-06-12T12:00:00
+844,MCH-0844,Packaging Unit #844,CNC Mill,Line-C,Kakinada Unit - Bay 4,87.16,128.55,6.93,3122.8,129.9,Critical,44.02,2026-10-27T12:00:00,2026-06-10T12:00:00
+845,MCH-0845,CNC Mill #845,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,79.54,95.74,0.61,7847.9,101.8,Running,91.04,2026-11-05T12:00:00,2025-12-07T12:00:00
+846,MCH-0846,CNC Mill #846,Hydraulic Press,Line-E,Visakhapatnam Plant - Bay 1,64.68,106.18,1.28,4281.8,132.9,Running,89.3,2026-12-04T12:00:00,2026-01-21T12:00:00
+847,MCH-0847,Robotic Welder #847,Conveyor Drive,Line-D,Visakhapatnam Plant - Bay 1,54.23,100.81,1.06,3693.2,37.2,Running,90.35,2026-12-12T12:00:00,2026-01-22T12:00:00
+848,MCH-0848,Injection Molder #848,Packaging Unit,Line-E,Sri City SEZ - Bay 2,72.72,94.24,1.4,6012.3,204.9,Maintenance,95.77,2026-11-21T12:00:00,2025-11-22T12:00:00
+849,MCH-0849,Conveyor Drive #849,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,73.55,105.4,0.57,860.7,10.2,Running,88.36,2026-12-04T12:00:00,2026-04-14T12:00:00
+850,MCH-0850,Conveyor Drive #850,Hydraulic Press,Line-A,Kakinada Unit - Bay 4,66.47,111.0,1.32,2307.0,79.9,Running,91.88,2026-12-07T12:00:00,2026-06-27T12:00:00
+851,MCH-0851,Packaging Unit #851,Robotic Welder,Line-B,Tirupati Cleanroom,64.43,108.63,1.43,3035.6,58.9,Running,98.34,2026-10-24T12:00:00,2025-10-26T12:00:00
+852,MCH-0852,Packaging Unit #852,Conveyor Drive,Line-A,Tirupati Cleanroom,96.11,126.5,8.57,6769.2,932.0,Critical,27.44,2026-10-08T12:00:00,2025-09-06T12:00:00
+853,MCH-0853,Hydraulic Press #853,Packaging Unit,Line-E,Sri City SEZ - Bay 2,59.59,100.42,1.29,3351.1,125.4,Running,93.09,2026-10-24T12:00:00,2025-10-06T12:00:00
+854,MCH-0854,Robotic Welder #854,Hydraulic Press,Line-E,Vijayawada Hub - Bay 3,64.39,89.27,1.08,4153.3,77.9,Running,93.58,2026-10-28T12:00:00,2025-10-24T12:00:00
+855,MCH-0855,Injection Molder #855,Injection Molder,Line-D,Sri City SEZ - Bay 2,61.89,89.04,0.93,1800.1,25.3,Maintenance,87.48,2026-11-30T12:00:00,2025-11-12T12:00:00
+856,MCH-0856,CNC Mill #856,Robotic Welder,Line-B,Tirupati Cleanroom,68.77,119.13,1.24,3865.1,149.4,Running,82.84,2026-10-21T12:00:00,2026-06-18T12:00:00
+857,MCH-0857,CNC Mill #857,Robotic Welder,Line-C,Kakinada Unit - Bay 4,65.44,100.47,0.87,2768.0,90.3,Running,90.95,2026-10-26T12:00:00,2025-10-02T12:00:00
+858,MCH-0858,Hydraulic Press #858,CNC Mill,Line-E,Kakinada Unit - Bay 4,61.55,105.14,1.55,8395.8,145.7,Running,87.0,2026-11-25T12:00:00,2026-01-19T12:00:00
+859,MCH-0859,Robotic Welder #859,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,69.79,95.95,0.96,1264.9,39.3,Running,91.77,2026-11-27T12:00:00,2026-07-15T12:00:00
+860,MCH-0860,Injection Molder #860,Conveyor Drive,Line-D,Visakhapatnam Plant - Bay 1,98.7,147.9,8.9,6126.7,737.1,Critical,23.39,2026-11-11T12:00:00,2026-04-20T12:00:00
+861,MCH-0861,Conveyor Drive #861,Injection Molder,Line-C,Vijayawada Hub - Bay 3,57.47,100.25,2.21,2097.7,57.5,Running,91.66,2026-11-12T12:00:00,2026-06-10T12:00:00
+862,MCH-0862,Robotic Welder #862,CNC Mill,Line-A,Vijayawada Hub - Bay 3,92.13,132.73,5.94,7580.9,458.0,Critical,44.69,2026-12-08T12:00:00,2025-10-02T12:00:00
+863,MCH-0863,Hydraulic Press #863,Injection Molder,Line-C,Visakhapatnam Plant - Bay 1,66.43,110.5,1.24,7918.8,152.9,Running,99.8,2026-11-20T12:00:00,2025-11-23T12:00:00
+864,MCH-0864,Injection Molder #864,Hydraulic Press,Line-A,Tirupati Cleanroom,56.54,104.36,0.54,7163.4,188.7,Running,91.81,2026-12-11T12:00:00,2026-01-23T12:00:00
+865,MCH-0865,Hydraulic Press #865,Injection Molder,Line-A,Kakinada Unit - Bay 4,60.07,100.8,1.07,6375.8,154.0,Running,86.65,2026-10-26T12:00:00,2025-12-07T12:00:00
+866,MCH-0866,Packaging Unit #866,Robotic Welder,Line-B,Kakinada Unit - Bay 4,68.29,93.92,1.23,5857.0,72.1,Running,86.99,2026-10-06T12:00:00,2026-06-10T12:00:00
+867,MCH-0867,Robotic Welder #867,Robotic Welder,Line-D,Sri City SEZ - Bay 2,69.76,111.86,2.02,411.3,5.5,Running,93.65,2026-12-09T12:00:00,2026-05-31T12:00:00
+868,MCH-0868,Robotic Welder #868,CNC Mill,Line-D,Kakinada Unit - Bay 4,68.4,93.95,1.37,373.4,11.4,Running,91.6,2026-10-30T12:00:00,2026-01-03T12:00:00
+869,MCH-0869,Hydraulic Press #869,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,107.24,155.54,5.65,5491.9,484.4,Critical,32.6,2026-10-11T12:00:00,2026-07-10T12:00:00
+870,MCH-0870,Packaging Unit #870,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,62.12,110.16,1.74,5585.1,129.7,Running,94.84,2026-11-26T12:00:00,2026-08-15T12:00:00
+871,MCH-0871,Hydraulic Press #871,Injection Molder,Line-D,Vijayawada Hub - Bay 3,65.37,109.16,0.99,4424.2,121.9,Running,87.41,2026-12-12T12:00:00,2026-06-14T12:00:00
+872,MCH-0872,Hydraulic Press #872,Packaging Unit,Line-B,Kakinada Unit - Bay 4,63.27,94.3,1.19,4430.8,47.4,Maintenance,89.93,2026-11-29T12:00:00,2026-07-16T12:00:00
+873,MCH-0873,Robotic Welder #873,CNC Mill,Line-D,Kakinada Unit - Bay 4,63.54,95.81,1.89,397.2,12.6,Maintenance,80.48,2026-09-18T12:00:00,2026-06-29T12:00:00
+874,MCH-0874,Packaging Unit #874,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,63.25,101.18,1.88,1169.5,39.2,Running,92.66,2026-11-06T12:00:00,2026-03-19T12:00:00
+875,MCH-0875,Injection Molder #875,Conveyor Drive,Line-D,Sri City SEZ - Bay 2,65.57,101.93,1.23,2706.2,107.9,Running,99.8,2026-11-24T12:00:00,2026-06-05T12:00:00
+876,MCH-0876,CNC Mill #876,CNC Mill,Line-B,Sri City SEZ - Bay 2,68.9,108.97,1.14,8412.0,240.3,Running,90.73,2026-09-20T12:00:00,2026-01-31T12:00:00
+877,MCH-0877,Robotic Welder #877,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,108.04,128.35,4.42,2517.6,180.9,Critical,38.28,2026-10-13T12:00:00,2025-09-12T12:00:00
+878,MCH-0878,Robotic Welder #878,Injection Molder,Line-E,Visakhapatnam Plant - Bay 1,59.25,88.92,1.33,1689.6,37.0,Running,92.81,2026-10-06T12:00:00,2025-12-29T12:00:00
+879,MCH-0879,Robotic Welder #879,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,68.53,103.29,2.29,7362.8,158.4,Running,91.04,2026-09-20T12:00:00,2026-06-18T12:00:00
+880,MCH-0880,Hydraulic Press #880,Conveyor Drive,Line-B,Tirupati Cleanroom,66.15,91.92,0.66,7138.4,156.5,Running,92.31,2026-09-25T12:00:00,2026-08-10T12:00:00
+881,MCH-0881,Robotic Welder #881,CNC Mill,Line-C,Sri City SEZ - Bay 2,67.47,95.48,1.49,676.9,22.9,Running,97.04,2026-09-29T12:00:00,2025-12-21T12:00:00
+882,MCH-0882,Injection Molder #882,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,65.35,101.59,1.93,5500.1,96.8,Running,79.26,2026-10-13T12:00:00,2026-03-09T12:00:00
+883,MCH-0883,Conveyor Drive #883,Conveyor Drive,Line-B,Sri City SEZ - Bay 2,62.02,99.14,2.23,5992.1,178.7,Running,96.05,2026-10-21T12:00:00,2025-11-01T12:00:00
+884,MCH-0884,Conveyor Drive #884,Packaging Unit,Line-B,Sri City SEZ - Bay 2,70.41,96.0,0.77,6487.4,178.5,Offline,93.83,2026-09-23T12:00:00,2026-08-03T12:00:00
+885,MCH-0885,CNC Mill #885,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,106.34,146.98,7.88,1593.0,100.3,Critical,21.82,2026-10-31T12:00:00,2025-09-03T12:00:00
+886,MCH-0886,Robotic Welder #886,Hydraulic Press,Line-B,Kakinada Unit - Bay 4,87.6,151.14,6.99,8104.3,1036.1,Critical,43.31,2026-10-19T12:00:00,2025-11-10T12:00:00
+887,MCH-0887,CNC Mill #887,Conveyor Drive,Line-B,Visakhapatnam Plant - Bay 1,98.49,160.84,6.24,8187.7,776.4,Critical,37.41,2026-12-04T12:00:00,2026-07-24T12:00:00
+888,MCH-0888,Injection Molder #888,Injection Molder,Line-E,Vijayawada Hub - Bay 3,73.06,105.95,1.26,1545.8,31.6,Running,89.05,2026-11-28T12:00:00,2025-12-04T12:00:00
+889,MCH-0889,Hydraulic Press #889,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,66.96,106.67,1.23,1572.3,52.2,Running,85.33,2026-10-14T12:00:00,2026-05-31T12:00:00
+890,MCH-0890,Conveyor Drive #890,Injection Molder,Line-A,Vijayawada Hub - Bay 3,58.54,97.22,1.24,7879.0,129.5,Running,94.97,2026-11-24T12:00:00,2025-08-30T12:00:00
+891,MCH-0891,CNC Mill #891,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,106.0,161.79,6.05,852.8,97.7,Critical,31.64,2026-12-01T12:00:00,2025-10-03T12:00:00
+892,MCH-0892,Packaging Unit #892,Injection Molder,Line-B,Vijayawada Hub - Bay 3,66.42,107.36,1.58,3802.7,57.9,Maintenance,90.82,2026-10-10T12:00:00,2025-10-08T12:00:00
+893,MCH-0893,Hydraulic Press #893,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,59.48,112.44,1.24,3555.5,122.8,Running,87.22,2026-10-25T12:00:00,2025-12-08T12:00:00
+894,MCH-0894,Robotic Welder #894,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,70.61,103.12,1.14,3676.0,92.9,Running,87.46,2026-10-06T12:00:00,2026-03-02T12:00:00
+895,MCH-0895,Conveyor Drive #895,CNC Mill,Line-D,Sri City SEZ - Bay 2,63.36,114.74,0.77,4981.5,59.3,Running,90.1,2026-11-27T12:00:00,2025-10-17T12:00:00
+896,MCH-0896,Injection Molder #896,Robotic Welder,Line-C,Vijayawada Hub - Bay 3,66.79,95.67,0.58,4148.1,50.3,Running,82.39,2026-11-21T12:00:00,2025-09-11T12:00:00
+897,MCH-0897,Packaging Unit #897,CNC Mill,Line-E,Sri City SEZ - Bay 2,65.5,110.22,2.13,7956.2,306.1,Running,81.53,2026-09-18T12:00:00,2025-11-02T12:00:00
+898,MCH-0898,Packaging Unit #898,Robotic Welder,Line-E,Tirupati Cleanroom,75.25,102.35,1.34,3370.6,64.2,Running,98.96,2026-11-27T12:00:00,2025-12-09T12:00:00
+899,MCH-0899,Hydraulic Press #899,Packaging Unit,Line-C,Sri City SEZ - Bay 2,62.64,119.5,1.68,5019.4,125.0,Running,92.37,2026-11-28T12:00:00,2025-12-06T12:00:00
+900,MCH-0900,CNC Mill #900,CNC Mill,Line-B,Tirupati Cleanroom,62.93,117.64,2.25,2708.9,107.5,Running,88.74,2026-11-22T12:00:00,2025-12-26T12:00:00
+901,MCH-0901,Conveyor Drive #901,Packaging Unit,Line-B,Sri City SEZ - Bay 2,70.34,109.29,1.31,2802.5,86.7,Running,93.78,2026-10-23T12:00:00,2025-10-07T12:00:00
+902,MCH-0902,CNC Mill #902,CNC Mill,Line-E,Tirupati Cleanroom,68.08,102.55,1.76,6984.6,125.4,Running,83.15,2026-12-13T12:00:00,2026-06-05T12:00:00
+903,MCH-0903,Packaging Unit #903,Injection Molder,Line-B,Tirupati Cleanroom,63.94,112.48,1.46,2461.8,76.2,Running,96.15,2026-12-01T12:00:00,2025-11-06T12:00:00
+904,MCH-0904,CNC Mill #904,Hydraulic Press,Line-B,Kakinada Unit - Bay 4,72.56,100.94,0.66,6667.9,111.3,Running,82.41,2026-09-20T12:00:00,2025-12-30T12:00:00
+905,MCH-0905,Robotic Welder #905,Conveyor Drive,Line-C,Vijayawada Hub - Bay 3,62.5,93.12,1.86,6813.7,128.0,Running,85.43,2026-12-07T12:00:00,2025-11-07T12:00:00
+906,MCH-0906,Packaging Unit #906,CNC Mill,Line-D,Visakhapatnam Plant - Bay 1,72.56,110.36,1.4,3782.7,94.4,Running,96.1,2026-11-03T12:00:00,2025-10-08T12:00:00
+907,MCH-0907,Conveyor Drive #907,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,62.52,94.33,1.19,7454.6,182.0,Running,94.1,2026-11-17T12:00:00,2025-08-07T12:00:00
+908,MCH-0908,Packaging Unit #908,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,67.11,95.67,1.74,1167.0,28.1,Running,89.98,2026-12-13T12:00:00,2026-01-07T12:00:00
+909,MCH-0909,CNC Mill #909,Packaging Unit,Line-B,Kakinada Unit - Bay 4,61.51,104.16,1.3,5774.6,89.2,Maintenance,89.79,2026-12-13T12:00:00,2026-01-24T12:00:00
+910,MCH-0910,Conveyor Drive #910,Conveyor Drive,Line-A,Sri City SEZ - Bay 2,73.35,105.67,1.17,3838.6,95.7,Running,96.2,2026-10-02T12:00:00,2026-06-27T12:00:00
+911,MCH-0911,Conveyor Drive #911,Injection Molder,Line-E,Kakinada Unit - Bay 4,67.6,101.21,1.28,4902.3,74.5,Running,92.47,2026-11-06T12:00:00,2026-05-17T12:00:00
+912,MCH-0912,Injection Molder #912,Conveyor Drive,Line-C,Sri City SEZ - Bay 2,90.41,164.47,8.89,6188.7,554.1,Critical,30.9,2026-11-14T12:00:00,2025-10-30T12:00:00
+913,MCH-0913,Hydraulic Press #913,Conveyor Drive,Line-B,Tirupati Cleanroom,65.35,95.7,0.96,2378.9,56.9,Running,99.64,2026-11-08T12:00:00,2026-04-14T12:00:00
+914,MCH-0914,Conveyor Drive #914,Injection Molder,Line-E,Tirupati Cleanroom,68.33,102.36,0.88,478.1,16.5,Running,90.07,2026-09-29T12:00:00,2025-10-31T12:00:00
+915,MCH-0915,Hydraulic Press #915,Robotic Welder,Line-C,Tirupati Cleanroom,77.61,87.33,1.63,2831.4,50.8,Running,89.73,2026-09-16T12:00:00,2025-12-07T12:00:00
+916,MCH-0916,CNC Mill #916,Hydraulic Press,Line-B,Visakhapatnam Plant - Bay 1,102.76,143.64,8.15,4251.2,556.4,Critical,23.64,2026-11-14T12:00:00,2025-09-10T12:00:00
+917,MCH-0917,Robotic Welder #917,CNC Mill,Line-B,Vijayawada Hub - Bay 3,61.51,89.44,0.49,2676.5,46.8,Running,91.35,2026-10-29T12:00:00,2026-03-18T12:00:00
+918,MCH-0918,Robotic Welder #918,CNC Mill,Line-B,Sri City SEZ - Bay 2,73.42,104.96,0.92,5081.1,73.6,Maintenance,93.29,2026-12-07T12:00:00,2026-04-24T12:00:00
+919,MCH-0919,CNC Mill #919,Packaging Unit,Line-C,Tirupati Cleanroom,60.5,110.97,1.22,5380.9,95.7,Running,99.62,2026-09-16T12:00:00,2026-05-29T12:00:00
+920,MCH-0920,Robotic Welder #920,CNC Mill,Line-E,Vijayawada Hub - Bay 3,73.86,94.88,1.33,1697.2,64.7,Offline,88.98,2026-11-19T12:00:00,2025-10-14T12:00:00
+921,MCH-0921,Injection Molder #921,Conveyor Drive,Line-C,Vijayawada Hub - Bay 3,68.84,100.28,0.95,2778.0,106.1,Running,96.15,2026-11-08T12:00:00,2025-09-23T12:00:00
+922,MCH-0922,CNC Mill #922,Packaging Unit,Line-A,Vijayawada Hub - Bay 3,92.49,148.78,4.49,4788.2,411.7,Warning,51.91,2026-12-11T12:00:00,2026-05-12T12:00:00
+923,MCH-0923,Robotic Welder #923,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,71.05,97.57,1.48,2738.0,85.1,Running,83.25,2026-10-16T12:00:00,2026-07-27T12:00:00
+924,MCH-0924,Conveyor Drive #924,Packaging Unit,Line-E,Visakhapatnam Plant - Bay 1,105.35,154.07,5.45,3179.1,427.4,Critical,35.34,2026-09-17T12:00:00,2026-07-26T12:00:00
+925,MCH-0925,Packaging Unit #925,Injection Molder,Line-C,Tirupati Cleanroom,62.03,99.01,1.46,4592.7,130.1,Running,83.59,2026-09-22T12:00:00,2026-03-16T12:00:00
+926,MCH-0926,Injection Molder #926,Hydraulic Press,Line-C,Vijayawada Hub - Bay 3,66.62,106.65,1.75,897.9,18.3,Running,88.22,2026-12-04T12:00:00,2025-11-25T12:00:00
+927,MCH-0927,Hydraulic Press #927,Conveyor Drive,Line-D,Sri City SEZ - Bay 2,104.84,156.02,7.19,2264.9,259.8,Critical,26.76,2026-12-13T12:00:00,2026-06-12T12:00:00
+928,MCH-0928,Packaging Unit #928,Packaging Unit,Line-D,Vijayawada Hub - Bay 3,62.28,95.64,1.53,3984.4,90.1,Running,90.23,2026-12-02T12:00:00,2026-01-06T12:00:00
+929,MCH-0929,Injection Molder #929,CNC Mill,Line-D,Sri City SEZ - Bay 2,67.22,99.09,1.36,5817.1,144.2,Running,95.32,2026-10-27T12:00:00,2026-04-02T12:00:00
+930,MCH-0930,Hydraulic Press #930,Hydraulic Press,Line-E,Kakinada Unit - Bay 4,64.61,88.12,2.0,524.2,6.1,Running,89.39,2026-11-25T12:00:00,2025-12-01T12:00:00
+931,MCH-0931,Hydraulic Press #931,Packaging Unit,Line-C,Visakhapatnam Plant - Bay 1,74.51,104.32,1.14,8463.9,227.7,Maintenance,90.37,2026-12-09T12:00:00,2026-06-04T12:00:00
+932,MCH-0932,Hydraulic Press #932,Injection Molder,Line-E,Sri City SEZ - Bay 2,71.31,100.78,0.86,7633.7,129.0,Running,96.27,2026-12-07T12:00:00,2026-02-09T12:00:00
+933,MCH-0933,CNC Mill #933,Injection Molder,Line-B,Kakinada Unit - Bay 4,66.09,96.06,0.95,7428.0,177.6,Running,99.8,2026-11-26T12:00:00,2025-12-06T12:00:00
+934,MCH-0934,Injection Molder #934,CNC Mill,Line-E,Sri City SEZ - Bay 2,61.33,103.3,1.53,1585.4,30.7,Maintenance,97.91,2026-10-13T12:00:00,2026-03-28T12:00:00
+935,MCH-0935,CNC Mill #935,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,53.23,108.65,1.23,6928.1,262.4,Running,89.69,2026-11-20T12:00:00,2025-11-25T12:00:00
+936,MCH-0936,CNC Mill #936,CNC Mill,Line-A,Sri City SEZ - Bay 2,68.76,104.42,1.51,3770.4,107.5,Running,84.57,2026-10-05T12:00:00,2025-10-19T12:00:00
+937,MCH-0937,Hydraulic Press #937,CNC Mill,Line-C,Sri City SEZ - Bay 2,99.7,151.12,7.57,3292.5,159.5,Critical,29.41,2026-10-19T12:00:00,2026-06-25T12:00:00
+938,MCH-0938,Conveyor Drive #938,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,69.88,100.0,0.52,6757.5,214.5,Maintenance,91.5,2026-12-04T12:00:00,2026-02-15T12:00:00
+939,MCH-0939,Robotic Welder #939,Packaging Unit,Line-A,Sri City SEZ - Bay 2,76.92,102.05,1.72,7916.2,191.8,Running,88.3,2026-10-27T12:00:00,2026-03-08T12:00:00
+940,MCH-0940,Conveyor Drive #940,Injection Molder,Line-B,Vijayawada Hub - Bay 3,62.67,112.0,1.12,1985.0,42.7,Running,94.59,2026-09-17T12:00:00,2025-08-26T12:00:00
+941,MCH-0941,Hydraulic Press #941,Hydraulic Press,Line-A,Tirupati Cleanroom,66.64,108.0,2.23,4829.2,119.6,Running,87.81,2026-11-11T12:00:00,2025-08-06T12:00:00
+942,MCH-0942,Packaging Unit #942,Conveyor Drive,Line-A,Visakhapatnam Plant - Bay 1,63.05,84.91,1.1,1339.4,34.0,Running,93.74,2026-10-24T12:00:00,2025-08-24T12:00:00
+943,MCH-0943,CNC Mill #943,Conveyor Drive,Line-C,Visakhapatnam Plant - Bay 1,67.89,106.69,1.47,3550.7,100.3,Running,93.62,2026-11-05T12:00:00,2026-05-17T12:00:00
+944,MCH-0944,Injection Molder #944,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,72.35,105.33,0.97,2495.0,36.3,Running,86.94,2026-10-10T12:00:00,2026-07-12T12:00:00
+945,MCH-0945,Injection Molder #945,Injection Molder,Line-B,Vijayawada Hub - Bay 3,59.79,85.21,0.3,5275.8,165.9,Running,90.34,2026-10-21T12:00:00,2026-01-24T12:00:00
+946,MCH-0946,Hydraulic Press #946,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,57.94,91.5,0.86,4730.1,176.3,Running,89.87,2026-11-27T12:00:00,2025-10-19T12:00:00
+947,MCH-0947,Injection Molder #947,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,108.86,163.74,7.69,1239.3,142.5,Critical,20.54,2026-10-22T12:00:00,2025-12-21T12:00:00
+948,MCH-0948,Robotic Welder #948,Robotic Welder,Line-A,Tirupati Cleanroom,65.65,92.01,2.15,2630.3,103.2,Running,88.11,2026-11-23T12:00:00,2026-01-20T12:00:00
+949,MCH-0949,Robotic Welder #949,CNC Mill,Line-A,Tirupati Cleanroom,69.04,102.92,1.56,7960.6,310.1,Running,84.35,2026-10-03T12:00:00,2025-11-02T12:00:00
+950,MCH-0950,Injection Molder #950,Conveyor Drive,Line-C,Tirupati Cleanroom,69.68,104.79,1.69,7978.1,170.2,Running,94.44,2026-11-05T12:00:00,2026-05-23T12:00:00
+951,MCH-0951,Injection Molder #951,Hydraulic Press,Line-C,Tirupati Cleanroom,63.3,91.32,1.62,4009.6,106.6,Running,89.97,2026-11-08T12:00:00,2025-10-01T12:00:00
+952,MCH-0952,Robotic Welder #952,CNC Mill,Line-C,Kakinada Unit - Bay 4,71.62,81.7,1.22,6889.5,252.1,Running,99.8,2026-10-15T12:00:00,2026-03-10T12:00:00
+953,MCH-0953,Robotic Welder #953,Packaging Unit,Line-A,Visakhapatnam Plant - Bay 1,66.4,102.51,2.24,3705.2,72.3,Running,84.82,2026-09-23T12:00:00,2025-11-14T12:00:00
+954,MCH-0954,Hydraulic Press #954,Packaging Unit,Line-B,Vijayawada Hub - Bay 3,66.15,97.56,1.17,5008.2,84.7,Running,88.18,2026-10-25T12:00:00,2026-05-16T12:00:00
+955,MCH-0955,Injection Molder #955,Packaging Unit,Line-D,Visakhapatnam Plant - Bay 1,61.83,103.24,1.51,3439.3,133.9,Running,88.22,2026-11-08T12:00:00,2026-07-21T12:00:00
+956,MCH-0956,Injection Molder #956,Packaging Unit,Line-C,Sri City SEZ - Bay 2,60.97,93.52,1.88,4540.3,76.4,Running,89.01,2026-10-14T12:00:00,2025-11-08T12:00:00
+957,MCH-0957,Hydraulic Press #957,Hydraulic Press,Line-D,Vijayawada Hub - Bay 3,68.86,97.29,1.88,8489.1,271.3,Running,86.75,2026-10-30T12:00:00,2026-01-12T12:00:00
+958,MCH-0958,Injection Molder #958,Injection Molder,Line-D,Tirupati Cleanroom,60.92,98.59,0.31,3340.8,37.7,Running,89.83,2026-09-22T12:00:00,2025-10-14T12:00:00
+959,MCH-0959,Packaging Unit #959,Robotic Welder,Line-B,Sri City SEZ - Bay 2,103.48,131.27,6.23,7337.5,163.4,Critical,32.97,2026-09-25T12:00:00,2025-12-13T12:00:00
+960,MCH-0960,Conveyor Drive #960,Injection Molder,Line-E,Tirupati Cleanroom,57.85,104.46,1.49,3786.3,79.0,Running,97.41,2026-12-05T12:00:00,2026-04-04T12:00:00
+961,MCH-0961,Conveyor Drive #961,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,58.85,107.57,1.45,3245.2,75.6,Running,94.26,2026-09-18T12:00:00,2025-12-12T12:00:00
+962,MCH-0962,Injection Molder #962,Conveyor Drive,Line-E,Sri City SEZ - Bay 2,62.24,111.51,2.32,2850.5,58.8,Running,85.45,2026-12-13T12:00:00,2026-06-08T12:00:00
+963,MCH-0963,Packaging Unit #963,CNC Mill,Line-B,Vijayawada Hub - Bay 3,106.54,134.62,5.53,1749.8,239.3,Critical,33.86,2026-11-12T12:00:00,2025-10-28T12:00:00
+964,MCH-0964,CNC Mill #964,Robotic Welder,Line-E,Kakinada Unit - Bay 4,74.7,105.45,0.87,2946.8,55.3,Running,88.64,2026-11-12T12:00:00,2025-11-23T12:00:00
+965,MCH-0965,Hydraulic Press #965,CNC Mill,Line-A,Vijayawada Hub - Bay 3,89.69,152.32,4.78,648.4,15.7,Warning,52.92,2026-10-29T12:00:00,2025-12-03T12:00:00
+966,MCH-0966,Robotic Welder #966,Hydraulic Press,Line-C,Kakinada Unit - Bay 4,89.8,134.21,7.73,1902.9,27.8,Critical,37.48,2026-09-29T12:00:00,2025-09-08T12:00:00
+967,MCH-0967,Conveyor Drive #967,Injection Molder,Line-B,Sri City SEZ - Bay 2,61.74,100.37,1.8,2312.6,87.7,Running,87.0,2026-10-25T12:00:00,2025-10-09T12:00:00
+968,MCH-0968,CNC Mill #968,Packaging Unit,Line-B,Visakhapatnam Plant - Bay 1,66.4,100.68,0.5,842.6,26.3,Running,89.13,2026-09-22T12:00:00,2025-10-19T12:00:00
+969,MCH-0969,Packaging Unit #969,Hydraulic Press,Line-D,Visakhapatnam Plant - Bay 1,59.35,100.99,1.95,7846.8,219.7,Maintenance,86.56,2026-11-26T12:00:00,2026-06-07T12:00:00
+970,MCH-0970,Packaging Unit #970,Injection Molder,Line-C,Visakhapatnam Plant - Bay 1,102.1,159.58,4.51,3530.0,466.7,Critical,43.16,2026-11-11T12:00:00,2026-02-17T12:00:00
+971,MCH-0971,Packaging Unit #971,Conveyor Drive,Line-A,Kakinada Unit - Bay 4,73.6,105.2,1.73,5135.4,151.1,Running,87.09,2026-11-30T12:00:00,2026-01-04T12:00:00
+972,MCH-0972,Conveyor Drive #972,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,90.54,131.62,4.66,6317.7,161.8,Warning,52.78,2026-09-29T12:00:00,2025-12-12T12:00:00
+973,MCH-0973,Robotic Welder #973,Hydraulic Press,Line-A,Sri City SEZ - Bay 2,89.08,131.5,6.59,5575.2,644.2,Critical,44.06,2026-09-18T12:00:00,2026-07-16T12:00:00
+974,MCH-0974,Conveyor Drive #974,Injection Molder,Line-B,Sri City SEZ - Bay 2,64.7,111.39,1.91,1005.4,36.8,Running,87.79,2026-09-19T12:00:00,2026-04-08T12:00:00
+975,MCH-0975,Hydraulic Press #975,Packaging Unit,Line-E,Vijayawada Hub - Bay 3,66.38,80.96,1.32,4217.5,54.4,Running,84.18,2026-11-14T12:00:00,2026-05-29T12:00:00
+976,MCH-0976,Packaging Unit #976,Robotic Welder,Line-D,Visakhapatnam Plant - Bay 1,60.46,96.74,2.27,8449.8,98.3,Running,87.54,2026-09-18T12:00:00,2025-10-10T12:00:00
+977,MCH-0977,Hydraulic Press #977,CNC Mill,Line-A,Tirupati Cleanroom,71.71,111.61,1.42,1381.7,46.7,Running,80.62,2026-09-28T12:00:00,2026-08-05T12:00:00
+978,MCH-0978,Conveyor Drive #978,Hydraulic Press,Line-A,Kakinada Unit - Bay 4,65.01,94.29,0.95,4297.9,75.2,Running,99.8,2026-09-23T12:00:00,2026-02-06T12:00:00
+979,MCH-0979,Packaging Unit #979,Injection Molder,Line-E,Vijayawada Hub - Bay 3,69.53,116.08,0.71,666.7,11.3,Running,93.32,2026-09-27T12:00:00,2026-04-17T12:00:00
+980,MCH-0980,Conveyor Drive #980,Robotic Welder,Line-B,Kakinada Unit - Bay 4,64.72,107.39,1.44,2616.4,31.0,Maintenance,87.84,2026-11-12T12:00:00,2026-07-13T12:00:00
+981,MCH-0981,Robotic Welder #981,CNC Mill,Line-E,Kakinada Unit - Bay 4,63.45,98.35,1.02,2888.1,111.9,Maintenance,92.57,2026-12-09T12:00:00,2026-06-16T12:00:00
+982,MCH-0982,Hydraulic Press #982,Packaging Unit,Line-B,Kakinada Unit - Bay 4,95.18,130.38,4.79,3611.5,180.0,Warning,47.93,2026-10-07T12:00:00,2026-07-31T12:00:00
+983,MCH-0983,Hydraulic Press #983,Injection Molder,Line-B,Tirupati Cleanroom,66.15,95.02,2.27,8181.4,310.5,Running,95.28,2026-09-23T12:00:00,2026-03-16T12:00:00
+984,MCH-0984,CNC Mill #984,Packaging Unit,Line-D,Kakinada Unit - Bay 4,74.13,94.63,1.66,4287.6,152.2,Running,94.91,2026-09-16T12:00:00,2025-11-18T12:00:00
+985,MCH-0985,Packaging Unit #985,Injection Molder,Line-D,Sri City SEZ - Bay 2,59.17,101.04,1.4,8163.1,289.5,Running,85.71,2026-11-28T12:00:00,2025-10-30T12:00:00
+986,MCH-0986,Robotic Welder #986,Packaging Unit,Line-D,Sri City SEZ - Bay 2,65.18,101.96,1.5,3580.8,98.8,Running,96.55,2026-09-20T12:00:00,2026-01-24T12:00:00
+987,MCH-0987,Robotic Welder #987,CNC Mill,Line-A,Visakhapatnam Plant - Bay 1,88.72,133.89,5.84,365.9,36.6,Warning,48.28,2026-10-02T12:00:00,2026-05-29T12:00:00
+988,MCH-0988,Robotic Welder #988,CNC Mill,Line-B,Vijayawada Hub - Bay 3,60.09,101.5,2.76,3061.0,94.2,Running,92.52,2026-10-30T12:00:00,2026-08-19T12:00:00
+989,MCH-0989,CNC Mill #989,CNC Mill,Line-B,Tirupati Cleanroom,77.57,110.53,1.56,3674.0,48.5,Running,89.04,2026-10-24T12:00:00,2026-08-22T12:00:00
+990,MCH-0990,Robotic Welder #990,Hydraulic Press,Line-E,Sri City SEZ - Bay 2,79.32,103.46,1.55,1744.9,34.5,Running,96.43,2026-11-21T12:00:00,2026-06-19T12:00:00
+991,MCH-0991,CNC Mill #991,Hydraulic Press,Line-C,Visakhapatnam Plant - Bay 1,67.54,113.45,1.11,8227.4,95.5,Running,87.36,2026-10-22T12:00:00,2026-03-22T12:00:00
+992,MCH-0992,Conveyor Drive #992,Conveyor Drive,Line-A,Tirupati Cleanroom,89.81,143.5,4.94,4529.7,588.7,Warning,51.98,2026-11-14T12:00:00,2026-06-17T12:00:00
+993,MCH-0993,Injection Molder #993,CNC Mill,Line-A,Vijayawada Hub - Bay 3,107.46,143.41,8.35,2775.5,254.2,Critical,18.37,2026-10-14T12:00:00,2025-09-01T12:00:00
+994,MCH-0994,CNC Mill #994,Robotic Welder,Line-A,Vijayawada Hub - Bay 3,106.82,150.26,8.02,1658.2,110.2,Critical,20.66,2026-10-02T12:00:00,2026-07-16T12:00:00
+995,MCH-0995,Injection Molder #995,Conveyor Drive,Line-B,Vijayawada Hub - Bay 3,61.28,96.55,1.52,5175.4,96.4,Running,93.6,2026-11-14T12:00:00,2025-12-20T12:00:00
+996,MCH-0996,Packaging Unit #996,Robotic Welder,Line-B,Visakhapatnam Plant - Bay 1,68.39,99.54,1.07,1406.7,43.9,Running,91.27,2026-10-14T12:00:00,2026-06-30T12:00:00
+997,MCH-0997,Packaging Unit #997,Conveyor Drive,Line-A,Tirupati Cleanroom,61.81,88.74,0.71,7436.5,226.0,Running,88.91,2026-09-24T12:00:00,2025-10-05T12:00:00
+998,MCH-0998,Hydraulic Press #998,CNC Mill,Line-E,Kakinada Unit - Bay 4,64.45,119.06,1.58,1613.2,24.5,Running,89.16,2026-09-21T12:00:00,2026-01-03T12:00:00
+999,MCH-0999,CNC Mill #999,Robotic Welder,Line-B,Sri City SEZ - Bay 2,61.83,90.97,1.45,1530.4,18.8,Running,83.97,2026-12-09T12:00:00,2025-10-13T12:00:00
+1000,MCH-1000,CNC Mill #1000,Packaging Unit,Line-A,Sri City SEZ - Bay 2,68.18,89.17,1.46,8022.0,253.9,Running,84.98,2026-09-22T12:00:00,2026-07-25T12:00:00

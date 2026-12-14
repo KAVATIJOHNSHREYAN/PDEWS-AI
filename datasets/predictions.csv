@@ -1,0 +1,1001 @@
+id,prediction_code,machine_id,failure_probability,risk_level,predicted_health_score,root_cause,recommendation,model_version,predicted_at
+1,PRD-AI-0001,1,0.295,Medium,81.52,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T22:08:00
+2,PRD-AI-0002,2,0.0437,Low,94.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:56:00
+3,PRD-AI-0003,3,0.0207,Low,97.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:58:00
+4,PRD-AI-0004,4,0.1508,Low,86.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:20:00
+5,PRD-AI-0005,5,0.0863,Low,93.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:35:00
+6,PRD-AI-0006,6,0.0645,Low,93.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:56:00
+7,PRD-AI-0007,7,0.6635,High,36.96,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T19:44:00
+8,PRD-AI-0008,8,0.158,Low,87.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:25:00
+9,PRD-AI-0009,9,0.1709,Low,83.3,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:17:00
+10,PRD-AI-0010,10,0.0891,Low,95.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:05:00
+11,PRD-AI-0011,11,0.0942,Low,89.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:31:00
+12,PRD-AI-0012,12,0.0276,Low,96.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:57:00
+13,PRD-AI-0013,13,0.0211,Low,94.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:59:00
+14,PRD-AI-0014,14,0.0612,Low,93.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:53:00
+15,PRD-AI-0015,15,0.527,High,48.1,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T02:44:00
+16,PRD-AI-0016,16,0.0405,Low,91.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:04:00
+17,PRD-AI-0017,17,0.096,Low,90.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:00:00
+18,PRD-AI-0018,18,0.661,High,31.6,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T07:06:00
+19,PRD-AI-0019,19,0.0711,Low,95.03,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:18:00
+20,PRD-AI-0020,20,0.0387,Low,88.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:45:00
+21,PRD-AI-0021,21,0.1142,Low,89.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:29:00
+22,PRD-AI-0022,22,0.1223,Low,86.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:04:00
+23,PRD-AI-0023,23,0.21,Low,84.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:07:00
+24,PRD-AI-0024,24,0.1932,Low,87.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:47:00
+25,PRD-AI-0025,25,0.8362,Critical,18.71,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T13:43:00
+26,PRD-AI-0026,26,0.1473,Low,86.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:06:00
+27,PRD-AI-0027,27,0.0348,Low,91.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:46:00
+28,PRD-AI-0028,28,0.1988,Low,84.19,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:24:00
+29,PRD-AI-0029,29,0.1231,Low,91.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:28:00
+30,PRD-AI-0030,30,0.1263,Low,94.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:12:00
+31,PRD-AI-0031,31,0.1289,Low,85.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:48:00
+32,PRD-AI-0032,32,0.1163,Low,90.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:49:00
+33,PRD-AI-0033,33,0.0759,Low,87.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:03:00
+34,PRD-AI-0034,34,0.8873,Critical,20.79,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T08:15:00
+35,PRD-AI-0035,35,0.0407,Low,92.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:12:00
+36,PRD-AI-0036,36,0.02,Low,98.72,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:14:00
+37,PRD-AI-0037,37,0.071,Low,89.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:54:00
+38,PRD-AI-0038,38,0.0897,Low,94.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:23:00
+39,PRD-AI-0039,39,0.1444,Low,82.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:24:00
+40,PRD-AI-0040,40,0.0464,Low,93.23,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:08:00
+41,PRD-AI-0041,41,0.1419,Low,86.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:31:00
+42,PRD-AI-0042,42,0.02,Low,97.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:18:00
+43,PRD-AI-0043,43,0.741,High,26.71,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:50:00
+44,PRD-AI-0044,44,0.0936,Low,95.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:56:00
+45,PRD-AI-0045,45,0.0932,Low,86.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:30:00
+46,PRD-AI-0046,46,0.7529,Critical,27.35,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T16:58:00
+47,PRD-AI-0047,47,0.0986,Low,95.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:46:00
+48,PRD-AI-0048,48,0.0288,Low,92.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:30:00
+49,PRD-AI-0049,49,0.0484,Low,93.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:13:00
+50,PRD-AI-0050,50,0.1016,Low,91.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:05:00
+51,PRD-AI-0051,51,0.4281,Medium,52.87,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T05:35:00
+52,PRD-AI-0052,52,0.0788,Low,92.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:31:00
+53,PRD-AI-0053,53,0.8179,Critical,22.23,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T03:03:00
+54,PRD-AI-0054,54,0.5839,High,34.58,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T09:32:00
+55,PRD-AI-0055,55,0.1661,Low,88.56,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:59:00
+56,PRD-AI-0056,56,0.5404,High,40.09,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:31:00
+57,PRD-AI-0057,57,0.1618,Low,83.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:52:00
+58,PRD-AI-0058,58,0.0953,Low,89.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:33:00
+59,PRD-AI-0059,59,0.0207,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:36:00
+60,PRD-AI-0060,60,0.5209,High,49.03,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:23:00
+61,PRD-AI-0061,61,0.1044,Low,94.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:16:00
+62,PRD-AI-0062,62,0.0685,Low,92.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:56:00
+63,PRD-AI-0063,63,0.164,Low,86.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:28:00
+64,PRD-AI-0064,64,0.0902,Low,87.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:48:00
+65,PRD-AI-0065,65,0.0371,Low,95.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:14:00
+66,PRD-AI-0066,66,0.1067,Low,86.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:01:00
+67,PRD-AI-0067,67,0.02,Low,99.5,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:16:00
+68,PRD-AI-0068,68,0.02,Low,89.72,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:27:00
+69,PRD-AI-0069,69,0.1204,Low,86.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:31:00
+70,PRD-AI-0070,70,0.0585,Low,89.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:51:00
+71,PRD-AI-0071,71,0.1605,Low,89.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:43:00
+72,PRD-AI-0072,72,0.0404,Low,99.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:43:00
+73,PRD-AI-0073,73,0.0886,Low,92.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:57:00
+74,PRD-AI-0074,74,0.1018,Low,91.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:11:00
+75,PRD-AI-0075,75,0.033,Low,90.91,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:50:00
+76,PRD-AI-0076,76,0.7662,Critical,30.17,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T18:47:00
+77,PRD-AI-0077,77,0.4885,Medium,44.06,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T11:32:00
+78,PRD-AI-0078,78,0.1293,Low,90.51,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:35:00
+79,PRD-AI-0079,79,0.0852,Low,90.63,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:07:00
+80,PRD-AI-0080,80,0.1194,Low,86.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:20:00
+81,PRD-AI-0081,81,0.0853,Low,89.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:04:00
+82,PRD-AI-0082,82,0.0834,Low,91.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:47:00
+83,PRD-AI-0083,83,0.0845,Low,89.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:21:00
+84,PRD-AI-0084,84,0.4944,Medium,51.86,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T19:15:00
+85,PRD-AI-0085,85,0.1327,Low,86.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:30:00
+86,PRD-AI-0086,86,0.1506,Low,86.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:44:00
+87,PRD-AI-0087,87,0.02,Low,96.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:38:00
+88,PRD-AI-0088,88,0.1672,Low,85.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:05:00
+89,PRD-AI-0089,89,0.205,Low,81.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:26:00
+90,PRD-AI-0090,90,0.1142,Low,86.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:32:00
+91,PRD-AI-0091,91,0.1535,Low,84.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:45:00
+92,PRD-AI-0092,92,0.0395,Low,93.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:51:00
+93,PRD-AI-0093,93,0.1499,Low,88.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:44:00
+94,PRD-AI-0094,94,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:09:00
+95,PRD-AI-0095,95,0.0499,Low,95.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:11:00
+96,PRD-AI-0096,96,0.0373,Low,92.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:38:00
+97,PRD-AI-0097,97,0.02,Low,95.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:49:00
+98,PRD-AI-0098,98,0.02,Low,97.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:47:00
+99,PRD-AI-0099,99,0.1598,Low,85.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:04:00
+100,PRD-AI-0100,100,0.0371,Low,94.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:15:00
+101,PRD-AI-0101,101,0.5608,High,46.36,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T06:06:00
+102,PRD-AI-0102,102,0.0819,Low,92.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:55:00
+103,PRD-AI-0103,103,0.02,Low,93.41,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:48:00
+104,PRD-AI-0104,104,0.0667,Low,92.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:33:00
+105,PRD-AI-0105,105,0.074,Low,92.71,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:37:00
+106,PRD-AI-0106,106,0.1154,Low,89.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:17:00
+107,PRD-AI-0107,107,0.1008,Low,88.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:43:00
+108,PRD-AI-0108,108,0.1271,Low,83.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:58:00
+109,PRD-AI-0109,109,0.8111,Critical,22.79,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T04:36:00
+110,PRD-AI-0110,110,0.0833,Low,92.3,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:24:00
+111,PRD-AI-0111,111,0.6705,High,40.2,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T16:16:00
+112,PRD-AI-0112,112,0.1462,Low,87.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:28:00
+113,PRD-AI-0113,113,0.0716,Low,93.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:37:00
+114,PRD-AI-0114,114,0.0463,Low,91.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:36:00
+115,PRD-AI-0115,115,0.624,High,36.58,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T12:36:00
+116,PRD-AI-0116,116,0.163,Low,85.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:44:00
+117,PRD-AI-0117,117,0.0335,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:07:00
+118,PRD-AI-0118,118,0.0927,Low,90.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:53:00
+119,PRD-AI-0119,119,0.2078,Low,79.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:02:00
+120,PRD-AI-0120,120,0.2148,Low,87.54,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:35:00
+121,PRD-AI-0121,121,0.02,Low,97.4,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:33:00
+122,PRD-AI-0122,122,0.1367,Low,84.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:00:00
+123,PRD-AI-0123,123,0.0603,Low,92.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:12:00
+124,PRD-AI-0124,124,0.0835,Low,86.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:22:00
+125,PRD-AI-0125,125,0.0256,Low,87.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:53:00
+126,PRD-AI-0126,126,0.1946,Low,82.72,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:14:00
+127,PRD-AI-0127,127,0.1233,Low,84.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:47:00
+128,PRD-AI-0128,128,0.1018,Low,93.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:01:00
+129,PRD-AI-0129,129,0.0328,Low,93.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:30:00
+130,PRD-AI-0130,130,0.076,Low,96.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:47:00
+131,PRD-AI-0131,131,0.02,Low,92.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:31:00
+132,PRD-AI-0132,132,0.7881,Critical,22.65,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T20:17:00
+133,PRD-AI-0133,133,0.1973,Low,87.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:41:00
+134,PRD-AI-0134,134,0.1221,Low,86.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:05:00
+135,PRD-AI-0135,135,0.0239,Low,96.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:51:00
+136,PRD-AI-0136,136,0.0455,Low,94.03,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:46:00
+137,PRD-AI-0137,137,0.1214,Low,90.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:34:00
+138,PRD-AI-0138,138,0.1296,Low,91.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:36:00
+139,PRD-AI-0139,139,0.1207,Low,92.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:10:00
+140,PRD-AI-0140,140,0.0392,Low,94.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:56:00
+141,PRD-AI-0141,141,0.02,Low,97.21,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:53:00
+142,PRD-AI-0142,142,0.6832,High,32.08,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T18:06:00
+143,PRD-AI-0143,143,0.0773,Low,92.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:50:00
+144,PRD-AI-0144,144,0.5787,High,34.79,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T19:24:00
+145,PRD-AI-0145,145,0.0802,Low,92.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:04:00
+146,PRD-AI-0146,146,0.0414,Low,97.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:40:00
+147,PRD-AI-0147,147,0.02,Low,98.73,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:31:00
+148,PRD-AI-0148,148,0.0664,Low,92.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:43:00
+149,PRD-AI-0149,149,0.1151,Low,91.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:42:00
+150,PRD-AI-0150,150,0.1693,Low,87.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:06:00
+151,PRD-AI-0151,151,0.1525,Low,90.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:43:00
+152,PRD-AI-0152,152,0.1578,Low,85.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:39:00
+153,PRD-AI-0153,153,0.1736,Low,85.78,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:37:00
+154,PRD-AI-0154,154,0.7292,High,25.13,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T12:56:00
+155,PRD-AI-0155,155,0.0761,Low,93.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:45:00
+156,PRD-AI-0156,156,0.1233,Low,82.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:50:00
+157,PRD-AI-0157,157,0.0675,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:02:00
+158,PRD-AI-0158,158,0.0226,Low,97.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:19:00
+159,PRD-AI-0159,159,0.1698,Low,87.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:17:00
+160,PRD-AI-0160,160,0.0922,Low,92.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:30:00
+161,PRD-AI-0161,161,0.1362,Low,91.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:03:00
+162,PRD-AI-0162,162,0.0862,Low,89.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:45:00
+163,PRD-AI-0163,163,0.02,Low,99.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:57:00
+164,PRD-AI-0164,164,0.6736,High,34.9,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:01:00
+165,PRD-AI-0165,165,0.1063,Low,90.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:39:00
+166,PRD-AI-0166,166,0.1315,Low,95.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:51:00
+167,PRD-AI-0167,167,0.0468,Low,94.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:39:00
+168,PRD-AI-0168,168,0.0484,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:34:00
+169,PRD-AI-0169,169,0.1255,Low,92.51,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:52:00
+170,PRD-AI-0170,170,0.1082,Low,92.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:44:00
+171,PRD-AI-0171,171,0.1773,Low,84.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:59:00
+172,PRD-AI-0172,172,0.1191,Low,83.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:34:00
+173,PRD-AI-0173,173,0.0928,Low,90.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:31:00
+174,PRD-AI-0174,174,0.0998,Low,91.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:35:00
+175,PRD-AI-0175,175,0.1132,Low,88.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:17:00
+176,PRD-AI-0176,176,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:43:00
+177,PRD-AI-0177,177,0.7062,High,32.33,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:45:00
+178,PRD-AI-0178,178,0.1781,Low,81.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:40:00
+179,PRD-AI-0179,179,0.0475,Low,93.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:07:00
+180,PRD-AI-0180,180,0.0209,Low,94.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:13:00
+181,PRD-AI-0181,181,0.0702,Low,97.06,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:28:00
+182,PRD-AI-0182,182,0.09,Low,93.54,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:35:00
+183,PRD-AI-0183,183,0.1118,Low,91.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:29:00
+184,PRD-AI-0184,184,0.7,High,33.21,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:48:00
+185,PRD-AI-0185,185,0.6075,High,39.31,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T18:20:00
+186,PRD-AI-0186,186,0.1646,Low,86.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:41:00
+187,PRD-AI-0187,187,0.1248,Low,91.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:43:00
+188,PRD-AI-0188,188,0.1052,Low,90.53,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:37:00
+189,PRD-AI-0189,189,0.02,Low,90.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:59:00
+190,PRD-AI-0190,190,0.02,Low,96.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:20:00
+191,PRD-AI-0191,191,0.0438,Low,93.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:59:00
+192,PRD-AI-0192,192,0.1146,Low,88.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:02:00
+193,PRD-AI-0193,193,0.0371,Low,95.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:57:00
+194,PRD-AI-0194,194,0.2307,Low,80.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:28:00
+195,PRD-AI-0195,195,0.0631,Low,91.63,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:49:00
+196,PRD-AI-0196,196,0.1356,Low,77.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:04:00
+197,PRD-AI-0197,197,0.0391,Low,91.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:48:00
+198,PRD-AI-0198,198,0.638,High,32.08,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:59:00
+199,PRD-AI-0199,199,0.054,Low,89.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:54:00
+200,PRD-AI-0200,200,0.0725,Low,92.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:52:00
+201,PRD-AI-0201,201,0.1613,Low,83.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:16:00
+202,PRD-AI-0202,202,0.6185,High,38.76,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T00:55:00
+203,PRD-AI-0203,203,0.0392,Low,90.4,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:21:00
+204,PRD-AI-0204,204,0.0725,Low,96.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:51:00
+205,PRD-AI-0205,205,0.0566,Low,92.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:57:00
+206,PRD-AI-0206,206,0.5589,High,36.2,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T02:07:00
+207,PRD-AI-0207,207,0.4932,Medium,42.45,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T12:58:00
+208,PRD-AI-0208,208,0.8186,Critical,22.33,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T20:22:00
+209,PRD-AI-0209,209,0.1044,Low,88.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:06:00
+210,PRD-AI-0210,210,0.02,Low,95.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:15:00
+211,PRD-AI-0211,211,0.41,Medium,56.28,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T09:01:00
+212,PRD-AI-0212,212,0.1087,Low,90.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:51:00
+213,PRD-AI-0213,213,0.5402,High,43.64,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T18:54:00
+214,PRD-AI-0214,214,0.6729,High,35.19,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:53:00
+215,PRD-AI-0215,215,0.066,Low,93.93,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:15:00
+216,PRD-AI-0216,216,0.1141,Low,90.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:12:00
+217,PRD-AI-0217,217,0.0839,Low,91.06,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:29:00
+218,PRD-AI-0218,218,0.0595,Low,93.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:34:00
+219,PRD-AI-0219,219,0.0952,Low,87.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:46:00
+220,PRD-AI-0220,220,0.1128,Low,86.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:53:00
+221,PRD-AI-0221,221,0.0825,Low,91.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:54:00
+222,PRD-AI-0222,222,0.1324,Low,90.54,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:29:00
+223,PRD-AI-0223,223,0.124,Low,87.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:31:00
+224,PRD-AI-0224,224,0.1239,Low,94.08,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:41:00
+225,PRD-AI-0225,225,0.0632,Low,93.85,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:28:00
+226,PRD-AI-0226,226,0.1768,Low,88.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:14:00
+227,PRD-AI-0227,227,0.211,Low,84.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:22:00
+228,PRD-AI-0228,228,0.02,Low,96.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:02:00
+229,PRD-AI-0229,229,0.0523,Low,92.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:13:00
+230,PRD-AI-0230,230,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:14:00
+231,PRD-AI-0231,231,0.8538,Critical,18.0,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T23:55:00
+232,PRD-AI-0232,232,0.0751,Low,92.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:20:00
+233,PRD-AI-0233,233,0.1033,Low,93.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:15:00
+234,PRD-AI-0234,234,0.752,Critical,32.07,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T10:18:00
+235,PRD-AI-0235,235,0.02,Low,96.54,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:13:00
+236,PRD-AI-0236,236,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:20:00
+237,PRD-AI-0237,237,0.1024,Low,87.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:46:00
+238,PRD-AI-0238,238,0.02,Low,98.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:40:00
+239,PRD-AI-0239,239,0.0356,Low,96.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:33:00
+240,PRD-AI-0240,240,0.1484,Low,85.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:30:00
+241,PRD-AI-0241,241,0.0337,Low,92.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:29:00
+242,PRD-AI-0242,242,0.1595,Low,86.93,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:38:00
+243,PRD-AI-0243,243,0.1428,Low,85.7,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:59:00
+244,PRD-AI-0244,244,0.2033,Low,80.91,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:34:00
+245,PRD-AI-0245,245,0.0397,Low,92.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:02:00
+246,PRD-AI-0246,246,0.6991,High,29.48,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T08:40:00
+247,PRD-AI-0247,247,0.1072,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:43:00
+248,PRD-AI-0248,248,0.02,Low,87.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:11:00
+249,PRD-AI-0249,249,0.02,Low,95.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:42:00
+250,PRD-AI-0250,250,0.0741,Low,89.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:26:00
+251,PRD-AI-0251,251,0.02,Low,94.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:45:00
+252,PRD-AI-0252,252,0.02,Low,94.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:15:00
+253,PRD-AI-0253,253,0.1032,Low,93.53,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:32:00
+254,PRD-AI-0254,254,0.0851,Low,95.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:49:00
+255,PRD-AI-0255,255,0.6377,High,36.39,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:24:00
+256,PRD-AI-0256,256,0.1322,Low,85.57,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:51:00
+257,PRD-AI-0257,257,0.1541,Low,90.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:39:00
+258,PRD-AI-0258,258,0.02,Low,97.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:58:00
+259,PRD-AI-0259,259,0.2076,Low,81.72,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:48:00
+260,PRD-AI-0260,260,0.1307,Low,86.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:52:00
+261,PRD-AI-0261,261,0.0701,Low,93.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:12:00
+262,PRD-AI-0262,262,0.02,Low,94.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:44:00
+263,PRD-AI-0263,263,0.1253,Low,86.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:27:00
+264,PRD-AI-0264,264,0.7472,High,26.27,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:34:00
+265,PRD-AI-0265,265,0.4883,Medium,46.66,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T23:00:00
+266,PRD-AI-0266,266,0.8021,Critical,26.59,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T15:39:00
+267,PRD-AI-0267,267,0.1027,Low,88.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:19:00
+268,PRD-AI-0268,268,0.0794,Low,95.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:32:00
+269,PRD-AI-0269,269,0.5508,High,41.75,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T19:16:00
+270,PRD-AI-0270,270,0.0433,Low,93.82,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:19:00
+271,PRD-AI-0271,271,0.6316,High,36.69,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:25:00
+272,PRD-AI-0272,272,0.0772,Low,87.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:05:00
+273,PRD-AI-0273,273,0.7225,High,28.46,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T03:41:00
+274,PRD-AI-0274,274,0.19,Low,84.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:43:00
+275,PRD-AI-0275,275,0.0818,Low,90.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:10:00
+276,PRD-AI-0276,276,0.7087,High,30.28,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:02:00
+277,PRD-AI-0277,277,0.6539,High,38.11,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:45:00
+278,PRD-AI-0278,278,0.1552,Low,87.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:58:00
+279,PRD-AI-0279,279,0.1203,Low,84.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:45:00
+280,PRD-AI-0280,280,0.02,Low,98.25,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:28:00
+281,PRD-AI-0281,281,0.0713,Low,91.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:28:00
+282,PRD-AI-0282,282,0.7597,Critical,18.0,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T06:24:00
+283,PRD-AI-0283,283,0.0674,Low,90.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:06:00
+284,PRD-AI-0284,284,0.7536,Critical,25.02,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T23:45:00
+285,PRD-AI-0285,285,0.02,Low,91.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:50:00
+286,PRD-AI-0286,286,0.1518,Low,89.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:02:00
+287,PRD-AI-0287,287,0.0872,Low,90.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:31:00
+288,PRD-AI-0288,288,0.0519,Low,89.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:56:00
+289,PRD-AI-0289,289,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:27:00
+290,PRD-AI-0290,290,0.1101,Low,86.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:01:00
+291,PRD-AI-0291,291,0.0514,Low,89.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:47:00
+292,PRD-AI-0292,292,0.1576,Low,92.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:44:00
+293,PRD-AI-0293,293,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:51:00
+294,PRD-AI-0294,294,0.7169,High,27.52,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T00:03:00
+295,PRD-AI-0295,295,0.7104,High,27.71,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T06:50:00
+296,PRD-AI-0296,296,0.5775,High,47.63,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:43:00
+297,PRD-AI-0297,297,0.0757,Low,93.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:31:00
+298,PRD-AI-0298,298,0.0548,Low,92.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:04:00
+299,PRD-AI-0299,299,0.1169,Low,92.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:43:00
+300,PRD-AI-0300,300,0.6485,High,36.39,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:04:00
+301,PRD-AI-0301,301,0.056,Low,96.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:37:00
+302,PRD-AI-0302,302,0.1731,Low,83.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:02:00
+303,PRD-AI-0303,303,0.0414,Low,97.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:40:00
+304,PRD-AI-0304,304,0.1134,Low,92.03,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:09:00
+305,PRD-AI-0305,305,0.1208,Low,89.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:39:00
+306,PRD-AI-0306,306,0.05,Low,95.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:37:00
+307,PRD-AI-0307,307,0.1848,Low,84.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:14:00
+308,PRD-AI-0308,308,0.1413,Low,88.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:24:00
+309,PRD-AI-0309,309,0.8017,Critical,23.07,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T19:10:00
+310,PRD-AI-0310,310,0.7709,Critical,30.52,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T11:29:00
+311,PRD-AI-0311,311,0.02,Low,96.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:23:00
+312,PRD-AI-0312,312,0.0303,Low,97.58,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:35:00
+313,PRD-AI-0313,313,0.5821,High,44.43,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:52:00
+314,PRD-AI-0314,314,0.081,Low,91.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:07:00
+315,PRD-AI-0315,315,0.8128,Critical,18.0,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T02:13:00
+316,PRD-AI-0316,316,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:41:00
+317,PRD-AI-0317,317,0.0285,Low,89.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:05:00
+318,PRD-AI-0318,318,0.0509,Low,91.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:08:00
+319,PRD-AI-0319,319,0.1094,Low,92.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:10:00
+320,PRD-AI-0320,320,0.0799,Low,89.53,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:18:00
+321,PRD-AI-0321,321,0.051,Low,95.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:29:00
+322,PRD-AI-0322,322,0.2301,Low,85.19,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:01:00
+323,PRD-AI-0323,323,0.2519,Medium,77.11,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T16:06:00
+324,PRD-AI-0324,324,0.638,High,41.71,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T10:46:00
+325,PRD-AI-0325,325,0.0916,Low,94.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:57:00
+326,PRD-AI-0326,326,0.0215,Low,97.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:52:00
+327,PRD-AI-0327,327,0.144,Low,90.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:12:00
+328,PRD-AI-0328,328,0.02,Low,98.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:53:00
+329,PRD-AI-0329,329,0.7307,High,34.8,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T08:09:00
+330,PRD-AI-0330,330,0.0941,Low,83.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:14:00
+331,PRD-AI-0331,331,0.0994,Low,94.03,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:56:00
+332,PRD-AI-0332,332,0.0722,Low,94.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:38:00
+333,PRD-AI-0333,333,0.171,Low,90.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:30:00
+334,PRD-AI-0334,334,0.0839,Low,91.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:56:00
+335,PRD-AI-0335,335,0.1644,Low,89.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:33:00
+336,PRD-AI-0336,336,0.15,Low,84.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:00:00
+337,PRD-AI-0337,337,0.2222,Low,87.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:26:00
+338,PRD-AI-0338,338,0.0315,Low,89.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:40:00
+339,PRD-AI-0339,339,0.7449,High,27.1,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T07:50:00
+340,PRD-AI-0340,340,0.1958,Low,84.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:26:00
+341,PRD-AI-0341,341,0.6846,High,36.83,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:11:00
+342,PRD-AI-0342,342,0.1002,Low,94.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:50:00
+343,PRD-AI-0343,343,0.0736,Low,93.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:02:00
+344,PRD-AI-0344,344,0.1269,Low,88.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:36:00
+345,PRD-AI-0345,345,0.1113,Low,89.63,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:59:00
+346,PRD-AI-0346,346,0.1295,Low,88.58,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:28:00
+347,PRD-AI-0347,347,0.02,Low,94.91,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:50:00
+348,PRD-AI-0348,348,0.1616,Low,83.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:22:00
+349,PRD-AI-0349,349,0.02,Low,92.78,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:02:00
+350,PRD-AI-0350,350,0.02,Low,97.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:28:00
+351,PRD-AI-0351,351,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:25:00
+352,PRD-AI-0352,352,0.0844,Low,88.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:59:00
+353,PRD-AI-0353,353,0.0836,Low,81.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:54:00
+354,PRD-AI-0354,354,0.1435,Low,85.58,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:12:00
+355,PRD-AI-0355,355,0.7725,Critical,20.4,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T02:53:00
+356,PRD-AI-0356,356,0.1911,Low,88.72,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:32:00
+357,PRD-AI-0357,357,0.0487,Low,98.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:59:00
+358,PRD-AI-0358,358,0.7257,High,28.36,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T08:49:00
+359,PRD-AI-0359,359,0.069,Low,92.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:01:00
+360,PRD-AI-0360,360,0.147,Low,89.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:21:00
+361,PRD-AI-0361,361,0.1304,Low,90.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:20:00
+362,PRD-AI-0362,362,0.1649,Low,84.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:36:00
+363,PRD-AI-0363,363,0.7205,High,29.3,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T10:50:00
+364,PRD-AI-0364,364,0.1235,Low,96.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:24:00
+365,PRD-AI-0365,365,0.1977,Low,88.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:14:00
+366,PRD-AI-0366,366,0.5392,High,45.19,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T09:52:00
+367,PRD-AI-0367,367,0.7034,High,28.3,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T20:00:00
+368,PRD-AI-0368,368,0.0221,Low,94.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:32:00
+369,PRD-AI-0369,369,0.1376,Low,88.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:30:00
+370,PRD-AI-0370,370,0.103,Low,95.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:49:00
+371,PRD-AI-0371,371,0.2097,Low,82.19,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:53:00
+372,PRD-AI-0372,372,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:58:00
+373,PRD-AI-0373,373,0.02,Low,91.51,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:24:00
+374,PRD-AI-0374,374,0.0828,Low,98.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:12:00
+375,PRD-AI-0375,375,0.0493,Low,97.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:08:00
+376,PRD-AI-0376,376,0.1264,Low,92.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:55:00
+377,PRD-AI-0377,377,0.7065,High,32.36,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:27:00
+378,PRD-AI-0378,378,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:56:00
+379,PRD-AI-0379,379,0.0232,Low,99.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:18:00
+380,PRD-AI-0380,380,0.0769,Low,94.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:25:00
+381,PRD-AI-0381,381,0.6449,High,39.3,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T20:23:00
+382,PRD-AI-0382,382,0.6576,High,34.66,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T02:48:00
+383,PRD-AI-0383,383,0.11,Low,94.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:13:00
+384,PRD-AI-0384,384,0.0718,Low,89.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:02:00
+385,PRD-AI-0385,385,0.1508,Low,83.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:30:00
+386,PRD-AI-0386,386,0.1592,Low,77.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:50:00
+387,PRD-AI-0387,387,0.1644,Low,86.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:40:00
+388,PRD-AI-0388,388,0.0849,Low,94.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:51:00
+389,PRD-AI-0389,389,0.02,Low,99.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:19:00
+390,PRD-AI-0390,390,0.1446,Low,90.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:37:00
+391,PRD-AI-0391,391,0.1213,Low,89.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:50:00
+392,PRD-AI-0392,392,0.089,Low,94.56,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:48:00
+393,PRD-AI-0393,393,0.1681,Low,88.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:54:00
+394,PRD-AI-0394,394,0.1173,Low,90.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:55:00
+395,PRD-AI-0395,395,0.1504,Low,91.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:23:00
+396,PRD-AI-0396,396,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:49:00
+397,PRD-AI-0397,397,0.1733,Low,87.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:38:00
+398,PRD-AI-0398,398,0.0706,Low,93.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:26:00
+399,PRD-AI-0399,399,0.0483,Low,95.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:56:00
+400,PRD-AI-0400,400,0.2325,Low,83.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:31:00
+401,PRD-AI-0401,401,0.5713,High,42.97,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T08:47:00
+402,PRD-AI-0402,402,0.1444,Low,86.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:35:00
+403,PRD-AI-0403,403,0.1579,Low,89.82,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:59:00
+404,PRD-AI-0404,404,0.0407,Low,93.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:09:00
+405,PRD-AI-0405,405,0.2243,Low,85.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:45:00
+406,PRD-AI-0406,406,0.6354,High,33.84,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:56:00
+407,PRD-AI-0407,407,0.0722,Low,87.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:30:00
+408,PRD-AI-0408,408,0.7717,Critical,28.84,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T07:16:00
+409,PRD-AI-0409,409,0.0938,Low,92.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:53:00
+410,PRD-AI-0410,410,0.1438,Low,85.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:04:00
+411,PRD-AI-0411,411,0.6594,High,32.85,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T04:58:00
+412,PRD-AI-0412,412,0.0761,Low,90.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:00:00
+413,PRD-AI-0413,413,0.177,Low,84.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:31:00
+414,PRD-AI-0414,414,0.1137,Low,89.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:53:00
+415,PRD-AI-0415,415,0.1019,Low,82.7,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:18:00
+416,PRD-AI-0416,416,0.0851,Low,89.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:46:00
+417,PRD-AI-0417,417,0.138,Low,89.68,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:14:00
+418,PRD-AI-0418,418,0.1884,Low,82.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:40:00
+419,PRD-AI-0419,419,0.02,Low,93.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:42:00
+420,PRD-AI-0420,420,0.5368,High,43.37,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T15:25:00
+421,PRD-AI-0421,421,0.1454,Low,85.56,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:04:00
+422,PRD-AI-0422,422,0.0265,Low,99.08,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:47:00
+423,PRD-AI-0423,423,0.0742,Low,88.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:37:00
+424,PRD-AI-0424,424,0.0891,Low,90.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:41:00
+425,PRD-AI-0425,425,0.0867,Low,89.93,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:03:00
+426,PRD-AI-0426,426,0.0867,Low,94.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:59:00
+427,PRD-AI-0427,427,0.02,Low,98.4,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:06:00
+428,PRD-AI-0428,428,0.1478,Low,89.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:27:00
+429,PRD-AI-0429,429,0.5625,High,45.63,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T14:52:00
+430,PRD-AI-0430,430,0.1651,Low,89.23,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:16:00
+431,PRD-AI-0431,431,0.0341,Low,91.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:24:00
+432,PRD-AI-0432,432,0.02,Low,96.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:05:00
+433,PRD-AI-0433,433,0.1148,Low,83.73,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:55:00
+434,PRD-AI-0434,434,0.5697,High,41.83,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:03:00
+435,PRD-AI-0435,435,0.0844,Low,90.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:53:00
+436,PRD-AI-0436,436,0.072,Low,92.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:31:00
+437,PRD-AI-0437,437,0.5377,High,56.02,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T17:17:00
+438,PRD-AI-0438,438,0.0769,Low,96.86,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:58:00
+439,PRD-AI-0439,439,0.1462,Low,85.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:56:00
+440,PRD-AI-0440,440,0.731,High,18.83,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T04:03:00
+441,PRD-AI-0441,441,0.6855,High,34.5,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T14:34:00
+442,PRD-AI-0442,442,0.6241,High,40.9,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:32:00
+443,PRD-AI-0443,443,0.1602,Low,90.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:00:00
+444,PRD-AI-0444,444,0.2088,Low,83.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:27:00
+445,PRD-AI-0445,445,0.1348,Low,86.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:56:00
+446,PRD-AI-0446,446,0.053,Low,89.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:38:00
+447,PRD-AI-0447,447,0.1662,Low,84.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:34:00
+448,PRD-AI-0448,448,0.0998,Low,83.7,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:35:00
+449,PRD-AI-0449,449,0.0893,Low,91.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:41:00
+450,PRD-AI-0450,450,0.172,Low,86.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:33:00
+451,PRD-AI-0451,451,0.0212,Low,96.23,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:03:00
+452,PRD-AI-0452,452,0.0922,Low,95.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:08:00
+453,PRD-AI-0453,453,0.1286,Low,90.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:40:00
+454,PRD-AI-0454,454,0.0565,Low,94.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:17:00
+455,PRD-AI-0455,455,0.0883,Low,90.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:53:00
+456,PRD-AI-0456,456,0.4692,Medium,50.02,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T05:29:00
+457,PRD-AI-0457,457,0.7339,High,31.06,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T12:22:00
+458,PRD-AI-0458,458,0.0432,Low,93.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:43:00
+459,PRD-AI-0459,459,0.0684,Low,93.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:40:00
+460,PRD-AI-0460,460,0.1146,Low,91.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:21:00
+461,PRD-AI-0461,461,0.1941,Low,86.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:50:00
+462,PRD-AI-0462,462,0.0701,Low,90.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:53:00
+463,PRD-AI-0463,463,0.0598,Low,93.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:58:00
+464,PRD-AI-0464,464,0.0362,Low,98.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:34:00
+465,PRD-AI-0465,465,0.5311,High,42.62,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T20:13:00
+466,PRD-AI-0466,466,0.1485,Low,91.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:43:00
+467,PRD-AI-0467,467,0.0835,Low,92.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:58:00
+468,PRD-AI-0468,468,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:11:00
+469,PRD-AI-0469,469,0.02,Low,98.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:36:00
+470,PRD-AI-0470,470,0.1742,Low,89.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:34:00
+471,PRD-AI-0471,471,0.02,Low,97.14,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:42:00
+472,PRD-AI-0472,472,0.022,Low,95.19,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:26:00
+473,PRD-AI-0473,473,0.1923,Low,84.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:24:00
+474,PRD-AI-0474,474,0.1172,Low,90.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:00:00
+475,PRD-AI-0475,475,0.02,Low,96.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:36:00
+476,PRD-AI-0476,476,0.1312,Low,94.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:55:00
+477,PRD-AI-0477,477,0.1161,Low,87.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:01:00
+478,PRD-AI-0478,478,0.1381,Low,87.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:49:00
+479,PRD-AI-0479,479,0.0387,Low,89.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:57:00
+480,PRD-AI-0480,480,0.0637,Low,97.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:07:00
+481,PRD-AI-0481,481,0.02,Low,90.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:16:00
+482,PRD-AI-0482,482,0.1196,Low,84.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:02:00
+483,PRD-AI-0483,483,0.6146,High,41.53,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:49:00
+484,PRD-AI-0484,484,0.6051,High,41.1,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:10:00
+485,PRD-AI-0485,485,0.1091,Low,88.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:01:00
+486,PRD-AI-0486,486,0.1604,Low,85.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:55:00
+487,PRD-AI-0487,487,0.0364,Low,97.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:46:00
+488,PRD-AI-0488,488,0.4766,Medium,53.65,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T02:52:00
+489,PRD-AI-0489,489,0.102,Low,90.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:27:00
+490,PRD-AI-0490,490,0.7587,Critical,22.41,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T17:06:00
+491,PRD-AI-0491,491,0.8262,Critical,24.9,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T09:06:00
+492,PRD-AI-0492,492,0.556,High,49.87,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:19:00
+493,PRD-AI-0493,493,0.111,Low,86.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:09:00
+494,PRD-AI-0494,494,0.6678,High,40.36,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:45:00
+495,PRD-AI-0495,495,0.0554,Low,93.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:57:00
+496,PRD-AI-0496,496,0.0392,Low,94.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:00:00
+497,PRD-AI-0497,497,0.0316,Low,96.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:54:00
+498,PRD-AI-0498,498,0.6464,High,35.2,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T08:09:00
+499,PRD-AI-0499,499,0.1161,Low,86.71,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:38:00
+500,PRD-AI-0500,500,0.1098,Low,88.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:16:00
+501,PRD-AI-0501,501,0.7903,Critical,18.49,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T03:12:00
+502,PRD-AI-0502,502,0.1247,Low,90.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:34:00
+503,PRD-AI-0503,503,0.105,Low,95.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:55:00
+504,PRD-AI-0504,504,0.7101,High,30.38,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T15:46:00
+505,PRD-AI-0505,505,0.5226,High,46.59,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:21:00
+506,PRD-AI-0506,506,0.1454,Low,81.71,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:53:00
+507,PRD-AI-0507,507,0.0954,Low,91.29,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:15:00
+508,PRD-AI-0508,508,0.0469,Low,88.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:30:00
+509,PRD-AI-0509,509,0.0602,Low,94.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:59:00
+510,PRD-AI-0510,510,0.1737,Low,81.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:21:00
+511,PRD-AI-0511,511,0.8303,Critical,20.56,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T10:16:00
+512,PRD-AI-0512,512,0.1733,Low,87.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:36:00
+513,PRD-AI-0513,513,0.176,Low,91.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:29:00
+514,PRD-AI-0514,514,0.1484,Low,88.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:02:00
+515,PRD-AI-0515,515,0.1377,Low,84.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:03:00
+516,PRD-AI-0516,516,0.1429,Low,92.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:38:00
+517,PRD-AI-0517,517,0.02,Low,97.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:42:00
+518,PRD-AI-0518,518,0.0245,Low,96.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:15:00
+519,PRD-AI-0519,519,0.0367,Low,97.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:16:00
+520,PRD-AI-0520,520,0.0202,Low,92.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:04:00
+521,PRD-AI-0521,521,0.1188,Low,87.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:30:00
+522,PRD-AI-0522,522,0.6234,High,34.85,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T03:30:00
+523,PRD-AI-0523,523,0.1455,Low,91.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:51:00
+524,PRD-AI-0524,524,0.0304,Low,92.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:01:00
+525,PRD-AI-0525,525,0.1925,Low,81.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:37:00
+526,PRD-AI-0526,526,0.7744,Critical,23.31,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T14:17:00
+527,PRD-AI-0527,527,0.1361,Low,86.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:05:00
+528,PRD-AI-0528,528,0.1005,Low,90.33,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:34:00
+529,PRD-AI-0529,529,0.0474,Low,93.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:12:00
+530,PRD-AI-0530,530,0.7724,Critical,27.85,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T04:40:00
+531,PRD-AI-0531,531,0.58,High,40.3,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:22:00
+532,PRD-AI-0532,532,0.6844,High,35.77,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:21:00
+533,PRD-AI-0533,533,0.1655,Low,91.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:20:00
+534,PRD-AI-0534,534,0.0638,Low,93.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:54:00
+535,PRD-AI-0535,535,0.0265,Low,97.33,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:12:00
+536,PRD-AI-0536,536,0.0809,Low,90.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:22:00
+537,PRD-AI-0537,537,0.0202,Low,96.58,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:57:00
+538,PRD-AI-0538,538,0.0806,Low,91.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:15:00
+539,PRD-AI-0539,539,0.1317,Low,92.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:40:00
+540,PRD-AI-0540,540,0.6691,High,31.62,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T17:34:00
+541,PRD-AI-0541,541,0.175,Low,87.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:41:00
+542,PRD-AI-0542,542,0.0684,Low,92.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:52:00
+543,PRD-AI-0543,543,0.1835,Low,81.78,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:11:00
+544,PRD-AI-0544,544,0.0902,Low,92.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:46:00
+545,PRD-AI-0545,545,0.0713,Low,97.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:41:00
+546,PRD-AI-0546,546,0.1611,Low,88.25,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:09:00
+547,PRD-AI-0547,547,0.143,Low,86.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:21:00
+548,PRD-AI-0548,548,0.067,Low,97.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:10:00
+549,PRD-AI-0549,549,0.0836,Low,87.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:46:00
+550,PRD-AI-0550,550,0.6394,High,39.89,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T23:33:00
+551,PRD-AI-0551,551,0.1916,Low,85.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:36:00
+552,PRD-AI-0552,552,0.1197,Low,88.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:03:00
+553,PRD-AI-0553,553,0.1798,Low,88.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:48:00
+554,PRD-AI-0554,554,0.02,Low,97.53,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:18:00
+555,PRD-AI-0555,555,0.095,Low,89.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:41:00
+556,PRD-AI-0556,556,0.0942,Low,86.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:39:00
+557,PRD-AI-0557,557,0.0611,Low,88.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:58:00
+558,PRD-AI-0558,558,0.1843,Low,84.51,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:45:00
+559,PRD-AI-0559,559,0.02,Low,92.56,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:01:00
+560,PRD-AI-0560,560,0.1058,Low,88.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:57:00
+561,PRD-AI-0561,561,0.6603,High,30.89,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T03:48:00
+562,PRD-AI-0562,562,0.1522,Low,85.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:56:00
+563,PRD-AI-0563,563,0.7646,Critical,20.52,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T12:47:00
+564,PRD-AI-0564,564,0.1141,Low,90.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:57:00
+565,PRD-AI-0565,565,0.0864,Low,93.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:30:00
+566,PRD-AI-0566,566,0.0909,Low,91.57,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:07:00
+567,PRD-AI-0567,567,0.02,Low,94.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:11:00
+568,PRD-AI-0568,568,0.6636,High,36.26,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T07:34:00
+569,PRD-AI-0569,569,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:02:00
+570,PRD-AI-0570,570,0.2003,Low,89.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:10:00
+571,PRD-AI-0571,571,0.02,Low,92.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:11:00
+572,PRD-AI-0572,572,0.1689,Low,87.29,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:58:00
+573,PRD-AI-0573,573,0.0943,Low,89.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:34:00
+574,PRD-AI-0574,574,0.0837,Low,90.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:40:00
+575,PRD-AI-0575,575,0.052,Low,94.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:01:00
+576,PRD-AI-0576,576,0.1513,Low,84.08,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:04:00
+577,PRD-AI-0577,577,0.2512,Medium,87.32,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T21:31:00
+578,PRD-AI-0578,578,0.1712,Low,88.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:17:00
+579,PRD-AI-0579,579,0.7755,Critical,24.63,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T20:43:00
+580,PRD-AI-0580,580,0.1196,Low,93.92,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:28:00
+581,PRD-AI-0581,581,0.0253,Low,91.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:56:00
+582,PRD-AI-0582,582,0.02,Low,96.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:02:00
+583,PRD-AI-0583,583,0.0353,Low,94.73,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:48:00
+584,PRD-AI-0584,584,0.1228,Low,83.86,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:07:00
+585,PRD-AI-0585,585,0.02,Low,94.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:00:00
+586,PRD-AI-0586,586,0.0965,Low,90.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:11:00
+587,PRD-AI-0587,587,0.02,Low,98.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:47:00
+588,PRD-AI-0588,588,0.1077,Low,91.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:48:00
+589,PRD-AI-0589,589,0.0723,Low,91.7,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:24:00
+590,PRD-AI-0590,590,0.1967,Low,84.4,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:28:00
+591,PRD-AI-0591,591,0.1781,Low,91.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:03:00
+592,PRD-AI-0592,592,0.0926,Low,91.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:06:00
+593,PRD-AI-0593,593,0.02,Low,98.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:44:00
+594,PRD-AI-0594,594,0.0559,Low,92.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:27:00
+595,PRD-AI-0595,595,0.2164,Low,90.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:42:00
+596,PRD-AI-0596,596,0.1067,Low,88.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:00:00
+597,PRD-AI-0597,597,0.0211,Low,92.08,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:04:00
+598,PRD-AI-0598,598,0.0744,Low,88.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:49:00
+599,PRD-AI-0599,599,0.1054,Low,93.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:07:00
+600,PRD-AI-0600,600,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:55:00
+601,PRD-AI-0601,601,0.02,Low,97.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:24:00
+602,PRD-AI-0602,602,0.6587,High,32.98,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:06:00
+603,PRD-AI-0603,603,0.0979,Low,87.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:26:00
+604,PRD-AI-0604,604,0.0619,Low,97.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:27:00
+605,PRD-AI-0605,605,0.1403,Low,94.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:24:00
+606,PRD-AI-0606,606,0.02,Low,94.78,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:00:00
+607,PRD-AI-0607,607,0.0266,Low,97.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:18:00
+608,PRD-AI-0608,608,0.0931,Low,94.25,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:51:00
+609,PRD-AI-0609,609,0.0525,Low,95.9,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:24:00
+610,PRD-AI-0610,610,0.6777,High,36.62,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T18:19:00
+611,PRD-AI-0611,611,0.1269,Low,91.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:14:00
+612,PRD-AI-0612,612,0.0709,Low,90.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:18:00
+613,PRD-AI-0613,613,0.0777,Low,93.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:53:00
+614,PRD-AI-0614,614,0.0671,Low,93.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:12:00
+615,PRD-AI-0615,615,0.0759,Low,94.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:55:00
+616,PRD-AI-0616,616,0.1554,Low,85.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:14:00
+617,PRD-AI-0617,617,0.1529,Low,85.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:42:00
+618,PRD-AI-0618,618,0.2104,Low,84.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:06:00
+619,PRD-AI-0619,619,0.6237,High,36.69,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T23:02:00
+620,PRD-AI-0620,620,0.0261,Low,91.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:44:00
+621,PRD-AI-0621,621,0.0992,Low,92.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:59:00
+622,PRD-AI-0622,622,0.1489,Low,88.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:37:00
+623,PRD-AI-0623,623,0.0459,Low,90.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:27:00
+624,PRD-AI-0624,624,0.02,Low,92.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:00:00
+625,PRD-AI-0625,625,0.1736,Low,85.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:22:00
+626,PRD-AI-0626,626,0.1214,Low,89.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:28:00
+627,PRD-AI-0627,627,0.075,Low,90.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:24:00
+628,PRD-AI-0628,628,0.02,Low,98.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:43:00
+629,PRD-AI-0629,629,0.1197,Low,88.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:47:00
+630,PRD-AI-0630,630,0.0708,Low,94.14,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:37:00
+631,PRD-AI-0631,631,0.0298,Low,93.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:53:00
+632,PRD-AI-0632,632,0.0696,Low,94.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:23:00
+633,PRD-AI-0633,633,0.1245,Low,85.06,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:15:00
+634,PRD-AI-0634,634,0.4798,Medium,53.04,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T14:10:00
+635,PRD-AI-0635,635,0.0357,Low,95.73,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:47:00
+636,PRD-AI-0636,636,0.1928,Low,84.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:16:00
+637,PRD-AI-0637,637,0.2003,Low,86.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:14:00
+638,PRD-AI-0638,638,0.1245,Low,92.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:31:00
+639,PRD-AI-0639,639,0.1804,Low,82.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:38:00
+640,PRD-AI-0640,640,0.1547,Low,89.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:32:00
+641,PRD-AI-0641,641,0.02,Low,89.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:28:00
+642,PRD-AI-0642,642,0.6904,High,36.09,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T06:12:00
+643,PRD-AI-0643,643,0.057,Low,91.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:29:00
+644,PRD-AI-0644,644,0.1228,Low,94.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:20:00
+645,PRD-AI-0645,645,0.02,Low,92.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:41:00
+646,PRD-AI-0646,646,0.7143,High,32.66,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T00:15:00
+647,PRD-AI-0647,647,0.5039,High,51.2,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T19:26:00
+648,PRD-AI-0648,648,0.044,Low,94.54,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:54:00
+649,PRD-AI-0649,649,0.16,Low,85.85,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:39:00
+650,PRD-AI-0650,650,0.0935,Low,88.33,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:51:00
+651,PRD-AI-0651,651,0.5353,High,46.61,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T02:25:00
+652,PRD-AI-0652,652,0.1948,Low,82.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:36:00
+653,PRD-AI-0653,653,0.4988,Medium,40.2,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T12:51:00
+654,PRD-AI-0654,654,0.5536,High,46.47,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T23:14:00
+655,PRD-AI-0655,655,0.4917,Medium,47.65,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T06:40:00
+656,PRD-AI-0656,656,0.486,Medium,49.77,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T09:09:00
+657,PRD-AI-0657,657,0.1341,Low,89.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:44:00
+658,PRD-AI-0658,658,0.0253,Low,93.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:24:00
+659,PRD-AI-0659,659,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:46:00
+660,PRD-AI-0660,660,0.1276,Low,88.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:28:00
+661,PRD-AI-0661,661,0.02,Low,95.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:59:00
+662,PRD-AI-0662,662,0.1144,Low,92.23,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:29:00
+663,PRD-AI-0663,663,0.5893,High,43.22,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T23:10:00
+664,PRD-AI-0664,664,0.1495,Low,91.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:20:00
+665,PRD-AI-0665,665,0.1898,Low,81.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:00:00
+666,PRD-AI-0666,666,0.1059,Low,86.06,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:16:00
+667,PRD-AI-0667,667,0.1346,Low,87.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:00:00
+668,PRD-AI-0668,668,0.5125,High,47.51,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T16:12:00
+669,PRD-AI-0669,669,0.1637,Low,85.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:30:00
+670,PRD-AI-0670,670,0.0864,Low,89.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:01:00
+671,PRD-AI-0671,671,0.02,Low,97.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:47:00
+672,PRD-AI-0672,672,0.02,Low,98.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:44:00
+673,PRD-AI-0673,673,0.0584,Low,94.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:16:00
+674,PRD-AI-0674,674,0.1053,Low,89.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:44:00
+675,PRD-AI-0675,675,0.2075,Low,84.82,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:25:00
+676,PRD-AI-0676,676,0.161,Low,92.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:38:00
+677,PRD-AI-0677,677,0.1101,Low,88.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:08:00
+678,PRD-AI-0678,678,0.0612,Low,90.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:38:00
+679,PRD-AI-0679,679,0.02,Low,97.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:46:00
+680,PRD-AI-0680,680,0.576,High,45.87,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T13:55:00
+681,PRD-AI-0681,681,0.1336,Low,89.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:36:00
+682,PRD-AI-0682,682,0.0874,Low,88.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:38:00
+683,PRD-AI-0683,683,0.1638,Low,91.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:30:00
+684,PRD-AI-0684,684,0.0587,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:16:00
+685,PRD-AI-0685,685,0.1655,Low,85.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:08:00
+686,PRD-AI-0686,686,0.7091,High,24.35,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T00:16:00
+687,PRD-AI-0687,687,0.5294,High,44.3,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T03:00:00
+688,PRD-AI-0688,688,0.1448,Low,81.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:10:00
+689,PRD-AI-0689,689,0.1695,Low,89.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:26:00
+690,PRD-AI-0690,690,0.0963,Low,93.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:01:00
+691,PRD-AI-0691,691,0.1988,Low,82.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:51:00
+692,PRD-AI-0692,692,0.5245,High,45.8,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T09:00:00
+693,PRD-AI-0693,693,0.1117,Low,89.25,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:45:00
+694,PRD-AI-0694,694,0.4427,Medium,56.14,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T03:35:00
+695,PRD-AI-0695,695,0.0789,Low,96.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:07:00
+696,PRD-AI-0696,696,0.1614,Low,93.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:28:00
+697,PRD-AI-0697,697,0.0734,Low,94.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:57:00
+698,PRD-AI-0698,698,0.1973,Low,82.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:58:00
+699,PRD-AI-0699,699,0.0248,Low,91.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:24:00
+700,PRD-AI-0700,700,0.6871,High,26.42,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:28:00
+701,PRD-AI-0701,701,0.0675,Low,93.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:45:00
+702,PRD-AI-0702,702,0.1973,Low,85.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:40:00
+703,PRD-AI-0703,703,0.0413,Low,95.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:08:00
+704,PRD-AI-0704,704,0.2041,Low,85.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:32:00
+705,PRD-AI-0705,705,0.02,Low,98.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:17:00
+706,PRD-AI-0706,706,0.0627,Low,94.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:52:00
+707,PRD-AI-0707,707,0.1327,Low,86.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:36:00
+708,PRD-AI-0708,708,0.1942,Low,81.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:07:00
+709,PRD-AI-0709,709,0.1179,Low,90.21,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:32:00
+710,PRD-AI-0710,710,0.6643,High,27.73,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T09:24:00
+711,PRD-AI-0711,711,0.0437,Low,95.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:32:00
+712,PRD-AI-0712,712,0.02,Low,97.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:03:00
+713,PRD-AI-0713,713,0.2479,Low,79.86,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:02:00
+714,PRD-AI-0714,714,0.1102,Low,93.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:59:00
+715,PRD-AI-0715,715,0.1101,Low,92.82,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:33:00
+716,PRD-AI-0716,716,0.1871,Low,85.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:51:00
+717,PRD-AI-0717,717,0.0938,Low,92.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:54:00
+718,PRD-AI-0718,718,0.02,Low,97.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:37:00
+719,PRD-AI-0719,719,0.0456,Low,98.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:40:00
+720,PRD-AI-0720,720,0.173,Low,85.41,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:32:00
+721,PRD-AI-0721,721,0.1054,Low,82.58,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:52:00
+722,PRD-AI-0722,722,0.0351,Low,91.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:34:00
+723,PRD-AI-0723,723,0.1537,Low,85.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:20:00
+724,PRD-AI-0724,724,0.1291,Low,96.89,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:05:00
+725,PRD-AI-0725,725,0.0246,Low,97.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:40:00
+726,PRD-AI-0726,726,0.1332,Low,87.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:05:00
+727,PRD-AI-0727,727,0.1544,Low,87.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:25:00
+728,PRD-AI-0728,728,0.0881,Low,95.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:39:00
+729,PRD-AI-0729,729,0.02,Low,96.3,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:24:00
+730,PRD-AI-0730,730,0.1203,Low,89.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:05:00
+731,PRD-AI-0731,731,0.0964,Low,83.14,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:39:00
+732,PRD-AI-0732,732,0.02,Low,96.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:00:00
+733,PRD-AI-0733,733,0.6683,High,29.02,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T20:46:00
+734,PRD-AI-0734,734,0.0654,Low,93.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:15:00
+735,PRD-AI-0735,735,0.0617,Low,92.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:26:00
+736,PRD-AI-0736,736,0.0928,Low,93.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:19:00
+737,PRD-AI-0737,737,0.1549,Low,89.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:19:00
+738,PRD-AI-0738,738,0.0572,Low,96.42,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:32:00
+739,PRD-AI-0739,739,0.1324,Low,85.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:53:00
+740,PRD-AI-0740,740,0.1286,Low,87.33,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:10:00
+741,PRD-AI-0741,741,0.02,Low,96.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:58:00
+742,PRD-AI-0742,742,0.0815,Low,90.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:40:00
+743,PRD-AI-0743,743,0.1096,Low,87.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:21:00
+744,PRD-AI-0744,744,0.1484,Low,84.49,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:40:00
+745,PRD-AI-0745,745,0.1228,Low,92.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:02:00
+746,PRD-AI-0746,746,0.45,Medium,53.47,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T21:55:00
+747,PRD-AI-0747,747,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:42:00
+748,PRD-AI-0748,748,0.1424,Low,86.4,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:16:00
+749,PRD-AI-0749,749,0.055,Low,91.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:48:00
+750,PRD-AI-0750,750,0.1024,Low,91.86,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:56:00
+751,PRD-AI-0751,751,0.1599,Low,90.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:41:00
+752,PRD-AI-0752,752,0.1489,Low,84.7,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:54:00
+753,PRD-AI-0753,753,0.1556,Low,83.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:34:00
+754,PRD-AI-0754,754,0.1466,Low,90.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:31:00
+755,PRD-AI-0755,755,0.1024,Low,90.14,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:55:00
+756,PRD-AI-0756,756,0.1897,Low,85.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:30:00
+757,PRD-AI-0757,757,0.1107,Low,92.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:10:00
+758,PRD-AI-0758,758,0.02,Low,90.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:48:00
+759,PRD-AI-0759,759,0.13,Low,86.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:28:00
+760,PRD-AI-0760,760,0.225,Low,79.02,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:46:00
+761,PRD-AI-0761,761,0.7545,Critical,25.37,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T21:45:00
+762,PRD-AI-0762,762,0.0521,Low,95.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:21:00
+763,PRD-AI-0763,763,0.6168,High,43.13,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:06:00
+764,PRD-AI-0764,764,0.5838,High,41.95,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T14:26:00
+765,PRD-AI-0765,765,0.7512,Critical,28.45,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T18:50:00
+766,PRD-AI-0766,766,0.0792,Low,87.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:23:00
+767,PRD-AI-0767,767,0.0997,Low,90.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:25:00
+768,PRD-AI-0768,768,0.7787,Critical,25.83,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T16:12:00
+769,PRD-AI-0769,769,0.0913,Low,94.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:32:00
+770,PRD-AI-0770,770,0.0352,Low,95.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:45:00
+771,PRD-AI-0771,771,0.5033,High,47.3,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T16:58:00
+772,PRD-AI-0772,772,0.1028,Low,83.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:07:00
+773,PRD-AI-0773,773,0.141,Low,85.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:24:00
+774,PRD-AI-0774,774,0.0461,Low,89.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:03:00
+775,PRD-AI-0775,775,0.1612,Low,84.51,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:00:00
+776,PRD-AI-0776,776,0.0577,Low,87.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:13:00
+777,PRD-AI-0777,777,0.1742,Low,84.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:57:00
+778,PRD-AI-0778,778,0.0876,Low,93.3,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:05:00
+779,PRD-AI-0779,779,0.086,Low,89.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:59:00
+780,PRD-AI-0780,780,0.6694,High,36.87,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T06:42:00
+781,PRD-AI-0781,781,0.0599,Low,96.67,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:16:00
+782,PRD-AI-0782,782,0.4807,Medium,49.75,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T19:55:00
+783,PRD-AI-0783,783,0.0483,Low,92.85,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:12:00
+784,PRD-AI-0784,784,0.1329,Low,89.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:44:00
+785,PRD-AI-0785,785,0.1225,Low,90.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:14:00
+786,PRD-AI-0786,786,0.02,Low,99.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:23:00
+787,PRD-AI-0787,787,0.1234,Low,88.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:59:00
+788,PRD-AI-0788,788,0.0262,Low,91.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:13:00
+789,PRD-AI-0789,789,0.1154,Low,90.41,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:12:00
+790,PRD-AI-0790,790,0.1452,Low,88.21,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:38:00
+791,PRD-AI-0791,791,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:41:00
+792,PRD-AI-0792,792,0.0827,Low,91.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:16:00
+793,PRD-AI-0793,793,0.0562,Low,94.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:39:00
+794,PRD-AI-0794,794,0.5376,High,42.67,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:41:00
+795,PRD-AI-0795,795,0.1733,Low,83.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:05:00
+796,PRD-AI-0796,796,0.1719,Low,87.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:09:00
+797,PRD-AI-0797,797,0.1828,Low,82.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:49:00
+798,PRD-AI-0798,798,0.02,Low,94.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:45:00
+799,PRD-AI-0799,799,0.5941,High,34.47,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:43:00
+800,PRD-AI-0800,800,0.1493,Low,88.24,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:46:00
+801,PRD-AI-0801,801,0.02,Low,97.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:24:00
+802,PRD-AI-0802,802,0.1221,Low,87.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:19:00
+803,PRD-AI-0803,803,0.8463,Critical,18.24,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T12:22:00
+804,PRD-AI-0804,804,0.0682,Low,84.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:29:00
+805,PRD-AI-0805,805,0.6551,High,38.62,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T07:40:00
+806,PRD-AI-0806,806,0.7235,High,25.52,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T20:34:00
+807,PRD-AI-0807,807,0.0372,Low,94.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:07:00
+808,PRD-AI-0808,808,0.0487,Low,93.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:51:00
+809,PRD-AI-0809,809,0.0903,Low,87.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:01:00
+810,PRD-AI-0810,810,0.02,Low,94.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:55:00
+811,PRD-AI-0811,811,0.6654,High,38.85,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T01:21:00
+812,PRD-AI-0812,812,0.1904,Low,89.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:54:00
+813,PRD-AI-0813,813,0.0628,Low,95.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:31:00
+814,PRD-AI-0814,814,0.7166,High,24.09,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:24:00
+815,PRD-AI-0815,815,0.6155,High,37.58,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T04:41:00
+816,PRD-AI-0816,816,0.5361,High,43.84,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T23:48:00
+817,PRD-AI-0817,817,0.7762,Critical,20.52,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T10:52:00
+818,PRD-AI-0818,818,0.4575,Medium,56.01,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T20:19:00
+819,PRD-AI-0819,819,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:26:00
+820,PRD-AI-0820,820,0.5881,High,43.4,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T02:37:00
+821,PRD-AI-0821,821,0.0403,Low,93.61,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:23:00
+822,PRD-AI-0822,822,0.1183,Low,89.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:55:00
+823,PRD-AI-0823,823,0.02,Low,93.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:39:00
+824,PRD-AI-0824,824,0.1544,Low,91.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:56:00
+825,PRD-AI-0825,825,0.0595,Low,83.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:53:00
+826,PRD-AI-0826,826,0.0838,Low,93.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:51:00
+827,PRD-AI-0827,827,0.7169,High,22.56,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T11:20:00
+828,PRD-AI-0828,828,0.1495,Low,89.06,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:51:00
+829,PRD-AI-0829,829,0.062,Low,89.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:18:00
+830,PRD-AI-0830,830,0.6255,High,37.55,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:45:00
+831,PRD-AI-0831,831,0.1573,Low,88.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:58:00
+832,PRD-AI-0832,832,0.0807,Low,91.76,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:58:00
+833,PRD-AI-0833,833,0.0428,Low,93.06,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:39:00
+834,PRD-AI-0834,834,0.184,Low,85.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:52:00
+835,PRD-AI-0835,835,0.0705,Low,93.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:08:00
+836,PRD-AI-0836,836,0.12,Low,87.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:32:00
+837,PRD-AI-0837,837,0.1242,Low,84.38,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:17:00
+838,PRD-AI-0838,838,0.0764,Low,97.17,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:35:00
+839,PRD-AI-0839,839,0.2043,Low,86.12,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:51:00
+840,PRD-AI-0840,840,0.0848,Low,93.85,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:19:00
+841,PRD-AI-0841,841,0.0922,Low,94.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:27:00
+842,PRD-AI-0842,842,0.7232,High,25.79,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T12:48:00
+843,PRD-AI-0843,843,0.7174,High,25.95,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:02:00
+844,PRD-AI-0844,844,0.6259,High,44.02,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T21:05:00
+845,PRD-AI-0845,845,0.0528,Low,91.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:51:00
+846,PRD-AI-0846,846,0.1379,Low,89.3,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:01:00
+847,PRD-AI-0847,847,0.1183,Low,90.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:47:00
+848,PRD-AI-0848,848,0.02,Low,95.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:15:00
+849,PRD-AI-0849,849,0.1453,Low,88.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:12:00
+850,PRD-AI-0850,850,0.1061,Low,91.88,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:50:00
+851,PRD-AI-0851,851,0.02,Low,98.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:53:00
+852,PRD-AI-0852,852,0.7435,High,27.44,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T07:08:00
+853,PRD-AI-0853,853,0.0565,Low,93.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:32:00
+854,PRD-AI-0854,854,0.0602,Low,93.58,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:38:00
+855,PRD-AI-0855,855,0.079,Low,87.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:49:00
+856,PRD-AI-0856,856,0.2355,Low,82.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:20:00
+857,PRD-AI-0857,857,0.0834,Low,90.95,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:27:00
+858,PRD-AI-0858,858,0.2121,Low,87.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:10:00
+859,PRD-AI-0859,859,0.1318,Low,91.77,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:59:00
+860,PRD-AI-0860,860,0.7626,Critical,23.39,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T23:16:00
+861,PRD-AI-0861,861,0.02,Low,91.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:44:00
+862,PRD-AI-0862,862,0.6028,High,44.69,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:26:00
+863,PRD-AI-0863,863,0.052,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:22:00
+864,PRD-AI-0864,864,0.096,Low,91.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:23:00
+865,PRD-AI-0865,865,0.0936,Low,86.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:39:00
+866,PRD-AI-0866,866,0.1048,Low,86.99,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:36:00
+867,PRD-AI-0867,867,0.0845,Low,93.65,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:02:00
+868,PRD-AI-0868,868,0.1048,Low,91.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:24:00
+869,PRD-AI-0869,869,0.7269,High,32.6,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T22:53:00
+870,PRD-AI-0870,870,0.0647,Low,94.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:13:00
+871,PRD-AI-0871,871,0.1624,Low,87.41,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:52:00
+872,PRD-AI-0872,872,0.0964,Low,89.93,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:17:00
+873,PRD-AI-0873,873,0.216,Low,80.48,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:22:00
+874,PRD-AI-0874,874,0.1002,Low,92.66,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:31:00
+875,PRD-AI-0875,875,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:53:00
+876,PRD-AI-0876,876,0.1227,Low,90.73,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:10:00
+877,PRD-AI-0877,877,0.6012,High,38.28,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T14:38:00
+878,PRD-AI-0878,878,0.1462,Low,92.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:08:00
+879,PRD-AI-0879,879,0.066,Low,91.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:18:00
+880,PRD-AI-0880,880,0.0625,Low,92.31,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:26:00
+881,PRD-AI-0881,881,0.02,Low,97.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:09:00
+882,PRD-AI-0882,882,0.166,Low,79.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:49:00
+883,PRD-AI-0883,883,0.0692,Low,96.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T12:02:00
+884,PRD-AI-0884,884,0.0945,Low,93.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:21:00
+885,PRD-AI-0885,885,0.7993,Critical,21.82,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T10:34:00
+886,PRD-AI-0886,886,0.6409,High,43.31,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T05:40:00
+887,PRD-AI-0887,887,0.6161,High,37.41,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T08:55:00
+888,PRD-AI-0888,888,0.1032,Low,89.05,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:55:00
+889,PRD-AI-0889,889,0.073,Low,85.33,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:32:00
+890,PRD-AI-0890,890,0.044,Low,94.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:36:00
+891,PRD-AI-0891,891,0.6779,High,31.64,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T16:18:00
+892,PRD-AI-0892,892,0.1168,Low,90.82,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:04:00
+893,PRD-AI-0893,893,0.1573,Low,87.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:12:00
+894,PRD-AI-0894,894,0.1128,Low,87.46,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T05:22:00
+895,PRD-AI-0895,895,0.057,Low,90.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:17:00
+896,PRD-AI-0896,896,0.2312,Low,82.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:58:00
+897,PRD-AI-0897,897,0.2398,Low,81.53,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:26:00
+898,PRD-AI-0898,898,0.09,Low,98.96,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:15:00
+899,PRD-AI-0899,899,0.0618,Low,92.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:46:00
+900,PRD-AI-0900,900,0.0581,Low,88.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:45:00
+901,PRD-AI-0901,901,0.02,Low,93.78,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:44:00
+902,PRD-AI-0902,902,0.1582,Low,83.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:23:00
+903,PRD-AI-0903,903,0.02,Low,96.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:25:00
+904,PRD-AI-0904,904,0.1325,Low,82.41,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:36:00
+905,PRD-AI-0905,905,0.1101,Low,85.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:24:00
+906,PRD-AI-0906,906,0.1111,Low,96.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:42:00
+907,PRD-AI-0907,907,0.1336,Low,94.1,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:34:00
+908,PRD-AI-0908,908,0.0805,Low,89.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:26:00
+909,PRD-AI-0909,909,0.0754,Low,89.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:28:00
+910,PRD-AI-0910,910,0.0281,Low,96.2,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:18:00
+911,PRD-AI-0911,911,0.0918,Low,92.47,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:29:00
+912,PRD-AI-0912,912,0.6997,High,30.9,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T03:24:00
+913,PRD-AI-0913,913,0.0947,Low,99.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:44:00
+914,PRD-AI-0914,914,0.1172,Low,90.07,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:07:00
+915,PRD-AI-0915,915,0.1152,Low,89.73,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:42:00
+916,PRD-AI-0916,916,0.7957,Critical,23.64,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T13:01:00
+917,PRD-AI-0917,917,0.1477,Low,91.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:45:00
+918,PRD-AI-0918,918,0.0836,Low,93.29,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:20:00
+919,PRD-AI-0919,919,0.02,Low,99.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T13:38:00
+920,PRD-AI-0920,920,0.1399,Low,88.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:07:00
+921,PRD-AI-0921,921,0.0291,Low,96.15,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:10:00
+922,PRD-AI-0922,922,0.4616,Medium,51.91,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T14:00:00
+923,PRD-AI-0923,923,0.1622,Low,83.25,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:22:00
+924,PRD-AI-0924,924,0.7022,High,35.34,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T15:21:00
+925,PRD-AI-0925,925,0.1133,Low,83.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:24:00
+926,PRD-AI-0926,926,0.0543,Low,88.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:29:00
+927,PRD-AI-0927,927,0.8059,Critical,26.76,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T13:20:00
+928,PRD-AI-0928,928,0.02,Low,90.23,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:04:00
+929,PRD-AI-0929,929,0.0442,Low,95.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:33:00
+930,PRD-AI-0930,930,0.0759,Low,89.39,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T20:03:00
+931,PRD-AI-0931,931,0.1378,Low,90.37,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:06:00
+932,PRD-AI-0932,932,0.0481,Low,96.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:01:00
+933,PRD-AI-0933,933,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:50:00
+934,PRD-AI-0934,934,0.0227,Low,97.91,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:52:00
+935,PRD-AI-0935,935,0.0848,Low,89.69,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:24:00
+936,PRD-AI-0936,936,0.1766,Low,84.57,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T23:57:00
+937,PRD-AI-0937,937,0.6446,High,29.41,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T03:15:00
+938,PRD-AI-0938,938,0.0837,Low,91.5,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:58:00
+939,PRD-AI-0939,939,0.1796,Low,88.3,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:56:00
+940,PRD-AI-0940,940,0.054,Low,94.59,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:07:00
+941,PRD-AI-0941,941,0.138,Low,87.81,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:14:00
+942,PRD-AI-0942,942,0.1057,Low,93.74,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:33:00
+943,PRD-AI-0943,943,0.0812,Low,93.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:31:00
+944,PRD-AI-0944,944,0.0764,Low,86.94,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:30:00
+945,PRD-AI-0945,945,0.0644,Low,90.34,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T22:38:00
+946,PRD-AI-0946,946,0.121,Low,89.87,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:00:00
+947,PRD-AI-0947,947,0.8906,Critical,20.54,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T06:02:00
+948,PRD-AI-0948,948,0.1176,Low,88.11,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:13:00
+949,PRD-AI-0949,949,0.1534,Low,84.35,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:03:00
+950,PRD-AI-0950,950,0.1249,Low,94.44,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:32:00
+951,PRD-AI-0951,951,0.1354,Low,89.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:57:00
+952,PRD-AI-0952,952,0.0634,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:14:00
+953,PRD-AI-0953,953,0.212,Low,84.82,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:34:00
+954,PRD-AI-0954,954,0.0535,Low,88.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:45:00
+955,PRD-AI-0955,955,0.1117,Low,88.22,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:00:00
+956,PRD-AI-0956,956,0.1498,Low,89.01,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T07:39:00
+957,PRD-AI-0957,957,0.0617,Low,86.75,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:18:00
+958,PRD-AI-0958,958,0.1456,Low,89.83,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:17:00
+959,PRD-AI-0959,959,0.7304,High,32.97,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T15:17:00
+960,PRD-AI-0960,960,0.0718,Low,97.41,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:50:00
+961,PRD-AI-0961,961,0.0756,Low,94.26,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:36:00
+962,PRD-AI-0962,962,0.1513,Low,85.45,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:29:00
+963,PRD-AI-0963,963,0.6806,High,33.86,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T15:33:00
+964,PRD-AI-0964,964,0.1425,Low,88.64,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:48:00
+965,PRD-AI-0965,965,0.4207,Medium,52.92,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T10:24:00
+966,PRD-AI-0966,966,0.6076,High,37.48,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T07:48:00
+967,PRD-AI-0967,967,0.1448,Low,87.0,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T11:03:00
+968,PRD-AI-0968,968,0.0886,Low,89.13,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:30:00
+969,PRD-AI-0969,969,0.1491,Low,86.56,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:47:00
+970,PRD-AI-0970,970,0.6122,High,43.16,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T19:20:00
+971,PRD-AI-0971,971,0.0831,Low,87.09,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:40:00
+972,PRD-AI-0972,972,0.4332,Medium,52.78,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T03:31:00
+973,PRD-AI-0973,973,0.5168,High,44.06,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-14T04:31:00
+974,PRD-AI-0974,974,0.1757,Low,87.79,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T18:27:00
+975,PRD-AI-0975,975,0.1183,Low,84.18,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:48:00
+976,PRD-AI-0976,976,0.1758,Low,87.54,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T00:32:00
+977,PRD-AI-0977,977,0.1286,Low,80.62,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T10:36:00
+978,PRD-AI-0978,978,0.02,Low,99.8,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:41:00
+979,PRD-AI-0979,979,0.0633,Low,93.32,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:38:00
+980,PRD-AI-0980,980,0.1222,Low,87.84,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T17:58:00
+981,PRD-AI-0981,981,0.02,Low,92.57,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T08:33:00
+982,PRD-AI-0982,982,0.5311,High,47.93,Elevated vibration & pressure drift,Schedule predictive maintenance within 24 hours,rf-v1.0,2026-12-13T15:14:00
+983,PRD-AI-0983,983,0.0721,Low,95.28,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T01:42:00
+984,PRD-AI-0984,984,0.02,Low,94.91,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T06:01:00
+985,PRD-AI-0985,985,0.1838,Low,85.71,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:32:00
+986,PRD-AI-0986,986,0.0339,Low,96.55,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:25:00
+987,PRD-AI-0987,987,0.4644,Medium,48.28,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-14T10:09:00
+988,PRD-AI-0988,988,0.02,Low,92.52,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T16:01:00
+989,PRD-AI-0989,989,0.0974,Low,89.04,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:04:00
+990,PRD-AI-0990,990,0.0601,Low,96.43,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T15:18:00
+991,PRD-AI-0991,991,0.1078,Low,87.36,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T19:27:00
+992,PRD-AI-0992,992,0.4709,Medium,51.98,Minor thermal variance during peak shift,Monitor sensor telemetry and inspect coolant flow,rf-v1.0,2026-12-13T15:59:00
+993,PRD-AI-0993,993,0.7647,Critical,18.37,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-13T15:33:00
+994,PRD-AI-0994,994,0.7901,Critical,20.66,Severe bearing wear & thermal overload,Immediate shutdown and emergency bearing/cooling replacement,rf-v1.0,2026-12-14T11:31:00
+995,PRD-AI-0995,995,0.0473,Low,93.6,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T09:48:00
+996,PRD-AI-0996,996,0.0445,Low,91.27,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T03:01:00
+997,PRD-AI-0997,997,0.0427,Low,88.91,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T21:48:00
+998,PRD-AI-0998,998,0.1134,Low,89.16,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T04:58:00
+999,PRD-AI-0999,999,0.156,Low,83.97,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-14T02:51:00
+1000,PRD-AI-1000,1000,0.1051,Low,84.98,Nominal operating parameters,Continue standard preventive maintenance schedule,rf-v1.0,2026-12-13T14:46:00

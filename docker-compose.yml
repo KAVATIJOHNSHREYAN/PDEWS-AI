@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./datasets:/datasets
+    environment:
+      - ENVIRONMENT=production
+      - DATABASE_URL=sqlite:///./pdews.db
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
