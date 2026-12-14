@@ -216,6 +216,8 @@ nav_items = [
     ("Inventory", "📦 Inventory"),
     ("Quality", "✅ Quality"),
     ("AI Engine", "🧠 AI Engine"),
+    ("Digital Twin", "🏭 Digital Twin"),
+    ("Analytics", "📈 Analytics"),
     ("AP Plant Map", "📍 AP Plant Map"),
     ("Alerts", "🚨 Alerts"),
     ("Reports", "📄 Reports"),
@@ -302,6 +304,28 @@ elif page == "AI Engine":
         st.success(f"Risk Level: **{res['risk_level']}** | Failure Probability: **{res['failure_probability']*100:.1f}%** | Predicted Health: **{res['predicted_health_score']}%**")
         st.write(f"**Root Cause:** {res['root_cause']}")
         st.write(f"**Recommendation:** {res['recommendation']}")
+
+elif page == "Digital Twin":
+    st.title("🏭 Digital Twin Factory Floor")
+    st.caption("Live synchronized factory simulation · Conveyors, robotic cells & thermal zones")
+    estop = st.toggle("🚨 Emergency Shutdown Simulation", value=False)
+    cols = st.columns(3)
+    for idx, (_, row) in enumerate(df_machines.head(6).iterrows()):
+        with cols[idx % 3]:
+            st.metric(
+                label=f"{row['machine_code']} · {row['name'][:18]}",
+                value="0% (HALTED)" if estop else f"{row['health_score']}%",
+                delta=f"{row['temperature']}°C · {row['status']}",
+            )
+
+elif page == "Analytics":
+    st.title("📈 Executive Analytics & Sustainability")
+    a1, a2, a3, a4 = st.columns(4)
+    a1.metric("Plant OEE", f"{df_prod['efficiency_pct'].mean():.1f}%", "+2.4% vs target")
+    a2.metric("MTBF / MTTR", "184h / 1.8h", "Reliability")
+    a3.metric("CO₂ Emissions", "33.9 t", "-19.5% vs baseline")
+    a4.metric("Monthly Output", "₹14.6 Cr", "412 MWh")
+    st.bar_chart(df_prod.groupby("shift")[["target_units", "actual_units"]].sum())
 
 elif page == "AP Plant Map":
     st.title("Andhra Pradesh Industrial Hubs")
