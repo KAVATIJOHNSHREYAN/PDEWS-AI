@@ -195,25 +195,53 @@ if st.session_state.user is None:
     st.stop()
 
 user = st.session_state.user
-st.sidebar.title("⚡ PDEWS AI")
-st.sidebar.markdown(f"**{user['full_name']}** (`{user['role']}`)")
-if st.sidebar.button("Logout"):
+st.sidebar.markdown(
+    f"""
+    <div style="display:flex;align-items:center;gap:10px;padding:6px 0 14px 0;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:14px;">
+      <div style="width:36px;height:36px;border-radius:9px;background:#2563EB;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;">⚡</div>
+      <div>
+        <div style="font-size:15px;font-weight:700;color:#fff;line-height:1.2;">PDEWS AI</div>
+        <div style="font-size:11px;color:#94a3b8;">Early Warning System</div>
+      </div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
+
+nav_items = [
+    ("Dashboard", "📊 Dashboard"),
+    ("Machines", "⚙️ Machines"),
+    ("Production", "🏭 Production"),
+    ("Maintenance", "🔧 Maintenance"),
+    ("Inventory", "📦 Inventory"),
+    ("Quality", "✅ Quality"),
+    ("AI Engine", "🧠 AI Engine"),
+    ("AP Plant Map", "📍 AP Plant Map"),
+    ("Alerts", "🚨 Alerts"),
+    ("Reports", "📄 Reports"),
+]
+
+if "page" not in st.session_state:
+    st.session_state.page = "Dashboard"
+
+for key, label in nav_items:
+    is_active = st.session_state.page == key
+    if st.sidebar.button(
+        label,
+        key=f"nav_{key}",
+        type="primary" if is_active else "secondary",
+        use_container_width=True,
+    ):
+        st.session_state.page = key
+        st.rerun()
+
+page = st.session_state.page
+
+st.sidebar.markdown("---")
+st.sidebar.markdown(f"**{user['full_name']}**  \n`{user['role']}`")
+if st.sidebar.button("Logout", use_container_width=True):
     st.session_state.user = None
     st.rerun()
-
-pages = [
-    "Dashboard",
-    "Machines",
-    "Production",
-    "Maintenance",
-    "Inventory",
-    "Quality",
-    "AI Engine",
-    "AP Plant Map",
-    "Alerts",
-    "Reports",
-]
-page = st.sidebar.radio("Navigation", pages)
 
 df_machines = load_data("machines")
 df_prod = load_data("production")
