@@ -10,6 +10,37 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.markdown(
+    """
+    <style>
+    .stApp {
+        background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.14), transparent 45%),
+                    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.08), transparent 45%),
+                    #070b14;
+        color: #f1f5f9;
+    }
+    section[data-testid="stSidebar"] {
+        background-color: #0b1220 !important;
+        border-right: 1px solid #1e293b;
+    }
+    div[data-testid="stMetric"] {
+        background: rgba(15, 23, 42, 0.85);
+        border: 1px solid rgba(59, 130, 246, 0.25);
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+    .stButton > button[kind="primary"] {
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 DATASETS_DIR = Path(__file__).resolve().parent / "datasets"
 
 DEMO_USERS = {
