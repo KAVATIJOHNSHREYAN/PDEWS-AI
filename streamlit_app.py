@@ -133,6 +133,23 @@ if st.session_state.user is None:
                     st.rerun()
                 else:
                     st.error("Invalid credentials. Use admin/admin123, manager/manager123, engineer/engineer123, or supervisor/supervisor123.")
+
+        st.markdown("---")
+        st.caption("🛡️ Quick Role-Based Demo Accounts (Click to Sign In):")
+        r1c1, r1c2 = st.columns(2)
+        r2c1, r2c2 = st.columns(2)
+        if r1c1.button("Admin (admin)", use_container_width=True):
+            st.session_state.user = {"username": "admin", "role": "Admin", "full_name": "Alex Mercer"}
+            st.rerun()
+        if r1c2.button("Manager (manager)", use_container_width=True):
+            st.session_state.user = {"username": "manager", "role": "Manager", "full_name": "Priya Nair"}
+            st.rerun()
+        if r2c1.button("Engineer (engineer)", use_container_width=True):
+            st.session_state.user = {"username": "engineer", "role": "Engineer", "full_name": "Marcus Vance"}
+            st.rerun()
+        if r2c2.button("Supervisor (supervisor)", use_container_width=True):
+            st.session_state.user = {"username": "supervisor", "role": "Supervisor", "full_name": "Elena Rostova"}
+            st.rerun()
     st.stop()
 
 user = st.session_state.user
