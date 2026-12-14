@@ -68,10 +68,10 @@ st.markdown(
         box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55) !important;
     }
 
-    .stButton > button, div[data-testid="stFormSubmitButton"] > button {
+    div[data-testid="stFormSubmitButton"] > button {
         background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
         color: #FFFFFF !important;
-        border: 1px solid rgba(96, 165, 250, 0.3) !important;
+        border: 1px solid rgba(96, 165, 250, 0.35) !important;
         border-radius: 12px !important;
         height: 46px !important;
         font-weight: 600 !important;
@@ -79,9 +79,25 @@ st.markdown(
         transition: all 0.2s ease !important;
     }
 
-    .stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hover {
+    div[data-testid="stFormSubmitButton"] > button:hover {
         transform: translateY(-1px);
         box-shadow: 0 8px 24px rgba(37, 99, 235, 0.5) !important;
+    }
+
+    .stButton > button {
+        background: rgba(14, 23, 41, 0.85) !important;
+        color: #E2E8F0 !important;
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        border-radius: 10px !important;
+        height: 44px !important;
+        font-weight: 500 !important;
+        transition: all 0.2s ease !important;
+    }
+
+    .stButton > button:hover {
+        background: #16233B !important;
+        border-color: rgba(96, 165, 250, 0.45) !important;
+        transform: translateY(-1px);
     }
 
     div[data-testid="stDataFrame"] {
