@@ -68,10 +68,10 @@ st.markdown(
         box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55) !important;
     }
 
-    div[data-testid="stFormSubmitButton"] > button {
+    .stButton > button, div[data-testid="stFormSubmitButton"] > button {
         background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
         color: #FFFFFF !important;
-        border: 1px solid rgba(96, 165, 250, 0.35) !important;
+        border: 1px solid rgba(96, 165, 250, 0.3) !important;
         border-radius: 12px !important;
         height: 46px !important;
         font-weight: 600 !important;
@@ -79,25 +79,9 @@ st.markdown(
         transition: all 0.2s ease !important;
     }
 
-    div[data-testid="stFormSubmitButton"] > button:hover {
+    .stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hover {
         transform: translateY(-1px);
         box-shadow: 0 8px 24px rgba(37, 99, 235, 0.5) !important;
-    }
-
-    .stButton > button {
-        background: rgba(14, 23, 41, 0.85) !important;
-        color: #E2E8F0 !important;
-        border: 1px solid rgba(255, 255, 255, 0.1) !important;
-        border-radius: 10px !important;
-        height: 44px !important;
-        font-weight: 500 !important;
-        transition: all 0.2s ease !important;
-    }
-
-    .stButton > button:hover {
-        background: #16233B !important;
-        border-color: rgba(96, 165, 250, 0.45) !important;
-        transform: translateY(-1px);
     }
 
     div[data-testid="stDataFrame"] {
@@ -130,15 +114,24 @@ if "user" not in st.session_state:
 
 # Login Screen
 if st.session_state.user is None:
-    _, center, _ = st.columns([1, 1.5, 1])
+    _, center, _ = st.columns([1, 1.35, 1])
     with center:
-        st.title("⚡ PDEWS Industrial AI")
-        st.caption("AI-Enabled Production Disruption Early Warning System · Andhra Pradesh")
-        with st.form("login_form"):
+        with st.container(border=True):
+            st.markdown(
+                """
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+                  <div style="width:42px;height:42px;border-radius:10px;background:rgba(37,99,235,0.2);border:1px solid rgba(59,130,246,0.45);display:flex;align-items:center;justify-content:center;color:#60a5fa;font-size:20px;">⚡</div>
+                  <div>
+                    <div style="font-size:18px;font-weight:700;color:#ffffff;line-height:1.2;">PDEWS Industrial AI</div>
+                    <div style="font-size:12px;color:#94a3b8;">Production Disruption Early Warning System</div>
+                  </div>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
             username = st.text_input("Username", value="admin")
             password = st.text_input("Password", value="admin123", type="password")
-            submitted = st.form_submit_button("Sign In to Plant Console", type="primary", use_container_width=True)
-            if submitted:
+            if st.button("Sign In to Plant Console", type="primary", use_container_width=True):
                 creds = DEMO_USERS.get(username.strip())
                 if creds and creds[0] == password:
                     st.session_state.user = {
@@ -148,24 +141,24 @@ if st.session_state.user is None:
                     }
                     st.rerun()
                 else:
-                    st.error("Invalid credentials. Use admin/admin123, manager/manager123, engineer/engineer123, or supervisor/supervisor123.")
+                    st.error("Invalid credentials. Please try again.")
 
-        st.markdown("---")
-        st.caption("🛡️ Quick Role-Based Demo Accounts (Click to Sign In):")
-        r1c1, r1c2 = st.columns(2)
-        r2c1, r2c2 = st.columns(2)
-        if r1c1.button("Admin (admin)", use_container_width=True):
-            st.session_state.user = {"username": "admin", "role": "Admin", "full_name": "Alex Mercer"}
-            st.rerun()
-        if r1c2.button("Manager (manager)", use_container_width=True):
-            st.session_state.user = {"username": "manager", "role": "Manager", "full_name": "Priya Nair"}
-            st.rerun()
-        if r2c1.button("Engineer (engineer)", use_container_width=True):
-            st.session_state.user = {"username": "engineer", "role": "Engineer", "full_name": "Marcus Vance"}
-            st.rerun()
-        if r2c2.button("Supervisor (supervisor)", use_container_width=True):
-            st.session_state.user = {"username": "supervisor", "role": "Supervisor", "full_name": "Elena Rostova"}
-            st.rerun()
+            st.markdown("<hr style='border-color:rgba(255,255,255,0.08);margin:16px 0;'>", unsafe_allow_html=True)
+            st.caption("🛡️ Quick Role-Based Demo Accounts:")
+            r1c1, r1c2 = st.columns(2)
+            r2c1, r2c2 = st.columns(2)
+            if r1c1.button("Admin\nadmin", use_container_width=True):
+                st.session_state.user = {"username": "admin", "role": "Admin", "full_name": "Alex Mercer"}
+                st.rerun()
+            if r1c2.button("Manager\nmanager", use_container_width=True):
+                st.session_state.user = {"username": "manager", "role": "Manager", "full_name": "Priya Nair"}
+                st.rerun()
+            if r2c1.button("Engineer\nengineer", use_container_width=True):
+                st.session_state.user = {"username": "engineer", "role": "Engineer", "full_name": "Marcus Vance"}
+                st.rerun()
+            if r2c2.button("Supervisor\nsupervisor", use_container_width=True):
+                st.session_state.user = {"username": "supervisor", "role": "Supervisor", "full_name": "Elena Rostova"}
+                st.rerun()
     st.stop()
 
 user = st.session_state.user
