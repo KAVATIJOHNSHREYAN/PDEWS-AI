@@ -120,9 +120,20 @@ export function LoginPage() {
               <button
                 key={acc.username}
                 type="button"
-                onClick={() => {
+                disabled={loading}
+                onClick={async () => {
                   setUsername(acc.username);
                   setPassword(acc.pass);
+                  setError("");
+                  setLoading(true);
+                  try {
+                    await login(acc.username, acc.pass);
+                    navigate("/dashboard", { replace: true });
+                  } catch {
+                    setError("Demo login failed. Please try again.");
+                  } finally {
+                    setLoading(false);
+                  }
                 }}
                 className="rounded-lg border border-slate-700/80 bg-slate-800/50 hover:bg-slate-800 px-2.5 py-1.5 text-left text-xs transition-colors cursor-pointer"
               >
