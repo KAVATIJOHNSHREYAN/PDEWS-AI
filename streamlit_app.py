@@ -130,6 +130,8 @@ def load_data(name: str) -> pd.DataFrame:
 
 if "user" not in st.session_state:
     st.session_state.user = None
+if "users_db" not in st.session_state:
+    st.session_state.users_db = dict(DEMO_USERS)
 
 # Login Screen
 if st.session_state.user is None:
@@ -151,7 +153,7 @@ if st.session_state.user is None:
             username = st.text_input("Username", value="admin")
             password = st.text_input("Password", value="admin123", type="password")
             if st.button("Sign In to Plant Console", type="primary", use_container_width=True):
-                creds = DEMO_USERS.get(username.strip())
+                creds = st.session_state.users_db.get(username.strip())
                 if creds and creds[0] == password:
                     st.session_state.user = {
                         "username": username.strip(),
@@ -161,6 +163,18 @@ if st.session_state.user is None:
                     st.rerun()
                 else:
                     st.error("Invalid credentials. Please try again.")
+
+            with st.expander("New operator? Register New User"):
+                reg_name = st.text_input("Full Name", key="reg_name")
+                reg_user = st.text_input("New Username", key="reg_user")
+                reg_role = st.selectbox("Role", ["Supervisor", "Engineer", "Manager", "Admin"], key="reg_role")
+                reg_pass = st.text_input("New Password", type="password", key="reg_pass")
+                if st.button("Create Account", use_container_width=True):
+                    if reg_user.strip() and reg_pass and reg_name.strip():
+                        st.session_state.users_db[reg_user.strip()] = (reg_pass, reg_role, reg_name.strip())
+                        st.success(f"Account '{reg_user.strip()}' created! You can now sign in above.")
+                    else:
+                        st.warning("Please fill in all registration fields.")
 
             st.markdown("<hr style='border-color:rgba(255,255,255,0.08);margin:16px 0;'>", unsafe_allow_html=True)
             st.caption("🛡️ Quick Role-Based Demo Accounts:")
