@@ -61,7 +61,10 @@ export function Layout() {
   const [liveAlertCount, setLiveAlertCount] = useState(0);
 
   useEffect(() => {
-    const ws = new WebSocket("ws://127.0.0.1:8000/ws/alerts");
+    const wsUrl = window.location.hostname.endsWith("onrender.com")
+      ? "wss://pdews-ai.onrender.com/ws/alerts"
+      : "ws://127.0.0.1:8000/ws/alerts";
+    const ws = new WebSocket(wsUrl);
     ws.onmessage = (event) => {
       try {
         const data = JSON.parse(event.data);
